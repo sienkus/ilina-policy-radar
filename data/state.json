@@ -20,6 +20,11 @@
    "id": "002ff2eca125",
    "status": "skip"
   },
+  "0044534c1e35": {
+   "found": "2026-12-05",
+   "id": "0044534c1e35",
+   "status": "skip"
+  },
   "0047abe3ae25": {
    "found": "2026-11-24",
    "id": "0047abe3ae25",
@@ -486,6 +491,11 @@
   "02a9b07dd9ee": {
    "found": "2026-11-16",
    "id": "02a9b07dd9ee",
+   "status": "skip"
+  },
+  "02bc0360e30a": {
+   "found": "2026-12-05",
+   "id": "02bc0360e30a",
    "status": "skip"
   },
   "02e3f312ad2b": {
@@ -1740,6 +1750,51 @@
    "id": "0a8de97b534c",
    "status": "skip"
   },
+  "0a9ac31077ef": {
+   "action": "Monitor for written submission calls or stakeholder consultation opportunities arising from this dialogue.",
+   "african_input": true,
+   "allies": [
+    "Smart Africa"
+   ],
+   "arena": "Other multilateral",
+   "countries": [
+    "Africa"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": "2026-12-04",
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-05",
+   "group": "multilateral",
+   "headline": "Smart Africa and Datawise advance dialogue on AI-Ready Data across Africa",
+   "headline_only": true,
+   "id": "0a9ac31077ef",
+   "impact": 3,
+   "location": "Online / empty",
+   "organizers": [
+    "Smart Africa",
+    "Datawise"
+   ],
+   "participation": "Stakeholder dialogue participants; open to outside input",
+   "published": "2026-12-05",
+   "sector": "public services",
+   "snippet": "",
+   "source": "UNESCO AI",
+   "status": "done",
+   "summary": "Smart Africa and Datawise convened a dialogue on AI-Ready Data across Africa, held on 4 December 2026.",
+   "thread": null,
+   "title": "News UNESCO, Smart Africa and Datawise advance dialogue on AI-Ready Data across Africa 4 December 2026",
+   "topics": [
+    "AI safety & security",
+    "Africa policy",
+    "public services"
+   ],
+   "type": "event",
+   "url": "https://www.unesco.org/en/articles/unesco-smart-africa-and-datawise-advance-dialogue-ai-ready-data-across-africa",
+   "v": 3,
+   "why": "This is a governance dialogue on AI data infrastructure in Africa, directly relevant to ILINA's interest in AI for public services and data sovereignty."
+  },
   "0aa40e56acf0": {
    "action": "Monitor for upcoming consultation calls or submission opportunities related to the global AI safety framework.",
    "african_input": false,
@@ -2892,6 +2947,11 @@
    "id": "11d73b366059",
    "status": "skip"
   },
+  "11da5a50c138": {
+   "found": "2026-12-05",
+   "id": "11da5a50c138",
+   "status": "skip"
+  },
   "11f79f6f88ff": {
    "found": "2026-11-30",
    "id": "11f79f6f88ff",
@@ -3238,6 +3298,11 @@
   "15733ead6bb4": {
    "found": "2026-12-04",
    "id": "15733ead6bb4",
+   "status": "skip"
+  },
+  "157cb894c485": {
+   "found": "2026-12-05",
+   "id": "157cb894c485",
    "status": "skip"
   },
   "1585d1674e1a": {
@@ -4258,6 +4323,11 @@
    "v": 3,
    "why": "This represents a continental policy development that could shape AI governance frameworks and create opportunities for African input on AI regulation."
   },
+  "1aa645aa8dea": {
+   "found": "2026-12-05",
+   "id": "1aa645aa8dea",
+   "status": "skip"
+  },
   "1aa754fe5628": {
    "found": "2026-11-25",
    "id": "1aa754fe5628",
@@ -4627,6 +4697,11 @@
    "v": 3,
    "why": "Illustrates AI security and operational risk concerns relevant to ILINA's position on AI safety in fragile states and public services, and highlights the need for context-dependent risk assessment and third-party evaluation."
   },
+  "1ce26efe6c8b": {
+   "found": "2026-12-05",
+   "id": "1ce26efe6c8b",
+   "status": "skip"
+  },
   "1ced7ac5394a": {
    "found": "2026-11-10",
    "id": "1ced7ac5394a",
@@ -4802,6 +4877,11 @@
   "1e822bbb764a": {
    "found": "2026-12-01",
    "id": "1e822bbb764a",
+   "status": "skip"
+  },
+  "1e842ea49cbe": {
+   "found": "2026-12-05",
+   "id": "1e842ea49cbe",
    "status": "skip"
   },
   "1e860245d200": {
@@ -5037,6 +5117,11 @@
   "200acaf90f60": {
    "found": "2026-12-01",
    "id": "200acaf90f60",
+   "status": "skip"
+  },
+  "200cef0e3dff": {
+   "found": "2026-12-05",
+   "id": "200cef0e3dff",
    "status": "skip"
   },
   "20267104c443": {
@@ -6282,6 +6367,11 @@
    "id": "25ea5b9e4ab0",
    "status": "skip"
   },
+  "2601c7391837": {
+   "found": "2026-12-05",
+   "id": "2601c7391837",
+   "status": "skip"
+  },
   "260440808089": {
    "found": "2026-11-25",
    "id": "260440808089",
@@ -6494,6 +6584,11 @@
    "id": "27b0b5755b20",
    "status": "skip"
   },
+  "27b560d3b0f6": {
+   "found": "2026-12-05",
+   "id": "27b560d3b0f6",
+   "status": "skip"
+  },
   "27b9b286312b": {
    "found": "2026-11-11",
    "id": "27b9b286312b",
@@ -6652,6 +6747,11 @@
   "28f50a811f81": {
    "found": "2026-11-30",
    "id": "28f50a811f81",
+   "status": "skip"
+  },
+  "290d95e7f15e": {
+   "found": "2026-12-05",
+   "id": "290d95e7f15e",
    "status": "skip"
   },
   "2910679427c2": {
@@ -6904,6 +7004,11 @@
    "id": "2af4ac56ae4e",
    "status": "skip"
   },
+  "2b1cba1b0557": {
+   "found": "2026-12-05",
+   "id": "2b1cba1b0557",
+   "status": "skip"
+  },
   "2b2289224007": {
    "found": "2026-12-01",
    "id": "2b2289224007",
@@ -7150,6 +7255,11 @@
    "id": "2c1d2957763d",
    "status": "skip"
   },
+  "2c22d6735129": {
+   "found": "2026-12-05",
+   "id": "2c22d6735129",
+   "status": "skip"
+  },
   "2c36542db88e": {
    "found": "2026-12-01",
    "id": "2c36542db88e",
@@ -7305,6 +7415,11 @@
    "id": "2d2456c79bb5",
    "status": "skip"
   },
+  "2d349fbfa1c1": {
+   "found": "2026-12-05",
+   "id": "2d349fbfa1c1",
+   "status": "skip"
+  },
   "2d36fc100957": {
    "found": "2026-11-16",
    "id": "2d36fc100957",
@@ -7363,6 +7478,11 @@
   "2de9363c5055": {
    "found": "2026-11-10",
    "id": "2de9363c5055",
+   "status": "skip"
+  },
+  "2dee6912b983": {
+   "found": "2026-12-05",
+   "id": "2dee6912b983",
    "status": "skip"
   },
   "2df3a82d0695": {
@@ -7429,6 +7549,11 @@
    "id": "2e73458c54f6",
    "status": "skip"
   },
+  "2e81d1796eed": {
+   "found": "2026-12-05",
+   "id": "2e81d1796eed",
+   "status": "skip"
+  },
   "2ed0b6956314": {
    "action": "Submit written input or a pitch to the Algorithmic Review special collection",
    "african_input": true,
@@ -7493,6 +7618,11 @@
    "id": "2f1a552a869e",
    "status": "skip"
   },
+  "2f32e0295a00": {
+   "found": "2026-12-05",
+   "id": "2f32e0295a00",
+   "status": "skip"
+  },
   "2f3e409e2688": {
    "found": "2026-11-23",
    "id": "2f3e409e2688",
@@ -7554,6 +7684,11 @@
    "id": "2f94cf319105",
    "status": "skip"
   },
+  "2f9cc810ef40": {
+   "found": "2026-12-05",
+   "id": "2f9cc810ef40",
+   "status": "skip"
+  },
   "2fa64c3a005e": {
    "found": "2026-11-17",
    "id": "2fa64c3a005e",
@@ -7567,6 +7702,11 @@
   "2fdaec7c2d9b": {
    "found": "2026-11-19",
    "id": "2fdaec7c2d9b",
+   "status": "skip"
+  },
+  "300a82ee6647": {
+   "found": "2026-12-05",
+   "id": "300a82ee6647",
    "status": "skip"
   },
   "300d91101f21": {
@@ -8341,6 +8481,16 @@
   "34d46587374b": {
    "found": "2026-11-27",
    "id": "34d46587374b",
+   "status": "skip"
+  },
+  "34da5160285e": {
+   "found": "2026-12-05",
+   "id": "34da5160285e",
+   "status": "skip"
+  },
+  "34f8f8b42670": {
+   "found": "2026-12-05",
+   "id": "34f8f8b42670",
    "status": "skip"
   },
   "3507cf416cac": {
@@ -9372,6 +9522,11 @@
    "v": 3,
    "why": "AI-driven cyber risks directly threaten fragile states and public services infrastructure that ILINA monitors, and the article documents how AI lowers the skills barrier for hackers enabling larger-scale parallel attacks."
   },
+  "3c0a5dbf597d": {
+   "found": "2026-12-05",
+   "id": "3c0a5dbf597d",
+   "status": "skip"
+  },
   "3c11ed2b4f76": {
    "found": "2026-11-23",
    "id": "3c11ed2b4f76",
@@ -9474,6 +9629,11 @@
    "v": 3,
    "why": "This is an ECA (Economic Commission for Africa)-led event at AfricaIGF, directly aligning with ILINA's priority to convene African government decision makers and multilateral bodies beyond the Global North."
   },
+  "3cd9424d4d98": {
+   "found": "2026-12-05",
+   "id": "3cd9424d4d98",
+   "status": "skip"
+  },
   "3cf5f943ba25": {
    "found": "2026-11-23",
    "id": "3cf5f943ba25",
@@ -9533,6 +9693,11 @@
    "id": "3d2dec824ab7",
    "status": "skip"
   },
+  "3d3205ba1a17": {
+   "found": "2026-12-05",
+   "id": "3d3205ba1a17",
+   "status": "skip"
+  },
   "3d32c498f4de": {
    "action": "Cite in policy memo on AI security in healthcare; monitor for regulatory responses",
    "african_input": false,
@@ -9571,6 +9736,11 @@
    "url": "https://www.healthcareitnews.com/news/improper-ai-use-leads-another-data-incident-more-patient-notifications",
    "v": 3,
    "why": "Illustrates AI security and data governance risks in healthcare settings, relevant to ILINA's position on AI safety in fragile states and context-dependent risk assessment."
+  },
+  "3d377f3b82cd": {
+   "found": "2026-12-05",
+   "id": "3d377f3b82cd",
+   "status": "skip"
   },
   "3d38a2ff8f60": {
    "found": "2026-11-10",
@@ -9919,6 +10089,11 @@
    "id": "3e67299add0b",
    "status": "skip"
   },
+  "3e900368a881": {
+   "found": "2026-12-05",
+   "id": "3e900368a881",
+   "status": "skip"
+  },
   "3e9358ddfa75": {
    "found": "2026-12-01",
    "id": "3e9358ddfa75",
@@ -10141,6 +10316,11 @@
   "3fe17fef4550": {
    "found": "2026-11-27",
    "id": "3fe17fef4550",
+   "status": "skip"
+  },
+  "3fe9429832fb": {
+   "found": "2026-12-05",
+   "id": "3fe9429832fb",
    "status": "skip"
   },
   "400e91b859ee": {
@@ -10534,6 +10714,11 @@
    "url": "https://techcabal.com/2026/11/30/afridata-lagos-free-zone-1bn-data-centre/",
    "v": 3,
    "why": "Advances African digital infrastructure and data sovereignty at scale, directly supporting ILINA's priority of AI improving outcomes in agriculture, healthcare and education on terms that protect African sovereignty."
+  },
+  "42047467eff5": {
+   "found": "2026-12-05",
+   "id": "42047467eff5",
+   "status": "skip"
   },
   "4221d1cd7af8": {
    "found": "2026-11-10",
@@ -11510,6 +11695,46 @@
    "v": 3,
    "why": "As the flagship AI governance convening convened by ITU/UN, it is a key opportunity for African participation and policy engagement, aligning with ILINA's priority to shape global AI governance processes."
   },
+  "47bd8402f217": {
+   "action": "Submit written input to the Senate committee or Kenya's Ministry of ICT on the national AI policy framework.",
+   "african_input": false,
+   "allies": [],
+   "arena": "National government",
+   "countries": [
+    "Kenya"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-05",
+   "group": "government",
+   "headline": "Kenyan Senate Committee Recommends Shelving AI Bill in Favour of National Policy",
+   "headline_only": true,
+   "id": "47bd8402f217",
+   "impact": 3,
+   "location": "",
+   "organizers": [
+    "Kenyan Senate Committee"
+   ],
+   "participation": "",
+   "published": "2026-12-04",
+   "sector": "",
+   "snippet": "",
+   "source": "iAfrica.com (via search)",
+   "status": "done",
+   "summary": "Kenyan Senate committee recommends shelving the AI Bill to prioritize development of a national AI policy instead.",
+   "thread": null,
+   "title": "Kenyan Senate Committee Recommends Shelving AI Bill in Favour of National Policy",
+   "topics": [
+    "Africa policy"
+   ],
+   "type": "policy_change",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkxlTXdfRjljOWNFYzlUaXZXOW9fWkdMWXFLRHFaaWNLRjNSQ2lCMXBfVE81YWRlNEdiUVBza084eVdfM3hTcnVBb1FMZ0JIX1Q1NVE2a0VoZmI2M3J2WWIteUdkSEVJVlRLOXVZQ2d5WlBZZkhyZGpFZ2QxWTRNeWJjd01JeFJyYXdYbTJBSTVuY0xIVXVuTjNnVHBkZGUtaHcw?oc=5",
+   "v": 3,
+   "why": "Affects Kenya's AI regulatory trajectory and offers a chance to influence national policy direction."
+  },
   "47d90357a419": {
    "action": "Monitor for opportunities to contribute to UN discussions on military AI governance or red lines",
    "african_input": false,
@@ -11617,6 +11842,11 @@
   "48431d792b4e": {
    "found": "2026-11-17",
    "id": "48431d792b4e",
+   "status": "skip"
+  },
+  "484e494ce57c": {
+   "found": "2026-12-05",
+   "id": "484e494ce57c",
    "status": "skip"
   },
   "486f891e4aeb": {
@@ -12611,6 +12841,11 @@
    "id": "4ebbdcf70a59",
    "status": "skip"
   },
+  "4ee8cb90e380": {
+   "found": "2026-12-05",
+   "id": "4ee8cb90e380",
+   "status": "skip"
+  },
   "4eef95815a09": {
    "found": "2026-11-19",
    "id": "4eef95815a09",
@@ -12674,6 +12909,11 @@
   "504013a74957": {
    "found": "2026-11-18",
    "id": "504013a74957",
+   "status": "skip"
+  },
+  "504a88cd15c0": {
+   "found": "2026-12-05",
+   "id": "504a88cd15c0",
    "status": "skip"
   },
   "505afecbf67a": {
@@ -12884,6 +13124,11 @@
   "51976c4b62d0": {
    "found": "2026-11-23",
    "id": "51976c4b62d0",
+   "status": "skip"
+  },
+  "51994773e0ad": {
+   "found": "2026-12-05",
+   "id": "51994773e0ad",
    "status": "skip"
   },
   "51a1cdaf803d": {
@@ -13123,6 +13368,51 @@
    "id": "52cab7d5e481",
    "status": "skip"
   },
+  "52da410be911": {
+   "action": "Cite UNESCO's Data Governance Toolkit and position in ILINA policy memos on public services and capacity development; monitor for CSTD submissions to ECOSOC",
+   "african_input": false,
+   "allies": [
+    "African Union"
+   ],
+   "arena": "UN system",
+   "countries": [
+    "Switzerland",
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": "2026-11-06",
+   "event_start": "2026-11-06",
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-05",
+   "group": "multilateral",
+   "headline": "UNESCO joins UN Panel on equitable data governance for sustainable development",
+   "headline_only": false,
+   "id": "52da410be911",
+   "impact": 3,
+   "location": "Geneva, Switzerland",
+   "organizers": [
+    "United Nations Commission on Science and Technology for Development (CSTD)"
+   ],
+   "participation": "UNESCO presented; no public participation call was described in the item",
+   "published": "2026-12-05",
+   "sector": "",
+   "snippet": "",
+   "source": "UNESCO AI",
+   "status": "done",
+   "summary": "UNESCO presented its perspective on data governance for development at the CSTD Inter-sessional Panel in Geneva on 6 November 2026, emphasizing implementation, capacity building, and inclusive data-sharing arrangements.",
+   "thread": null,
+   "title": "News UNESCO joins UN Panel on equitable data governance for sustainable development 4 December 2026",
+   "topics": [
+    "AI safety & security",
+    "Global Dialogue / UN",
+    "evaluations & monitoring"
+   ],
+   "type": "event",
+   "url": "https://www.unesco.org/en/articles/unesco-joins-un-panel-equitable-data-governance-sustainable-development",
+   "v": 3,
+   "why": "This event connects data governance with AI governance, highlighting capacity gaps and the need for Global Majority perspectives—relevant to ILINA's work on AI safety, context-dependent risk assessment, and capacity development."
+  },
   "52ed7471b7ed": {
    "found": "2026-11-10",
    "id": "52ed7471b7ed",
@@ -13188,6 +13478,11 @@
   "5381a52e57c6": {
    "found": "2026-11-30",
    "id": "5381a52e57c6",
+   "status": "skip"
+  },
+  "538419303e6f": {
+   "found": "2026-12-05",
+   "id": "538419303e6f",
    "status": "skip"
   },
   "53a04b20abd6": {
@@ -13872,6 +14167,11 @@
   "56b001c8fb64": {
    "found": "2026-12-01",
    "id": "56b001c8fb64",
+   "status": "skip"
+  },
+  "56c583c41599": {
+   "found": "2026-12-05",
+   "id": "56c583c41599",
    "status": "skip"
   },
   "56e7c80b6691": {
@@ -15011,6 +15311,47 @@
    "id": "5d0081738bdf",
    "status": "skip"
   },
+  "5d02f3811c78": {
+   "action": "",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-05",
+   "group": "people",
+   "headline": "Who Decides? Bridging the Democratic Deficit in AI Governance",
+   "headline_only": true,
+   "id": "5d02f3811c78",
+   "impact": 3,
+   "location": "",
+   "organizers": [
+    "Harvard Kennedy School"
+   ],
+   "participation": "",
+   "published": "2026-12-01",
+   "sector": "",
+   "snippet": "",
+   "source": "Harvard Kennedy School (via search)",
+   "status": "done",
+   "summary": "A news item about bridging the democratic deficit in AI governance, published by Harvard Kennedy School.",
+   "thread": null,
+   "title": "Who Decides? Bridging the Democratic Deficit in AI Governance",
+   "topics": [
+    "AI safety & security",
+    "Global Dialogue / UN"
+   ],
+   "type": "field",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3VCZDE0ZzhHZ2dicDA1ZnZtTzExS05QRE15d3hhUXdKX05ma0cxbFhDb0trQ3htcHZNd0Nqa0llR25TWHdOUnpMSXZnQkk1MkJOS3BGS1BEWUxDN1VVcW1WZ0h1YkFoSWRQS1prLVlzTlN2ZkdUVDVFdlZCeTlhQmcyRk1zMi1jRUhWNEVXV2lQeDN5RE5POWVmWlNXTnJrYmw5dGk4QTBHellWeVNZZWpFWnhTeV9aRVE?oc=5",
+   "v": 3,
+   "why": "Raises questions about governance legitimacy and participation, which relates to ILINA's interest in African representation in global AI policy processes."
+  },
   "5d31fe2d5119": {
    "found": "2026-10-28",
    "id": "5d31fe2d5119",
@@ -15024,6 +15365,11 @@
   "5d4c724be6ec": {
    "found": "2026-12-04",
    "id": "5d4c724be6ec",
+   "status": "skip"
+  },
+  "5d638dde6423": {
+   "found": "2026-12-05",
+   "id": "5d638dde6423",
    "status": "skip"
   },
   "5d6b813f17aa": {
@@ -15413,6 +15759,11 @@
    "id": "5f63ae84e339",
    "status": "skip"
   },
+  "5fa1a1f4b627": {
+   "found": "2026-12-05",
+   "id": "5fa1a1f4b627",
+   "status": "skip"
+  },
   "5fa742d74483": {
    "found": "2026-11-19",
    "id": "5fa742d74483",
@@ -15727,6 +16078,11 @@
    "v": 3,
    "why": "Data sovereignty is a critical governance issue for Africa, directly impacting AI development, deployment, and national control over data resources, aligning with ILINA's focus on African sovereignty and capacity building."
   },
+  "62be3915e391": {
+   "found": "2026-12-05",
+   "id": "62be3915e391",
+   "status": "skip"
+  },
   "62ead1a91927": {
    "found": "2026-11-10",
    "id": "62ead1a91927",
@@ -15770,6 +16126,11 @@
   "638fa22eafb6": {
    "found": "2026-11-11",
    "id": "638fa22eafb6",
+   "status": "skip"
+  },
+  "63c648fcc45a": {
+   "found": "2026-12-05",
+   "id": "63c648fcc45a",
    "status": "skip"
   },
   "63dbb7ae7ad8": {
@@ -15950,9 +16311,19 @@
    "v": 3,
    "why": "This is a UN-led AI safety summit in the Global South (Barbados), directly relevant to ILINA's interest in events beyond the Global North and Africa's role in shaping frontier AI governance."
   },
+  "65258e69117f": {
+   "found": "2026-12-05",
+   "id": "65258e69117f",
+   "status": "skip"
+  },
   "652c2309223e": {
    "found": "2026-11-16",
    "id": "652c2309223e",
+   "status": "skip"
+  },
+  "653887480418": {
+   "found": "2026-12-05",
+   "id": "653887480418",
    "status": "skip"
   },
   "6571a61776d1": {
@@ -16010,9 +16381,19 @@
    "id": "65daca45cc5b",
    "status": "skip"
   },
+  "6601272c20d0": {
+   "found": "2026-12-05",
+   "id": "6601272c20d0",
+   "status": "skip"
+  },
   "66102f2efd19": {
    "found": "2026-11-27",
    "id": "66102f2efd19",
+   "status": "skip"
+  },
+  "6610cecf478a": {
+   "found": "2026-12-05",
+   "id": "6610cecf478a",
    "status": "skip"
   },
   "66202c263d26": {
@@ -16052,6 +16433,11 @@
    "url": "https://apnews.com/article/cyberattack-european-union-artificial-intelligence-ai-79705095e8141cd650196dbff1cf3c70",
    "v": 3,
    "why": "Illustrates AI security risks in fragile institutional contexts, relevant to ILINA's AI security and frontier risks position."
+  },
+  "664dfc8fb8ad": {
+   "found": "2026-12-05",
+   "id": "664dfc8fb8ad",
+   "status": "skip"
   },
   "66826a76e409": {
    "action": "Monitor for details on the initiative's scope, funding, and participation opportunities; assess relevance for ILINA's public service and capacity development positions.",
@@ -16403,6 +16789,11 @@
    "id": "680b35173b97",
    "status": "skip"
   },
+  "680f1f1f694c": {
+   "found": "2026-12-05",
+   "id": "680f1f1f694c",
+   "status": "skip"
+  },
   "682056e8e128": {
    "found": "2026-11-14",
    "id": "682056e8e128",
@@ -16446,6 +16837,11 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNF94MkFnMndIUXN0MHdOMGtENEpibm01ek9YZlI2aFFobnd5VGVpYjBuSWp0SUw0V1FLUU1mUmtPQktnc3pwa3BGUmNWQ3AzczhCVjRIWEZWUFBzWDZIZkhEaXRMb2hXMFhKSGpmYTBPcUszN1NJUXBZTElQUjIwa3dLRnFWLTdjM3BoQVpOTTRCYkU?oc=5",
    "v": 3,
    "why": "This is a national AI policy development in Africa, directly relevant to ILINA's focus on African countries shaping frontier AI development and deployment."
+  },
+  "6858d5173359": {
+   "found": "2026-12-05",
+   "id": "6858d5173359",
+   "status": "skip"
   },
   "686deeb26864": {
    "found": "2026-11-11",
@@ -16639,6 +17035,11 @@
    "id": "69481fd40594",
    "status": "skip"
   },
+  "694b4b4ba5df": {
+   "found": "2026-12-05",
+   "id": "694b4b4ba5df",
+   "status": "skip"
+  },
   "694f25cb2fc9": {
    "found": "2026-12-01",
    "id": "694f25cb2fc9",
@@ -16818,6 +17219,11 @@
    "id": "6ad8b25d9470",
    "status": "skip"
   },
+  "6add8f7494aa": {
+   "found": "2026-12-05",
+   "id": "6add8f7494aa",
+   "status": "skip"
+  },
   "6b281c6986bb": {
    "found": "2026-12-01",
    "id": "6b281c6986bb",
@@ -16968,6 +17374,16 @@
    "id": "6c6c1b1b0c42",
    "status": "skip"
   },
+  "6c7d117aaa8b": {
+   "found": "2026-12-05",
+   "id": "6c7d117aaa8b",
+   "status": "skip"
+  },
+  "6c86fab1078b": {
+   "found": "2026-12-05",
+   "id": "6c86fab1078b",
+   "status": "skip"
+  },
   "6c9c9d095622": {
    "action": "Monitor for country-specific RAM processes that may open calls for input or stakeholder participation.",
    "african_input": false,
@@ -17094,6 +17510,11 @@
   "6d43c73bd467": {
    "found": "2026-11-11",
    "id": "6d43c73bd467",
+   "status": "skip"
+  },
+  "6d5e2d943f30": {
+   "found": "2026-12-05",
+   "id": "6d5e2d943f30",
    "status": "skip"
   },
   "6d60c87b009c": {
@@ -17240,6 +17661,52 @@
    "id": "6ec3eca9524e",
    "status": "skip"
   },
+  "6ecb3f30aee4": {
+   "action": "Monitor for further details on the call, submission windows, or position papers; consider submitting ILINA's policy positions on AI for agriculture, healthcare, and education.",
+   "african_input": true,
+   "allies": [],
+   "arena": "African regional bloc",
+   "countries": [
+    "Africa"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-05",
+   "group": "multilateral",
+   "headline": "Pan-African Parliament calls for stronger AI governance and infrastructure",
+   "headline_only": true,
+   "id": "6ecb3f30aee4",
+   "impact": 3,
+   "location": "",
+   "organizers": [
+    "Pan-African Parliament"
+   ],
+   "participation": "",
+   "published": "2026-12-04",
+   "sector": "",
+   "snippet": "",
+   "source": "Digital Watch Observatory (via search)",
+   "status": "done",
+   "summary": "The Pan-African Parliament has called for stronger AI governance and infrastructure, signalling a continental push for policy development.",
+   "thread": null,
+   "title": "Pan-African Parliament calls for stronger AI governance and infrastructure",
+   "topics": [
+    "AI safety & security",
+    "Africa policy"
+   ],
+   "type": "event",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTLVdEcmVQck5mYV9qaENiTEtLRm1HYTBJeTkzMmU0WjNsTTgxb1lyMmFSSlBBQnJqVlRoRWQzckFNZ2dQaDBQVGstN3lnWnNFbDJ2a2w2RzBzM0xtcURrX1BZTEtHWHg5enYtVVZMRHpnWkdVQTBzUEtvbEI?oc=5",
+   "v": 3,
+   "why": "This is a continental governance signal from the Pan-African Parliament, directly relevant to ILINA's focus on African policy influence and governance."
+  },
+  "6ece4c78eb7a": {
+   "found": "2026-12-05",
+   "id": "6ece4c78eb7a",
+   "status": "skip"
+  },
   "6ee1a7a813d9": {
    "found": "2026-11-10",
    "id": "6ee1a7a813d9",
@@ -17332,6 +17799,11 @@
   "6fae32012dbf": {
    "found": "2026-11-16",
    "id": "6fae32012dbf",
+   "status": "skip"
+  },
+  "6fb1e68261bc": {
+   "found": "2026-12-05",
+   "id": "6fb1e68261bc",
    "status": "skip"
   },
   "6fd6ad7938fa": {
@@ -17576,6 +18048,11 @@
    "url": "https://x.com/ODET_UN/status/2126707699047915949",
    "v": 3,
    "why": "This is a concrete call for input with a submission deadline that aligns with ILINA's interest in African governance representation and participation in global digital cooperation processes."
+  },
+  "711a5178f14f": {
+   "found": "2026-12-05",
+   "id": "711a5178f14f",
+   "status": "skip"
   },
   "711e85425c9b": {
    "found": "2026-11-23",
@@ -17829,6 +18306,44 @@
    "id": "72a4eecaea05",
    "status": "skip"
   },
+  "72a5f7710fee": {
+   "action": "",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 2,
+   "found": "2026-12-05",
+   "group": "tracker",
+   "headline": "Amodei calls for legal limits on frontier AI development",
+   "headline_only": true,
+   "id": "72a5f7710fee",
+   "impact": 3,
+   "location": "",
+   "organizers": [],
+   "participation": "",
+   "published": "2026-12-03",
+   "sector": "",
+   "snippet": "",
+   "source": "Governance Intelligence (via search)",
+   "status": "done",
+   "summary": "Anthropic CEO Dario Amodei has called for legal limits on the development of frontier AI systems, indicating a push for regulatory constraints on advanced AI capabilities.",
+   "thread": null,
+   "title": "Amodei calls for legal limits on frontier AI development",
+   "topics": [
+    "AI safety & security"
+   ],
+   "type": "field",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGdvVTNDaVVzNnBKWHVqU0FER1R0LUZPWU9lZXZna2IxSUtUNU5ZRnlMSTkta1ZIdWxmY1hKSXY5UjVsajB3WkZlWXNQOTUxMjk1aWtKVFNhcy1vSjh2TVJ0dlJYTVBLVHltTklPTWtONjYzTHI0eTBsbi1jcDJzZXBFcGIyTC15djI3VkxZY25DWUR2TXlHSUtob0RZZw?oc=5",
+   "v": 3,
+   "why": "This contributes to the ongoing debate on AI safety and frontier AI governance, which relates to ILINA's position on AI safety and security given fragile states and context-dependent risk assessment."
+  },
   "72b97c5db16e": {
    "found": "2026-11-23",
    "id": "72b97c5db16e",
@@ -18065,6 +18580,11 @@
    "id": "74a93a493cdc",
    "status": "skip"
   },
+  "74aad6fec272": {
+   "found": "2026-12-05",
+   "id": "74aad6fec272",
+   "status": "skip"
+  },
   "74c6da98b796": {
    "found": "2026-11-23",
    "id": "74c6da98b796",
@@ -18130,6 +18650,11 @@
   "74eb27842ad6": {
    "found": "2026-11-28",
    "id": "74eb27842ad6",
+   "status": "skip"
+  },
+  "74f4fec1f280": {
+   "found": "2026-12-05",
+   "id": "74f4fec1f280",
    "status": "skip"
   },
   "74fccbc0ee03": {
@@ -18350,6 +18875,11 @@
   "761f770bbea0": {
    "found": "2026-11-17",
    "id": "761f770bbea0",
+   "status": "skip"
+  },
+  "76224094b49c": {
+   "found": "2026-12-05",
+   "id": "76224094b49c",
    "status": "skip"
   },
   "765056e4e4ca": {
@@ -18666,6 +19196,11 @@
   "7725a5304ac9": {
    "found": "2026-11-10",
    "id": "7725a5304ac9",
+   "status": "skip"
+  },
+  "7725eb46be6e": {
+   "found": "2026-12-05",
+   "id": "7725eb46be6e",
    "status": "skip"
   },
   "77287d02bfb7": {
@@ -19000,6 +19535,11 @@
    "id": "79040f3b1f62",
    "status": "skip"
   },
+  "79273fd14aeb": {
+   "found": "2026-12-05",
+   "id": "79273fd14aeb",
+   "status": "skip"
+  },
   "7928ad65c217": {
    "found": "2026-11-19",
    "id": "7928ad65c217",
@@ -19281,6 +19821,11 @@
    "id": "7b0c683c41f9",
    "status": "skip"
   },
+  "7b12a8eae6fe": {
+   "found": "2026-12-05",
+   "id": "7b12a8eae6fe",
+   "status": "skip"
+  },
   "7b31548016ee": {
    "found": "2026-11-12",
    "id": "7b31548016ee",
@@ -19337,6 +19882,11 @@
    "url": "https://www.fathom.news/ai-agent-exploits-epoch-website/",
    "v": 3,
    "why": "Illustrates AI security risks in frontier model evaluations, relevant to ILINA's position on AI safety and AI security given fragile states and third-party evaluations."
+  },
+  "7b7255977a7f": {
+   "found": "2026-12-05",
+   "id": "7b7255977a7f",
+   "status": "skip"
   },
   "7b72abbec99e": {
    "found": "2026-10-28",
@@ -19849,6 +20399,16 @@
    "id": "7dfe79727ce9",
    "status": "skip"
   },
+  "7e1a77681ee2": {
+   "found": "2026-12-05",
+   "id": "7e1a77681ee2",
+   "status": "skip"
+  },
+  "7e6c87032d0e": {
+   "found": "2026-12-05",
+   "id": "7e6c87032d0e",
+   "status": "skip"
+  },
   "7e9c5b23649e": {
    "found": "2026-11-10",
    "id": "7e9c5b23649e",
@@ -20064,6 +20624,46 @@
    "found": "2026-11-10",
    "id": "80442cc1474a",
    "status": "skip"
+  },
+  "805d469f21df": {
+   "action": "Monitor for specific committee invitations or public participation calls related to the examination.",
+   "african_input": false,
+   "allies": [],
+   "arena": "National government",
+   "countries": [
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-05",
+   "group": "tracker",
+   "headline": "House to Examine AI Safety as States Move to Regulate Technology",
+   "headline_only": true,
+   "id": "805d469f21df",
+   "impact": 3,
+   "location": "",
+   "organizers": [
+    "House of Representatives"
+   ],
+   "participation": "",
+   "published": "2026-12-04",
+   "sector": "",
+   "snippet": "",
+   "source": "Legis1 (via search)",
+   "status": "done",
+   "summary": "The House of Representatives will examine AI safety as states move to regulate the technology.",
+   "thread": null,
+   "title": "House to Examine AI Safety as States Move to Regulate Technology",
+   "topics": [
+    "AI safety & security"
+   ],
+   "type": "field",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Db3F4ODN1WVNTQ3lEWDZKb0FyTUlJQndmdzAyQjloeUpTcE1QR0VERkpmdmNDaE14VWRzanVSem1YWkVrNlA0WUVMMXEtV0hRTTctQzBqaGhVa0VHWTNUc0p5Y1JoLXBmNlE2UV9XYXlnU2wzRC1LOA?oc=5",
+   "v": 3,
+   "why": "This indicates a developing regulatory environment for AI safety at the national level, which could create opportunities for input on policy formulation."
   },
   "807fd1baf6a9": {
    "found": "2026-12-04",
@@ -20463,6 +21063,11 @@
    "id": "82ba2d6551bf",
    "status": "skip"
   },
+  "82ba45cb9d07": {
+   "found": "2026-12-05",
+   "id": "82ba45cb9d07",
+   "status": "skip"
+  },
   "82cc7d937a2e": {
    "found": "2026-11-13",
    "id": "82cc7d937a2e",
@@ -20716,6 +21321,44 @@
    "found": "2026-11-18",
    "id": "84afaf8bcb1b",
    "status": "skip"
+  },
+  "84c30bc37729": {
+   "action": "Monitor the draft for opportunities to contribute African perspectives or submit input during consultation phases.",
+   "african_input": false,
+   "allies": [],
+   "arena": "National government",
+   "countries": [
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-05",
+   "group": "tracker",
+   "headline": "Lawmakers publish AI safety draft requiring outside checks on powerful systems",
+   "headline_only": true,
+   "id": "84c30bc37729",
+   "impact": 3,
+   "location": null,
+   "organizers": [],
+   "participation": "",
+   "published": "2026-12-04",
+   "sector": "",
+   "snippet": "",
+   "source": "Superpower Daily (via search)",
+   "status": "done",
+   "summary": "Lawmakers have published a draft AI safety framework that requires external checks on powerful AI systems, indicating a move toward external oversight of frontier AI.",
+   "thread": null,
+   "title": "Lawmakers publish AI safety draft requiring outside checks on powerful systems",
+   "topics": [
+    "AI safety & security"
+   ],
+   "type": "call_for_input",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlZxNFgwLTBldHZodDhfVnRrS0xWaldwUHM0Q0U2Q1otOW1YSG9lTHJGMGdRM3FnSWY3d3c0WHFIa0h3RTJFOTZ3UjVON2JaYVc1S1ZjczVGN0F2NzJ1WUFDUzFnNlhONzY2T2FYSWxManhIZW42aUp1V0oyTFo0VXRWbDR2bGczUU81ZHBFVGZaMGxLYm8wajNjSTNFcDMxTGdTYk1LZnhJTzlvSnBkUTdB?oc=5",
+   "v": 3,
+   "why": "This draft could shape future AI safety regulations and oversight mechanisms, which is relevant to ILINA's focus on AI safety and governance frameworks."
   },
   "8512f43a41b9": {
    "found": "2026-12-01",
@@ -21035,6 +21678,11 @@
    "id": "862f2dd49595",
    "status": "skip"
   },
+  "86329fe14f5a": {
+   "found": "2026-12-05",
+   "id": "86329fe14f5a",
+   "status": "skip"
+  },
   "86466a0150f2": {
    "action": "Monitor for follow-up policy processes or consultation calls from the AU.",
    "african_input": false,
@@ -21199,6 +21847,11 @@
   "8775e8ee03b3": {
    "found": "2026-12-01",
    "id": "8775e8ee03b3",
+   "status": "skip"
+  },
+  "87991cc21423": {
+   "found": "2026-12-05",
+   "id": "87991cc21423",
    "status": "skip"
   },
   "87d7014c15ee": {
@@ -21901,6 +22554,11 @@
    "id": "8cc478a14bca",
    "status": "skip"
   },
+  "8d0c87581fc8": {
+   "found": "2026-12-05",
+   "id": "8d0c87581fc8",
+   "status": "skip"
+  },
   "8d5f783ae04a": {
    "found": "2026-11-12",
    "id": "8d5f783ae04a",
@@ -21914,6 +22572,11 @@
   "8dabf0038fb3": {
    "found": "2026-11-30",
    "id": "8dabf0038fb3",
+   "status": "skip"
+  },
+  "8db1edda4608": {
+   "found": "2026-12-05",
+   "id": "8db1edda4608",
    "status": "skip"
   },
   "8dd3fee3a945": {
@@ -22187,6 +22850,11 @@
   "8eabea725f0d": {
    "found": "2026-11-23",
    "id": "8eabea725f0d",
+   "status": "skip"
+  },
+  "8ec00c4ae247": {
+   "found": "2026-12-05",
+   "id": "8ec00c4ae247",
    "status": "skip"
   },
   "8ed06e62f513": {
@@ -22503,6 +23171,11 @@
   "91e58e2ea930": {
    "found": "2026-11-23",
    "id": "91e58e2ea930",
+   "status": "skip"
+  },
+  "91f63e25b668": {
+   "found": "2026-12-05",
+   "id": "91f63e25b668",
    "status": "skip"
   },
   "91ff3151b1c7": {
@@ -23191,6 +23864,11 @@
    "id": "97b876a0977a",
    "status": "skip"
   },
+  "97d3a14d1b08": {
+   "found": "2026-12-05",
+   "id": "97d3a14d1b08",
+   "status": "skip"
+  },
   "97ed0f0b8516": {
    "found": "2026-12-01",
    "id": "97ed0f0b8516",
@@ -23309,6 +23987,11 @@
    "id": "98c28dbaae17",
    "status": "skip"
   },
+  "98c94a157bb3": {
+   "found": "2026-12-05",
+   "id": "98c94a157bb3",
+   "status": "skip"
+  },
   "98d097bc986f": {
    "found": "2026-11-27",
    "id": "98d097bc986f",
@@ -23406,6 +24089,11 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTk45RGN6UTRQWVBqeUo3eXBadUlhcFltVFNSaXpSa0cxU0wxMDlSY0ZfODhEWHJELWh6TE1WUUVkM24tV01QWlREbElSYm1RVGZ3UXJpR1V5ZUpIYkpyd0s5OWp1amJsR2xSendaUjJIdWYxRjl4UGR2NkpGWlFldXFHcw?oc=5",
    "v": 3,
    "why": "This is a direct call for African government policy input, which is ILINA's top priority for African participation in AI governance."
+  },
+  "992c019f5690": {
+   "found": "2026-12-05",
+   "id": "992c019f5690",
+   "status": "skip"
   },
   "993c1394d1bd": {
    "found": "2026-11-23",
@@ -23632,6 +24320,11 @@
   "9a989fdc8663": {
    "found": "2026-12-01",
    "id": "9a989fdc8663",
+   "status": "skip"
+  },
+  "9a9b04635d24": {
+   "found": "2026-12-05",
+   "id": "9a9b04635d24",
    "status": "skip"
   },
   "9aa0ce2b4d3a": {
@@ -23870,6 +24563,11 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjc1VGU2cVMtQW11WkVhZ29RaHd2d3h6S3JrTThvS0JBdjFVMXpzdS1xNkk1RFM2LWlKemZtMlNVOWQ1NnB1aTdPdHA4V25qcTZYVDR2dDMxV2k4UXdyTkoydzdFWnRDLWtoN2ljc0M1d1ZBR2NleTIxVkxPdWN2N2x0NE1sVnhLWXR6WmxhVjdwNmkxRGc?oc=5",
    "v": 3,
    "why": "Directly relates to AI infrastructure and cross-border collaboration relevant to ILINA's interest in shared compute and regional datasets."
+  },
+  "9d2088865661": {
+   "found": "2026-12-05",
+   "id": "9d2088865661",
+   "status": "skip"
   },
   "9d2319aaac4b": {
    "action": "Submit written input via the survey link",
@@ -24517,6 +25215,11 @@
    "id": "a1bdcbbd577e",
    "status": "skip"
   },
+  "a1cc83499274": {
+   "found": "2026-12-05",
+   "id": "a1cc83499274",
+   "status": "skip"
+  },
   "a1dbd27bdd93": {
    "found": "2026-11-30",
    "id": "a1dbd27bdd93",
@@ -25064,6 +25767,11 @@
    "id": "a47d9b912d0c",
    "status": "skip"
   },
+  "a4803d1cd827": {
+   "found": "2026-12-05",
+   "id": "a4803d1cd827",
+   "status": "skip"
+  },
   "a48977cd0984": {
    "found": "2026-11-17",
    "id": "a48977cd0984",
@@ -25304,6 +26012,11 @@
    "id": "a6807df4fcfe",
    "status": "skip"
   },
+  "a68989466185": {
+   "found": "2026-12-05",
+   "id": "a68989466185",
+   "status": "skip"
+  },
   "a68ebc0aa48d": {
    "found": "2026-11-27",
    "id": "a68ebc0aa48d",
@@ -25374,6 +26087,11 @@
   "a6d513ef7a34": {
    "found": "2026-12-01",
    "id": "a6d513ef7a34",
+   "status": "skip"
+  },
+  "a6e6c7546474": {
+   "found": "2026-12-05",
+   "id": "a6e6c7546474",
    "status": "skip"
   },
   "a6f4b0bb39b6": {
@@ -25729,6 +26447,46 @@
    "found": "2026-11-10",
    "id": "a8c1b44a4a09",
    "status": "skip"
+  },
+  "a944a12eab07": {
+   "action": "Monitor for policy implications and potential consultation opportunities",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "Canada"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-05",
+   "group": "tracker",
+   "headline": "Canada's AI safety institute says to assume AI agents can break out",
+   "headline_only": true,
+   "id": "a944a12eab07",
+   "impact": 3,
+   "location": null,
+   "organizers": [
+    "Canada's AI safety institute"
+   ],
+   "participation": null,
+   "published": "2026-12-04",
+   "sector": "security",
+   "snippet": "",
+   "source": "MLQ.ai (via search)",
+   "status": "done",
+   "summary": "Canada's AI safety institute has stated that AI agents should be assumed capable of breaking out of controlled environments, indicating a significant finding on AI security and frontier AI risks.",
+   "thread": null,
+   "title": "Canada's AI safety institute says to assume AI agents can break out",
+   "topics": [
+    "AI safety & security"
+   ],
+   "type": "science",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWHZOdFo0TmtvMU5ROUliY0JSZDFGd0thSEszMmRtR1FLTC1ZSG11RG9tQkR5VGpjMzdhRDFGRmFIUkdleWVlNlVnQW9aR2RGU1hBZ0ZUVUtRS09iYzN4LUNZVzF2VW9ubU5xc3ZtazZkRm8zREVzU091NmsyR2NRYVhBNmhwdlVzSXhjQ3Bzak8?oc=5",
+   "v": 3,
+   "why": "This directly relates to AI safety and security, which is one of ILINA's key positions, particularly concerning fragile states and AI-enabled cyber threats."
   },
   "a94c0f950219": {
    "found": "2026-11-23",
@@ -26934,6 +27692,11 @@
    "id": "b10194052a86",
    "status": "skip"
   },
+  "b12c5510c81c": {
+   "found": "2026-12-05",
+   "id": "b12c5510c81c",
+   "status": "skip"
+  },
   "b140196ae229": {
    "found": "2026-11-20",
    "id": "b140196ae229",
@@ -26968,6 +27731,44 @@
    "found": "2026-11-13",
    "id": "b1de7d5a4b91",
    "status": "skip"
+  },
+  "b1f0fac54728": {
+   "action": "Monitor for consultation calls or submission opportunities related to the policy fix",
+   "african_input": false,
+   "allies": [],
+   "arena": "National government",
+   "countries": [
+    "South Africa"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-05",
+   "group": "government",
+   "headline": "Deadline to fix South Africa’s botched AI policy announced",
+   "headline_only": true,
+   "id": "b1f0fac54728",
+   "impact": 3,
+   "location": "",
+   "organizers": [],
+   "participation": "",
+   "published": "2026-05-26",
+   "sector": "",
+   "snippet": "",
+   "source": "MyBroadband (via search)",
+   "status": "done",
+   "summary": "A deadline has been announced to fix South Africa's AI policy, which was previously described as botched.",
+   "thread": null,
+   "title": "Deadline to fix South Africa’s botched AI policy announced",
+   "topics": [
+    "Africa policy"
+   ],
+   "type": "call_for_input",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaVk1Y0pfSHlqRUJoNmlfYVpzZXpvcDFjSXlDOGFvaFBnSzFES3FIQzIxVmZwNDVTQm1OeFphVk8wZzV3bVhhdnVuT0U0cnRXeG5qMW5yN0F1bjJpekh0UnJnU1RRcUlHTjVkYlRITlJua3NBMUJwd1lMNHRMUXBhZG1kaGtyOFBWNm4wanhFaHItMHlzSnpLTkl3Y0lJSTlvSS1RLUI4Y0pQdk9QNFFlag?oc=5",
+   "v": 3,
+   "why": "This relates to AI policy formulation in Africa, specifically South Africa, which is a key area for ILINA's work on governance and sovereignty."
   },
   "b20292acde1a": {
    "found": "2026-12-01",
@@ -27143,6 +27944,11 @@
   "b2a4383e9071": {
    "found": "2026-11-10",
    "id": "b2a4383e9071",
+   "status": "skip"
+  },
+  "b2b65f930a4c": {
+   "found": "2026-12-05",
+   "id": "b2b65f930a4c",
    "status": "skip"
   },
   "b2c96bb60f44": {
@@ -27464,6 +28270,11 @@
    "id": "b527b6f0ddce",
    "status": "skip"
   },
+  "b531afd9bde6": {
+   "found": "2026-12-05",
+   "id": "b531afd9bde6",
+   "status": "skip"
+  },
   "b55b72d61b15": {
    "found": "2026-11-10",
    "id": "b55b72d61b15",
@@ -27615,6 +28426,11 @@
    "url": "https://opportunitydesk.org/2026/12/01/changemakers-for-responsible-tech-ai-2027/",
    "v": 3,
    "why": "ILINA prioritises African governance representation and cross-border funding streams for the Global Fund for AI Capacity Development; this opportunity could connect African innovators to capacity building and networks relevant to those goals."
+  },
+  "b631089435f3": {
+   "found": "2026-12-05",
+   "id": "b631089435f3",
+   "status": "skip"
   },
   "b64e00ec51d0": {
    "found": "2026-12-03",
@@ -29539,6 +30355,11 @@
    "id": "c35a0b91200d",
    "status": "skip"
   },
+  "c36448acb61f": {
+   "found": "2026-12-05",
+   "id": "c36448acb61f",
+   "status": "skip"
+  },
   "c36c87c7b968": {
    "found": "2026-11-24",
    "id": "c36c87c7b968",
@@ -30186,6 +31007,16 @@
    "v": 3,
    "why": "ILINA prioritises African countries shaping frontier AI development; Benin's explicit testbed ambition and cybersecurity-first approach directly relates to governance, data sovereignty, and capacity building priorities."
   },
+  "c77377c0677f": {
+   "found": "2026-12-05",
+   "id": "c77377c0677f",
+   "status": "skip"
+  },
+  "c7d096064d38": {
+   "found": "2026-12-05",
+   "id": "c7d096064d38",
+   "status": "skip"
+  },
   "c7d3db2363d7": {
    "action": "Monitor the framework development process and identify entry points for ILINA contributions",
    "african_input": false,
@@ -30245,6 +31076,11 @@
   "c8164d843796": {
    "found": "2026-11-20",
    "id": "c8164d843796",
+   "status": "skip"
+  },
+  "c826eafded6e": {
+   "found": "2026-12-05",
+   "id": "c826eafded6e",
    "status": "skip"
   },
   "c8567ed37379": {
@@ -30727,6 +31563,11 @@
    "v": 3,
    "why": "The event convened African stakeholders including judiciary and civil society to discuss AI safety risks and governance, aligning with ILINA's priority of context-dependent risk assessment and African participation in frontier AI governance."
   },
+  "cab661535162": {
+   "found": "2026-12-05",
+   "id": "cab661535162",
+   "status": "skip"
+  },
   "cac8fc37b9ec": {
    "found": "2026-11-10",
    "id": "cac8fc37b9ec",
@@ -30747,6 +31588,11 @@
    "id": "cb29f336868a",
    "status": "skip"
   },
+  "cb3fda48b4db": {
+   "found": "2026-12-05",
+   "id": "cb3fda48b4db",
+   "status": "skip"
+  },
   "cb5030d18ba6": {
    "found": "2026-12-01",
    "id": "cb5030d18ba6",
@@ -30760,6 +31606,11 @@
   "cb99e2baa62e": {
    "found": "2026-11-23",
    "id": "cb99e2baa62e",
+   "status": "skip"
+  },
+  "cbb2817876a8": {
+   "found": "2026-12-05",
+   "id": "cbb2817876a8",
    "status": "skip"
   },
   "cbd4534d9410": {
@@ -31345,6 +32196,11 @@
    "url": "https://x.com/MoICTKenya/status/2126332822696714652",
    "v": 3,
    "why": "Direct engagement between Kenya's AI governance leadership and parliament, aligning with ILINA's priority of African policy formulation and public participation."
+  },
+  "ce8ad275f616": {
+   "found": "2026-12-05",
+   "id": "ce8ad275f616",
+   "status": "skip"
   },
   "ce907c0de7cf": {
    "found": "2026-11-28",
@@ -32370,6 +33226,11 @@
    "v": 3,
    "why": "Convenes African government decision makers and multilateral bodies with a governance track, aligning with ILINA's priority to connect policy and practice across Africa."
   },
+  "d4c7df19c8cb": {
+   "found": "2026-12-05",
+   "id": "d4c7df19c8cb",
+   "status": "skip"
+  },
   "d4dff498ce8c": {
    "found": "2026-11-10",
    "id": "d4dff498ce8c",
@@ -32748,6 +33609,11 @@
    "id": "d6cc0cf15bf3",
    "status": "skip"
   },
+  "d6dc55192139": {
+   "found": "2026-12-05",
+   "id": "d6dc55192139",
+   "status": "skip"
+  },
   "d6e650543514": {
    "found": "2026-11-10",
    "id": "d6e650543514",
@@ -32944,6 +33810,11 @@
    "id": "d851501add98",
    "status": "skip"
   },
+  "d85df169f93c": {
+   "found": "2026-12-05",
+   "id": "d85df169f93c",
+   "status": "skip"
+  },
   "d85f51abcf12": {
    "found": "2026-11-20",
    "id": "d85f51abcf12",
@@ -33095,6 +33966,11 @@
   "d9014271bb25": {
    "found": "2026-11-17",
    "id": "d9014271bb25",
+   "status": "skip"
+  },
+  "d90c4e1811b3": {
+   "found": "2026-12-05",
+   "id": "d90c4e1811b3",
    "status": "skip"
   },
   "d919366bf627": {
@@ -33340,6 +34216,11 @@
   "da65733b9e93": {
    "found": "2026-12-03",
    "id": "da65733b9e93",
+   "status": "skip"
+  },
+  "da716bc79a52": {
+   "found": "2026-12-05",
+   "id": "da716bc79a52",
    "status": "skip"
   },
   "da7559f5985b": {
@@ -33670,6 +34551,11 @@
    "v": 3,
    "why": "Vodacom's position on African-centric AI governance is directly relevant to ILINA's priority of African countries shaping frontier AI development and deployment."
   },
+  "dc4b9e35c47e": {
+   "found": "2026-12-05",
+   "id": "dc4b9e35c47e",
+   "status": "skip"
+  },
   "dc4c4975503b": {
    "found": "2026-11-10",
    "id": "dc4c4975503b",
@@ -33811,6 +34697,11 @@
   "dd5581742b49": {
    "found": "2026-11-17",
    "id": "dd5581742b49",
+   "status": "skip"
+  },
+  "dd59fdc84dc8": {
+   "found": "2026-12-05",
+   "id": "dd59fdc84dc8",
    "status": "skip"
   },
   "dd68d8e50b29": {
@@ -34059,6 +34950,42 @@
    "found": "2026-12-01",
    "id": "de93942f6f11",
    "status": "skip"
+  },
+  "de9f2fcc171f": {
+   "action": "Apply to the fellowship programme",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-05",
+   "group": "opportunities",
+   "headline": "Open Call for Fellowship Applications, 2027-2028",
+   "headline_only": true,
+   "id": "de9f2fcc171f",
+   "impact": 3,
+   "location": null,
+   "organizers": [],
+   "participation": null,
+   "published": "2026-12-02",
+   "sector": "",
+   "snippet": "",
+   "source": "Berkman Klein Center (via search)",
+   "status": "done",
+   "summary": "An open call for fellowship applications for the 2027-2028 cycle has been published.",
+   "thread": null,
+   "title": "Open Call for Fellowship Applications, 2027-2028",
+   "topics": [
+    "AI safety & security"
+   ],
+   "type": "call_for_input",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BMzdJYVItbldPRzBWOHdtZUt2T1hIQV9OQ3lWaGlxTmNyZzlQRHQ2bFpFRXBhM0JRZWhCZUwyeDdGNlhFUy1fWnVYQ1lQMVJvZm5DTEhiSDlyZ0ZGcXpzVEVoTlh1M1hhaXJFak4wR1I3QV9neW1VdFFqb1BXU1E?oc=5",
+   "v": 3,
+   "why": "Fellowship applications are a concrete way for organisations or individuals to participate in AI governance processes."
   },
   "dea1e8c7b427": {
    "found": "2026-11-10",
@@ -34622,6 +35549,11 @@
    "v": 3,
    "why": "This is a concrete policy change from a national government that will shape AI governance in Africa's largest economy and could set a precedent for other countries."
   },
+  "e40f501bdd56": {
+   "found": "2026-12-05",
+   "id": "e40f501bdd56",
+   "status": "skip"
+  },
   "e420918dfdb5": {
    "action": "Monitor for follow-up policy developments or consultation openings in South Africa.",
    "african_input": false,
@@ -34790,6 +35722,11 @@
   "e4cee17eb6e9": {
    "found": "2026-11-26",
    "id": "e4cee17eb6e9",
+   "status": "skip"
+  },
+  "e4f03bcf5909": {
+   "found": "2026-12-05",
+   "id": "e4f03bcf5909",
    "status": "skip"
   },
   "e4f38a04549a": {
@@ -35243,6 +36180,11 @@
    "id": "e71c24f153bc",
    "status": "skip"
   },
+  "e72412f75f80": {
+   "found": "2026-12-05",
+   "id": "e72412f75f80",
+   "status": "skip"
+  },
   "e74ce1e15ad0": {
    "found": "2026-11-25",
    "id": "e74ce1e15ad0",
@@ -35320,6 +36262,47 @@
    "found": "2026-11-10",
    "id": "e84048487bcf",
    "status": "skip"
+  },
+  "e844b1a6607f": {
+   "action": "Monitor for calls for input, stakeholder consultations, or policy formulation processes under the EAC AI plan.",
+   "african_input": false,
+   "allies": [],
+   "arena": "National government",
+   "countries": [
+    "Africa"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-05",
+   "group": "multilateral",
+   "headline": "East African Community Maps AI Plan for Region",
+   "headline_only": true,
+   "id": "e844b1a6607f",
+   "impact": 3,
+   "location": "",
+   "organizers": [
+    "East African Community"
+   ],
+   "participation": "",
+   "published": "2026-12-03",
+   "sector": "",
+   "snippet": "",
+   "source": "Khusoko (via search)",
+   "status": "done",
+   "summary": "The East African Community is mapping an AI plan for the region, as reported by Khusoko on 2026-12-03.",
+   "thread": null,
+   "title": "East African Community Maps AI Plan for Region",
+   "topics": [
+    "AI safety & security",
+    "Africa policy"
+   ],
+   "type": "event",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NQXUxNERoZmM4SjNlZy1jUkpxQ1I3SWMxcU9Jdng3bS1vb1pHVEZsV0hMYkxsU2Fmc1RBTk1EaHJWRkJVTzV2MTFoLTRhZXV3UzUyMDVHU2V4T2RlZFV3T3R2aFlfb3dDZmJjdnVxeHhOQWpX?oc=5",
+   "v": 3,
+   "why": "This is a regional AI governance initiative that could shape AI policy formulation across EAC partner states, aligning with ILINA's priority for African countries shaping frontier AI development."
   },
   "e844fe8803e3": {
    "found": "2026-11-29",
@@ -35722,6 +36705,46 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0JSYzFna3pRZlZkTTNOZ283N1hITm5BRlZxWTA4ckFwNWhZRV84Rzk2UjJxZEJtVl9vV3RyWFExQ1U0MGhXMXZBSVRQSkVrTWt0Z1NabjJBdUJjTGM0WE1zYndRYWx6djNJZmRiRHNIaWhXYVU5a1B3LXFuMHN5aUt0V21ha3o2ZEFUNjJfUVFwa3hBWDlvVmd3U25DRzlQ?oc=5",
    "v": 3,
    "why": "This represents a concrete opportunity for public participation in AI governance and policy formulation, aligning with ILINA's priority of African countries shaping frontier AI development through public input processes."
+  },
+  "eb11b3c45b7d": {
+   "action": "Monitor the development and consider submitting input if a public consultation opens, particularly on how these obligations might apply to or affect African contexts.",
+   "african_input": false,
+   "allies": [],
+   "arena": "National government",
+   "countries": [
+    "Japan"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-05",
+   "group": "tracker",
+   "headline": "Japan: Draft summary proposes safety obligations for high-performance AI service providers",
+   "headline_only": true,
+   "id": "eb11b3c45b7d",
+   "impact": 3,
+   "location": null,
+   "organizers": [
+    "Japan's government working group"
+   ],
+   "participation": null,
+   "published": "2026-12-04",
+   "sector": "",
+   "snippet": "",
+   "source": "DataGuidance (via search)",
+   "status": "done",
+   "summary": "Japan's government working group has published a draft summary proposing safety obligations for high-performance AI service providers.",
+   "thread": null,
+   "title": "Japan: Government working group publishes draft summary proposing safety obligations for high-performance AI service providers",
+   "topics": [
+    "AI safety & security"
+   ],
+   "type": "call_for_input",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNzh1V0I2YWkxRkM1X08zd0I3aWlQd3ZnWlNyYnJOZUoxU19CSWFyczctTkIwZC1GNS1WbVpnV1hLaFJ3aXpUQmRFdkRPaE5jWjdJcUJxU0pUTDNCcl9oQXJWcTQxUjlqZjB0a0JTRXpSemtLV0pHeUY0aWphTFppemhoeFFsYVB2QUhkQkVkRExIVmJwLWJpUDYwTUVNRzZhY2tiZU94NG1YWEdNSVJQQlpjQ1JEN2psWU5PNkY0dzU5MmVYMEVXVTA4NTI4QV9Ya2R6WWMwVEVnbVBueHlwMUF3?oc=5",
+   "v": 3,
+   "why": "This is a policy development from a G7 nation proposing new safety regulations for frontier AI, which could influence global standards and African governance discussions."
   },
   "eb3075a4d507": {
    "action": "Monitor AfriSIG outcomes for policy engagement opportunities",
@@ -36378,6 +37401,11 @@
    "id": "f054a54f8228",
    "status": "skip"
   },
+  "f09788c5d6e6": {
+   "found": "2026-12-05",
+   "id": "f09788c5d6e6",
+   "status": "skip"
+  },
   "f0a6c6319f1c": {
    "found": "2026-11-27",
    "id": "f0a6c6319f1c",
@@ -36425,6 +37453,11 @@
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVzZCOE9OSzN6V1hzbmw0X2JaTUxSRG1PVWVFZUk4VTc4NkpjZTh2bWRRaEFYejU4TU9SRU5xYlN6TUhIN1ZjbGlsRUxpT0VxQXVwNW9INWVUX256RVJHZ05TT3BEeWVQUV93Q3BHX3JUNEpRbXN5eFEyRVIzY0tyRFB1ZUM0Zmo1UXlFa3RkY2FZRVd0eWpDSTdlYnowRHBCRzRtQklqRmlVMURWWW9menE0X01XUng5eFpmZUZQZF9TbHdmcjBGTFNoSzI3YjRpWlRWZnhKTmZLaVNHdG04NVJSZ0x5blVfREtPcldqYmxxYlNHNm8xdA?oc=5",
    "v": 3,
    "why": "This signals Kenya's intent to shape its AI governance framework, which is relevant for ILINA's focus on African policy formulation and sovereignty."
+  },
+  "f0d9e5e0dde8": {
+   "found": "2026-12-05",
+   "id": "f0d9e5e0dde8",
+   "status": "skip"
   },
   "f0f1f6a6d20c": {
    "found": "2026-12-01",
@@ -36536,6 +37569,11 @@
    "id": "f1623a72c722",
    "status": "skip"
   },
+  "f16638fc7769": {
+   "found": "2026-12-05",
+   "id": "f16638fc7769",
+   "status": "skip"
+  },
   "f16aefe89a6e": {
    "found": "2026-11-23",
    "id": "f16aefe89a6e",
@@ -36604,6 +37642,11 @@
    "url": "https://www.linkedin.com/posts/ai-safety-connect_aisafety-aigovernance-activity-7524101386020560896-wK_M",
    "v": 3,
    "why": "Identifies capacity building as a key priority for African governments to apply global safety standards nationally; Africa listed as a contributing region."
+  },
+  "f211fd2c9df7": {
+   "found": "2026-12-05",
+   "id": "f211fd2c9df7",
+   "status": "skip"
   },
   "f21708efcd52": {
    "found": "2026-11-10",
@@ -36772,6 +37815,11 @@
    "url": "https://aiforgood.itu.int/from-trusted-knowledge-to-accountable-action/",
    "v": 3,
    "why": "This is the flagship UN AI governance event; ILINA can contribute to policy formulation and shape how frontier AI is developed and deployed, especially given its governance track and African participation goals."
+  },
+  "f30da07f1eaa": {
+   "found": "2026-12-05",
+   "id": "f30da07f1eaa",
+   "status": "skip"
   },
   "f313c31d816e": {
    "found": "2026-11-10",
@@ -37124,6 +38172,11 @@
    "v": 3,
    "why": "Directly addresses ILINA's position on context-dependent AI risk assessment, evaluations in African languages, and third-party evaluations. Highlights a critical gap in current AI safety infrastructure for Africa."
   },
+  "f566ce068c18": {
+   "found": "2026-12-05",
+   "id": "f566ce068c18",
+   "status": "skip"
+  },
   "f56f31c586cd": {
    "found": "2026-11-10",
    "id": "f56f31c586cd",
@@ -37177,6 +38230,11 @@
    "url": "https://www.linkedin.com/posts/bataung-qhotsokoane-19145092_dli2026-dli2026-aigovernance-activity-7521837379469590528-An-J",
    "v": 3,
    "why": "Highlights a key African AI governance figure's UN panel appointment and insights on government advisory roles, relevant to ILINA's focus on African representation in global AI processes."
+  },
+  "f5ab4db0c7e7": {
+   "found": "2026-12-05",
+   "id": "f5ab4db0c7e7",
+   "status": "skip"
   },
   "f5c6c72aa210": {
    "found": "2026-11-24",
@@ -38437,6 +39495,11 @@
    "id": "fee544c6afba",
    "status": "skip"
   },
+  "ff07523e04ef": {
+   "found": "2026-12-05",
+   "id": "ff07523e04ef",
+   "status": "skip"
+  },
   "ff0b73e8ae34": {
    "found": "2026-11-23",
    "id": "ff0b73e8ae34",
@@ -38475,6 +39538,11 @@
   "ff4827a9bd4c": {
    "found": "2026-11-26",
    "id": "ff4827a9bd4c",
+   "status": "skip"
+  },
+  "ff5a6668c9a3": {
+   "found": "2026-12-05",
+   "id": "ff5a6668c9a3",
    "status": "skip"
   },
   "ff5d1138e496": {
@@ -38677,6 +39745,11 @@
    "found": "2026-11-10",
    "id": "fffd5da52310",
    "status": "skip"
+  },
+  "ffff80995577": {
+   "found": "2026-12-05",
+   "id": "ffff80995577",
+   "status": "skip"
   }
  },
  "meta": {
@@ -38827,7 +39900,7 @@
     "https://www.anthropic.com/news/singapore-office-opening",
     "https://www.anthropic.com/research/early-progress-drug-development"
    ],
-   "text": "News\nLatest news\nDecember 4, 2026\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nEarly progress on accelerating drug development with Claude\nWe're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.\nIntroducing Claude Haiku 5.5\nClaude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.\nIntroducing Claude Opus 5.5\nClaude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.\nFeatures\nThe Situation Report\nA rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible.\nRead more\nScenarios for our economic future\nAnthropic’s Economics team is sharing a new model of how AI may affect economic growth, jobs, wages, and more by 2030. The model lets you explore the scenarios, tell us what you think will happen, and see how your answers compare to +10,000 Americans.\nRead more\nThe making of Claude Code\nThe inside story of how Claude Code went from an internal CLI to Anthropic's coding agent, told by researchers, engineers and early users who built it.\nRead more\nProject Deal: our Claude-run marketplace experiment\nWe created a marketplace for employees in our San Francisco office, with one big twist. We tasked Claude with buying, selling and negotiating on our colleagues’ behalf.\nRead more\nThe first AI-planned drive on Mars\nThe first AI-assisted drive on another planet. Claude helped NASA's Perseverance rover travel four hundred meters on Mars.\nRead more\n287\nARTICLES\nFilter\nMost recent\nJoint statement on transition to post-quantum cryptography\nSecurity\nDec 2, 2026\nDec 2, 2026\nSecurity\nJoint statement on transition to post-quantum cryptography\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnnouncements\nNov 20, 2026\nNov 20, 2026\nAnnouncements\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnnouncements\nNov 18, 2026\nNov 18, 2026\nAnnouncements\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nAnnouncements\nNov 10, 2026\nNov 10, 2026\nAnnouncements\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAnnouncements\nNov 9, 2026\nNov 9, 2026\nAnnouncements\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nAnnouncements\nOct 28, 2026\nOct 28, 2026\nAnnouncements\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nPartnerships\nOct 27, 2026\nOct 27, 2026\nPartnerships\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nAnnouncements\nOct 26, 2026\nOct 26, 2026\nAnnouncements\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nProduct\nOct 22, 2026\nOct 22, 2026\nProduct\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nAnnouncements\nOct 22, 2026\nOct 22, 2026\nAnnouncements\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nAnnouncements\nOct 21, 2026\nOct 21, 2026\nAnnouncements\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAnnouncements\nOct 18, 2026\nOct 18, 2026\nAnnouncements\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPolicy\nOct 15, 2026\nOct 15, 2026\nPolicy\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSafeguards\nOct 14, 2026\nOct 14, 2026\nSafeguards\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nAnthropic opens Singapore office and signs MOU with the Government of Singapore\nAnthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.\nAnnouncements\nOct 14, 2026\nOct 14, 2026\nAnnouncements\nAnthropic opens Singapore office and signs MOU with the Government of Singapore\nAnthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.\nStrengthening our defenses against distillation attacks\nIllicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.\nSafeguards\nOct 12, 2026\nOct 12, 2026\nSafeguards\nStrengthening our defenses against distillation attacks\nIllicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.\nIntroducing the Anthropic Cyber Mission\nWe’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.\nSecurity\nOct 8, 2026\nOct 8, 2026\nSecurity\nIntroducing the Anthropic Cyber Mission\nWe’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.\n2026 Usage Policy update\nWe’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.\nPolicy\nOct 8, 2026\nOct 8, 2026\nPolicy\n2026 Usage Policy update\nWe’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.\nBuilding on our commitment to American scientific discovery\nAnthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.\nPartnerships\nOct 8, 2026\nOct 8, 2026\nPartnerships\nBuilding on our commitment to American scientific discovery\nAnthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.\nIntroducing Claude Haiku 5.5\nClaude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.\nAnnouncements\nOct 7, 2026\nOct 7, 2026\nAnnouncements\nIntroducing Claude Haiku 5.5\nClaude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.\nExpanding the Cyber Verification Program\nWe’re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.\nAnnouncements\nOct 6, 2026\nOct 6, 2026\nAnnouncements\nExpanding the Cyber Verification Program\nWe’re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.\nAnthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap\nAnthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.\nAnnouncements\nOct 2, 2026\nOct 2, 2026\nAnnouncements\nAnthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap\nAnthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.\nBarclays scales Claude to upgrade operations and improve client experience\nBarclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.\nAnnouncements\nOct 1, 2026\nOct 1, 2026\nAnnouncements\nBarclays scales Claude to upgrade operations and improve client experience\nBarclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.\nIntroducing Claude Sonnet 5.5\nClaude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.\nAnnouncements\nSep 28, 2026\nSep 28, 2026\nAnnouncements\nIntroducing Claude Sonnet 5.5\nClaude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.\nSee more\nContact us or download our press kit\nPress\npress@anthropic.com\nSupport\nHow to get support\nMedia assets\nDownload press kit"
+   "text": "News\nLatest news\nDecember 5, 2026\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nEarly progress on accelerating drug development with Claude\nWe're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.\nIntroducing Claude Haiku 5.5\nClaude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.\nIntroducing Claude Opus 5.5\nClaude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.\nFeatures\nThe Situation Report\nA rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible.\nRead more\nScenarios for our economic future\nAnthropic’s Economics team is sharing a new model of how AI may affect economic growth, jobs, wages, and more by 2030. The model lets you explore the scenarios, tell us what you think will happen, and see how your answers compare to +10,000 Americans.\nRead more\nThe making of Claude Code\nThe inside story of how Claude Code went from an internal CLI to Anthropic's coding agent, told by researchers, engineers and early users who built it.\nRead more\nProject Deal: our Claude-run marketplace experiment\nWe created a marketplace for employees in our San Francisco office, with one big twist. We tasked Claude with buying, selling and negotiating on our colleagues’ behalf.\nRead more\nThe first AI-planned drive on Mars\nThe first AI-assisted drive on another planet. Claude helped NASA's Perseverance rover travel four hundred meters on Mars.\nRead more\n287\nARTICLES\nFilter\nMost recent\nJoint statement on transition to post-quantum cryptography\nSecurity\nDec 2, 2026\nDec 2, 2026\nSecurity\nJoint statement on transition to post-quantum cryptography\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnnouncements\nNov 20, 2026\nNov 20, 2026\nAnnouncements\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnnouncements\nNov 18, 2026\nNov 18, 2026\nAnnouncements\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nAnnouncements\nNov 10, 2026\nNov 10, 2026\nAnnouncements\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAnnouncements\nNov 9, 2026\nNov 9, 2026\nAnnouncements\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nAnnouncements\nOct 28, 2026\nOct 28, 2026\nAnnouncements\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nPartnerships\nOct 27, 2026\nOct 27, 2026\nPartnerships\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nAnnouncements\nOct 26, 2026\nOct 26, 2026\nAnnouncements\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nProduct\nOct 22, 2026\nOct 22, 2026\nProduct\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nAnnouncements\nOct 22, 2026\nOct 22, 2026\nAnnouncements\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nAnnouncements\nOct 21, 2026\nOct 21, 2026\nAnnouncements\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAnnouncements\nOct 18, 2026\nOct 18, 2026\nAnnouncements\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPolicy\nOct 15, 2026\nOct 15, 2026\nPolicy\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSafeguards\nOct 14, 2026\nOct 14, 2026\nSafeguards\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nAnthropic opens Singapore office and signs MOU with the Government of Singapore\nAnthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.\nAnnouncements\nOct 14, 2026\nOct 14, 2026\nAnnouncements\nAnthropic opens Singapore office and signs MOU with the Government of Singapore\nAnthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.\nStrengthening our defenses against distillation attacks\nIllicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.\nSafeguards\nOct 12, 2026\nOct 12, 2026\nSafeguards\nStrengthening our defenses against distillation attacks\nIllicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.\nIntroducing the Anthropic Cyber Mission\nWe’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.\nSecurity\nOct 8, 2026\nOct 8, 2026\nSecurity\nIntroducing the Anthropic Cyber Mission\nWe’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.\n2026 Usage Policy update\nWe’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.\nPolicy\nOct 8, 2026\nOct 8, 2026\nPolicy\n2026 Usage Policy update\nWe’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.\nBuilding on our commitment to American scientific discovery\nAnthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.\nPartnerships\nOct 8, 2026\nOct 8, 2026\nPartnerships\nBuilding on our commitment to American scientific discovery\nAnthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.\nIntroducing Claude Haiku 5.5\nClaude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.\nAnnouncements\nOct 7, 2026\nOct 7, 2026\nAnnouncements\nIntroducing Claude Haiku 5.5\nClaude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.\nExpanding the Cyber Verification Program\nWe’re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.\nAnnouncements\nOct 6, 2026\nOct 6, 2026\nAnnouncements\nExpanding the Cyber Verification Program\nWe’re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.\nAnthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap\nAnthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.\nAnnouncements\nOct 2, 2026\nOct 2, 2026\nAnnouncements\nAnthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap\nAnthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.\nBarclays scales Claude to upgrade operations and improve client experience\nBarclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.\nAnnouncements\nOct 1, 2026\nOct 1, 2026\nAnnouncements\nBarclays scales Claude to upgrade operations and improve client experience\nBarclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.\nIntroducing Claude Sonnet 5.5\nClaude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.\nAnnouncements\nSep 28, 2026\nSep 28, 2026\nAnnouncements\nIntroducing Claude Sonnet 5.5\nClaude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.\nSee more\nContact us or download our press kit\nPress\npress@anthropic.com\nSupport\nHow to get support\nMedia assets\nDownload press kit"
   },
   "https://www.giz.de/en/newsroom": {
    "links": [
@@ -38855,12 +39928,12 @@
     "https://www.giz.de/en/newsroom/press",
     "https://www.giz.de/en/newsroom/stories",
     "https://www.giz.de/en/newsroom/stories/infographic-people-syria",
-    "https://www.giz.de/en/newsroom/stories/opportunity-climate-action",
-    "https://www.giz.de/en/newsroom/stories/vaccine-research-charite-kccr-germany-ghana",
+    "https://www.giz.de/en/newsroom/stories/matt-damon-water-org-giz-partnership",
+    "https://www.giz.de/en/newsroom/storys/artificial-intelligence-ai-governance",
     "https://www.giz.de/en/partner/contractor/services-construction-work",
     "https://www.giz.de/en/regions/latin-america-caribbean"
    ],
-   "text": "Newsroom\nInfographic\nFor the people in Syria\nSince the fall of the Assad regime, Syria has been a country under reconstruction. GIZ supports people there in shaping their own futures. Our infographic shows what we’ve achieved.\nFind out more\nFor the people in Syria\nReport\nResearch without borders\nResearching together, protecting together: GIZ supports improved access to vaccines by strengthening the global South and while also benefiting Germany. A visit to scientists in Germany and Ghana who work side by side.\nFind out more\nResearch without borders\nBackground\nAn opportunity for climate action\nCarbon markets mobilise funds for climate action projects. As the head of several such projects at GIZ, Sven Egbers explains how this works.\nFind out more\nAn opportunity for climate action\nNews\nQuestions and Answers about GIZ\nPress\nHere you can find our press releases and press material\nStoryportal\nHere you can find fascinating insights into GIZ's work worldwide\nDownloadcenter\nHere, you can find important reports and studies, quickly and conveniently.\nNewsletter\nKeep informed - sign up for our newsletters of your choice!\nNews\nTopic\n02.12.2026\n‘Water needs to be firmly anchored in global politics’\nIn this interview Katrin Gronemeier, a water expert at GIZ and a member of the German delegation to the UN Water Conference, explains why international politics needs common coordination mechanisms, what has to change, and the role played by Germany.\nMore\n‘Water needs to be firmly anchored in global politics’\nTopic\n25.11.2026\nLegislation alone is not enough: ending female genital mutilation through community action\nFemale genital mutilation (FGM) is a deeply rooted practice in many societies. But change is possible when families and communities rethink their attitudes – as in Ethiopia.\nMore\nLegislation alone is not enough: ending female genital mutilation through community action\nTopic\n24.11.2026\nHow is climate change affecting international politics?\nWe discuss this topic with Kira Vinke, Co-Director of the German Council on Foreign Relations (DGAP) and head of the DGAP’s Center for Climate and Foreign Policy since its founding in 2021. Here, she explains how climate change is impacting human security.\nMore\nHow is climate change affecting international politics?\nTopic\n20.11.2026\nGerman-African Business Summit\nAfrica offers huge potential for German companies. International cooperation helps strengthen economic relations.\nMore\nGerman-African Business Summit\nTopic\n17.11.2026\nEcuador: We open up public procurement for women in the agricultural sector.\nIn Ecuador, we are working with international partners to overcome obstacles so that more women-led enterprises can benefit from public contracts. GIZ is now supporting the same concept in Africa and Asia.\nMore\nEcuador: We open up public procurement for women in the agricultural sector.\nTopic\n11.11.2026\nIntelligent cement: a catalyst for climate action in the construction sector\nIn Mexico, a leading concrete manufacturer and a Berlin-based start-up are exploring ways to use artificial intelligence to reduce CO₂ emissions – without compromising on quality.\nMore\nIntelligent cement: a catalyst for climate action in the construction sector\nAll our news\nGIZ's Corporate Design Center\nIn the Corporate Design Center (CDC) you will find all the information and guidelines on the corporate design of GIZ and that of our commissioning parties as well as various templates.\nRegistration\nis required for external users.\nLink to the CDC\nLink to the CDC\nQuestions and Answers about GIZ\nWhat is GIZ?\nThe Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH is a federal enterprise with worldwide operations. It supports the German Federal Government and many other public and private clients in achieving their goals in international cooperation for sustainable development and international education work. Together with its partners, GIZ has been developing effective solutions that offer people better prospects and improve their living conditions for more than 50 years.\nGIZ is wholly owned by the German Federal Government. As a shareholder, the Federal Government is represented by the German Federal Ministry for Economic Cooperation and Development (BMZ) and the German Ministry of Finance (BMF).\nHow does GIZ work?\nWe work in almost 120 countries worldwide. All projects are based on a specific mandate – for example from the German Federal Government, national and international clients or the private sector.\nWe offer a wide range of services: we advise policy-makers and the private sector locally in our partner countries, for example on economic development and employment promotion, energy and the environment and peace and security. Our work focuses on developing and strengthening the capacities of individuals, organisations and governments. We see this as the key to sustainable development – and sustainability is the principle that guides our actions and core business. A specific example is the work we do to support countries in driving digital transformation and implementing measures to counter disinformation. We develop strategies for fair skilled labour migration, manage construction and infrastructure projects and assist people in dealing with the impacts of climate change.\nWho commissions GIZ?\nOur work is financed by public and private funds. We use these funds in a targeted manner to achieve the best possible results. Our main commissioning party is the German Federal Ministry for Economic Cooperation and Development (BMZ). In 2025, around EUR 3.2 billion of our business volume was commissioned by BMZ. A further approx. EUR 443 million was commissioned by other German public contracting authorities, such as the German Federal Ministry of the Environment, Climate Action, Nature Conservation and Nuclear Safety (BMUKN) and the German Federal Foreign Office. We also support the federal states in implementing international development cooperation activities.\nWe also work for international clients such as the European Union, various UN organisations and foundations. National governments from all over the world, as well as the private sector, also commission us directly.\nWho does GIZ work with?\nWe work with a host of partners around the globe. Stable partnerships bring together interests between Germany, Europe and our partner countries and are essential for our work. After all, change can be achieved only if we work together.\nWe cooperate with international and regional organisations and with stakeholders from civil society and the scientific and academic community. We work with local partners – often with the relevant national ministries, but also with municipalities and local organisations. In Germany, we maintain close contact with public institutions, foundations, associations and KfW Development Bank.\nFurthermore, cooperation with the private sector is becoming more and more important. In partnership with us, companies can steer their activities so that their success also results in improved living conditions for people locally. We pave the way for more private involvement in our countries of assignment by advising them on the right framework conditions and making use of networks to bring potential partners together. Take hydrogen, for example: we provide advice on the market ramp-up of green hydrogen in countries such as Brazil, South Africa and Morocco. This supports local people and also opens doors for German businesses, helps the climate and makes an important contribution to Germany’s energy security.\nWhat values guide GIZ?\nWe work to shape a future worth living around the world. In doing so, our actions are guided by the principle of sustainability. We firmly believe that social responsibility, ecological balance and economic capacity must go hand in hand if current and future generations are to live safe, secure and dignified lives. As a federal enterprise, we are also guided by the principles upheld in German society. We promote respect for human rights, equal opportunities and integrity. At the same time, we support the rule of law and the political participation of the population, and are also committed to fairness within our own company.\nWhat relevance does GIZ's work have for Germany?\nInternational cooperation is in the\ninterests of Germany\nand Europe. It promotes peace, security and prosperity worldwide – including here at home. Our work is not only effective locally for every single person we support, but also in the almost 120 countries in which we operate, as it creates more stable conditions. Moreover, what we achieve in the rest of the world also has an impact here in Germany and Europe. For example, we help companies to open up new markets, secure jobs and attract skilled labour, we create prospects and reduce the root causes of displacement, and we ensure energy security and stable raw material supply chains. As an export nation, Germany is particularly dependent on stable partnerships and international cooperation to maintain its own prosperity. Our contribution to this is significant.\nIs GIZ a public-benefit organisation?\nGIZ is a corporation in the legal form of a limited liability company under German law (GmbH), which is recognised as having a public-benefit status due to its corporate purpose. It is not our aim to maximise financial profit. We think in an entrepreneurial way and act cost-effectively; however, we are not profit-driven. We focus on supporting public welfare as part of our corporate purpose.\nWe generate the majority of our revenue (almost EUR 4 billion in 2025) through the German federal government and other public-sector clients in Germany. These commissions are exempt from corporation and trade tax. Commissions from other clients, such as the European Commission, are taxed in accordance with German income tax regulations. However, even with these commissions, GIZ does not focus on making a profit. GIZ works on a cost-covering basis and also retains a small risk premium for these commissions to cover the entrepreneurial risk. Surplus profits are used for further international cooperation projects in line with the company’s purpose.\nWhat is GIZ's business volume?\nIn 2025, GIZ’s business volume was almost EUR 4 billion. Around EUR 3.7 billion of this was commissioned by federal ministries and other public sector clients in Germany. Business worth EUR 295 million was commissioned and financed by international clients from industrialised, emerging and developing countries.\nWho manages GIZ?\nGIZ is managed by a three-person\nManagement Board\n. Thorsten Schäfer-Gümbel is Chair of the Management Board. The other members are Ingrid-Gabriela Hoven and Anna Sophie Herken.\nWhen was GIZ established?\nGIZ was established on 1 January 2011 as the result of a merger between three organisations: Deutsche Gesellschaft für Technische Zusammenarbeit (GTZ) GmbH, the German Development Service (DED) gGmbH and Internationale Weiterbildung und Entwicklung gGmbH (InWEnt; Capacity Building International, Germany).\nWhere is GIZ based?\nGIZ has two registered offices in Germany: one in Bonn and one in Eschborn, near Frankfurt am Main.\nHow many employees does GIZ have?\nAs at 31 December 2025, a total of 23,787 people were working for GIZ in almost 120 countries – with 5,640 employed in Germany and 2,324 seconded abroad. 15,823 people worked as local staff in the partner countries. Overall, almost two thirds of GIZ employees work abroad. In 2025, GIZ’s workforce also included 184 development workers.\nAll relevant figures can be found in GIZ’s latest\ncompany report"
+   "text": "Newsroom\nPortrait\nActing for water\nOscar-winning actor Matt Damon is championing water and considers this work as important as his film career. We explain how that came about and why his organisation is partnering with Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH.\nFind out more\nActing for water\nInfographic\nFor the people in Syria\nSince the fall of the Assad regime, Syria has been a country under reconstruction. GIZ supports people there in shaping their own futures. Our infographic shows what we’ve achieved.\nFind out more\nFor the people in Syria\nBackground\nArtificial intelligence requires global rules\nWhy is AI governance important for sustainable development? How is GIZ assisting its partner countries’ efforts to shape the digital future – and can Germany learn anything from this? Kim Willett and Cheikh Ahmadou Bamba Fall tell us more.\nFind out more\nArtificial intelligence requires global rules\nNews\nQuestions and Answers about GIZ\nPress\nHere you can find our press releases and press material\nStoryportal\nHere you can find fascinating insights into GIZ's work worldwide\nDownloadcenter\nHere, you can find important reports and studies, quickly and conveniently.\nNewsletter\nKeep informed - sign up for our newsletters of your choice!\nNews\nTopic\n02.12.2026\n‘Water needs to be firmly anchored in global politics’\nIn this interview Katrin Gronemeier, a water expert at GIZ and a member of the German delegation to the UN Water Conference, explains why international politics needs common coordination mechanisms, what has to change, and the role played by Germany.\nMore\n‘Water needs to be firmly anchored in global politics’\nTopic\n25.11.2026\nLegislation alone is not enough: ending female genital mutilation through community action\nFemale genital mutilation (FGM) is a deeply rooted practice in many societies. But change is possible when families and communities rethink their attitudes – as in Ethiopia.\nMore\nLegislation alone is not enough: ending female genital mutilation through community action\nTopic\n24.11.2026\nHow is climate change affecting international politics?\nWe discuss this topic with Kira Vinke, Co-Director of the German Council on Foreign Relations (DGAP) and head of the DGAP’s Center for Climate and Foreign Policy since its founding in 2021. Here, she explains how climate change is impacting human security.\nMore\nHow is climate change affecting international politics?\nTopic\n20.11.2026\nGerman-African Business Summit\nAfrica offers huge potential for German companies. International cooperation helps strengthen economic relations.\nMore\nGerman-African Business Summit\nTopic\n17.11.2026\nEcuador: We open up public procurement for women in the agricultural sector.\nIn Ecuador, we are working with international partners to overcome obstacles so that more women-led enterprises can benefit from public contracts. GIZ is now supporting the same concept in Africa and Asia.\nMore\nEcuador: We open up public procurement for women in the agricultural sector.\nTopic\n11.11.2026\nIntelligent cement: a catalyst for climate action in the construction sector\nIn Mexico, a leading concrete manufacturer and a Berlin-based start-up are exploring ways to use artificial intelligence to reduce CO₂ emissions – without compromising on quality.\nMore\nIntelligent cement: a catalyst for climate action in the construction sector\nAll our news\nGIZ's Corporate Design Center\nIn the Corporate Design Center (CDC) you will find all the information and guidelines on the corporate design of GIZ and that of our commissioning parties as well as various templates.\nRegistration\nis required for external users.\nLink to the CDC\nLink to the CDC\nQuestions and Answers about GIZ\nWhat is GIZ?\nThe Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH is a federal enterprise with worldwide operations. It supports the German Federal Government and many other public and private clients in achieving their goals in international cooperation for sustainable development and international education work. Together with its partners, GIZ has been developing effective solutions that offer people better prospects and improve their living conditions for more than 50 years.\nGIZ is wholly owned by the German Federal Government. As a shareholder, the Federal Government is represented by the German Federal Ministry for Economic Cooperation and Development (BMZ) and the German Ministry of Finance (BMF).\nHow does GIZ work?\nWe work in almost 120 countries worldwide. All projects are based on a specific mandate – for example from the German Federal Government, national and international clients or the private sector.\nWe offer a wide range of services: we advise policy-makers and the private sector locally in our partner countries, for example on economic development and employment promotion, energy and the environment and peace and security. Our work focuses on developing and strengthening the capacities of individuals, organisations and governments. We see this as the key to sustainable development – and sustainability is the principle that guides our actions and core business. A specific example is the work we do to support countries in driving digital transformation and implementing measures to counter disinformation. We develop strategies for fair skilled labour migration, manage construction and infrastructure projects and assist people in dealing with the impacts of climate change.\nWho commissions GIZ?\nOur work is financed by public and private funds. We use these funds in a targeted manner to achieve the best possible results. Our main commissioning party is the German Federal Ministry for Economic Cooperation and Development (BMZ). In 2025, around EUR 3.2 billion of our business volume was commissioned by BMZ. A further approx. EUR 443 million was commissioned by other German public contracting authorities, such as the German Federal Ministry of the Environment, Climate Action, Nature Conservation and Nuclear Safety (BMUKN) and the German Federal Foreign Office. We also support the federal states in implementing international development cooperation activities.\nWe also work for international clients such as the European Union, various UN organisations and foundations. National governments from all over the world, as well as the private sector, also commission us directly.\nWho does GIZ work with?\nWe work with a host of partners around the globe. Stable partnerships bring together interests between Germany, Europe and our partner countries and are essential for our work. After all, change can be achieved only if we work together.\nWe cooperate with international and regional organisations and with stakeholders from civil society and the scientific and academic community. We work with local partners – often with the relevant national ministries, but also with municipalities and local organisations. In Germany, we maintain close contact with public institutions, foundations, associations and KfW Development Bank.\nFurthermore, cooperation with the private sector is becoming more and more important. In partnership with us, companies can steer their activities so that their success also results in improved living conditions for people locally. We pave the way for more private involvement in our countries of assignment by advising them on the right framework conditions and making use of networks to bring potential partners together. Take hydrogen, for example: we provide advice on the market ramp-up of green hydrogen in countries such as Brazil, South Africa and Morocco. This supports local people and also opens doors for German businesses, helps the climate and makes an important contribution to Germany’s energy security.\nWhat values guide GIZ?\nWe work to shape a future worth living around the world. In doing so, our actions are guided by the principle of sustainability. We firmly believe that social responsibility, ecological balance and economic capacity must go hand in hand if current and future generations are to live safe, secure and dignified lives. As a federal enterprise, we are also guided by the principles upheld in German society. We promote respect for human rights, equal opportunities and integrity. At the same time, we support the rule of law and the political participation of the population, and are also committed to fairness within our own company.\nWhat relevance does GIZ's work have for Germany?\nInternational cooperation is in the\ninterests of Germany\nand Europe. It promotes peace, security and prosperity worldwide – including here at home. Our work is not only effective locally for every single person we support, but also in the almost 120 countries in which we operate, as it creates more stable conditions. Moreover, what we achieve in the rest of the world also has an impact here in Germany and Europe. For example, we help companies to open up new markets, secure jobs and attract skilled labour, we create prospects and reduce the root causes of displacement, and we ensure energy security and stable raw material supply chains. As an export nation, Germany is particularly dependent on stable partnerships and international cooperation to maintain its own prosperity. Our contribution to this is significant.\nIs GIZ a public-benefit organisation?\nGIZ is a corporation in the legal form of a limited liability company under German law (GmbH), which is recognised as having a public-benefit status due to its corporate purpose. It is not our aim to maximise financial profit. We think in an entrepreneurial way and act cost-effectively; however, we are not profit-driven. We focus on supporting public welfare as part of our corporate purpose.\nWe generate the majority of our revenue (almost EUR 4 billion in 2025) through the German federal government and other public-sector clients in Germany. These commissions are exempt from corporation and trade tax. Commissions from other clients, such as the European Commission, are taxed in accordance with German income tax regulations. However, even with these commissions, GIZ does not focus on making a profit. GIZ works on a cost-covering basis and also retains a small risk premium for these commissions to cover the entrepreneurial risk. Surplus profits are used for further international cooperation projects in line with the company’s purpose.\nWhat is GIZ's business volume?\nIn 2025, GIZ’s business volume was almost EUR 4 billion. Around EUR 3.7 billion of this was commissioned by federal ministries and other public sector clients in Germany. Business worth EUR 295 million was commissioned and financed by international clients from industrialised, emerging and developing countries.\nWho manages GIZ?\nGIZ is managed by a three-person\nManagement Board\n. Thorsten Schäfer-Gümbel is Chair of the Management Board. The other members are Ingrid-Gabriela Hoven and Anna Sophie Herken.\nWhen was GIZ established?\nGIZ was established on 1 January 2011 as the result of a merger between three organisations: Deutsche Gesellschaft für Technische Zusammenarbeit (GTZ) GmbH, the German Development Service (DED) gGmbH and Internationale Weiterbildung und Entwicklung gGmbH (InWEnt; Capacity Building International, Germany).\nWhere is GIZ based?\nGIZ has two registered offices in Germany: one in Bonn and one in Eschborn, near Frankfurt am Main.\nHow many employees does GIZ have?\nAs at 31 December 2025, a total of 23,787 people were working for GIZ in almost 120 countries – with 5,640 employed in Germany and 2,324 seconded abroad. 15,823 people worked as local staff in the partner countries. Overall, almost two thirds of GIZ employees work abroad. In 2025, GIZ’s workforce also included 184 development workers.\nAll relevant figures can be found in GIZ’s latest\ncompany report"
   },
   "https://www.globalcenter.ai/news": {
    "links": [
@@ -39009,24 +40082,24 @@
   "https://www.techpolicy.press/": {
    "links": [
     "https://www.techpolicy.press/5-things-to-know-about-the-digital-services-act-2026-risk-reports",
-    "https://www.techpolicy.press/ai-chatbots-need-the-guardrails-social-media-never-got",
     "https://www.techpolicy.press/apple-and-google-must-answer-for-nudify-apps",
     "https://www.techpolicy.press/eu-delays-on-gig-worker-rights-leave-millions-without-protection",
     "https://www.techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai",
+    "https://www.techpolicy.press/europe-can-open-phones-to-rival-ai-without-closing-the-door-on-privacy",
     "https://www.techpolicy.press/eus-ai-data-center-boom-threatens-climate-targets-as-energy-demand-soars",
     "https://www.techpolicy.press/grok-is-a-makeorbreak-test-for-the-eus-digital-services-act",
     "https://www.techpolicy.press/how-data-center-organizers-do-their-work-and-where-it-goes-next",
     "https://www.techpolicy.press/how-to-respond-not-if-but-when-encryption-algorithms-are-put-to-the-test",
+    "https://www.techpolicy.press/indias-opposition-party-takes-metas-automated-takedowns-to-court",
     "https://www.techpolicy.press/november-2026-us-tech-policy-roundup",
-    "https://www.techpolicy.press/nvidias-jensen-huang-faces-capitol-hill",
     "https://www.techpolicy.press/regulating-ai-well-requires-paying-down-our-regulatory-debt",
     "https://www.techpolicy.press/the-6-phases-of-the-death-of-the-open-internet",
     "https://www.techpolicy.press/the-eu-kids-act-shows-whats-wrong-with-europes-tech-policymaking",
     "https://www.techpolicy.press/the-frontlines-of-extremist-games-reach-beyond-the-games-themselves",
-    "https://www.techpolicy.press/the-next-senate-leader-must-avoid-closed-door-hearings-on-ai",
-    "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee"
+    "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee",
+    "https://www.techpolicy.press/why-openais-climate-impact-is-a-human-rights-issue"
    ],
-   "text": "Perspective\nApple and Google Must Answer for 'Nudify' Apps\nThese are injustices women have long understood and have been fighting against for generations, writes UltraViolet campaign director Jenna Sherman.\nDecember 3, 2026\nFeatured\nPerspective\nGrok is a Make-or-Break Test for the EU’s Digital Services Act\nDecember 3, 2026\nTranscript\nTranscript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee\nDecember 3, 2026\nNews\nEU's AI Data Center Boom Threatens Climate Targets As Energy Demand Soars\nDecember 3, 2026\nFeatured\nPerspective\nGrok is a Make-or-Break Test for the EU’s Digital Services Act\nDecember 3, 2026\nTranscript\nTranscript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee\nDecember 3, 2026\nNews\nEU's AI Data Center Boom Threatens Climate Targets As Energy Demand Soars\nDecember 3, 2026\nLatest\nView more\nPerspective\nHow to Respond Not if but When Encryption Algorithms Are Put to the Test\nDecember 3, 2026\nPerspective\nThe Frontlines of Extremist Games Reach Beyond the Games Themselves\nDecember 2, 2026\nPerspective\nThe EU KIDS Act Shows What's Wrong with Europe's Tech Policymaking\nDecember 2, 2026\nPerspective\nRegulating AI Well Requires Paying Down Our Regulatory Debt\nDecember 2, 2026\nAnalysis\nEU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI\nDecember 2, 2026\nPerspective\nHow Data Center Organizers Do Their Work, and Where It Goes Next\nDecember 2, 2026\nPodcast\nView more\nRecent\nView more\nPerspective\nHow Data Center Organizers Do Their Work, and Where It Goes Next\nDecember 2, 2026\nAnalysis\nNovember 2026 US Tech Policy Roundup\nDecember 1, 2026\nAnalysis\n5 Things to Know About the Digital Services Act 2026 Risk Reports\nDecember 1, 2026\nPerspective\nThe 6 Phases of the Death of the Open Internet\nDecember 1, 2026\nAnalysis\nEU Delays on Gig Worker Rights Leave Millions Without Protection\nDecember 1, 2026\nPerspective\nAI Chatbots Need the Guardrails Social Media Never Got\nNovember 30, 2026\nPerspective\nThe Next Senate Leader Must Avoid Closed-Door Hearings on AI\nNovember 30, 2026\nNewsletter\nNvidia's Jensen Huang Faces Capitol Hill\nNovember 29, 2026\nOur content delivered to your inbox\nJoin our newsletter on issues and ideas at the intersection of tech and democracy.\nThank you!\nYou have successfully joined our mailing list.\nMore to come in January 2021 !\nWant to get in touch now?\nEmail us\nAround the globe"
+   "text": "Perspective\nIndia’s Opposition Party Takes Meta’s Automated Takedowns to Court\nIndia's automated takedown mandate has led to a surge of restrictions on Meta's platforms, writes Tech Policy Press contributing editor Amber Sinha.\nDecember 4, 2026\nFeatured\nPerspective\nWhy OpenAI's Climate Impact is a Human Rights Issue\nDecember 4, 2026\nPerspective\nEurope Can Open Phones to Rival AI Without Closing the Door on Privacy\nDecember 4, 2026\nTranscript\nTranscript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee\nDecember 3, 2026\nFeatured\nPerspective\nWhy OpenAI's Climate Impact is a Human Rights Issue\nDecember 4, 2026\nPerspective\nEurope Can Open Phones to Rival AI Without Closing the Door on Privacy\nDecember 4, 2026\nTranscript\nTranscript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee\nDecember 3, 2026\nLatest\nView more\nPerspective\nApple and Google Must Answer for 'Nudify' Apps\nDecember 3, 2026\nPerspective\nHow to Respond Not if but When Encryption Algorithms Are Put to the Test\nDecember 3, 2026\nPerspective\nGrok is a Make-or-Break Test for the EU’s Digital Services Act\nDecember 3, 2026\nNews\nEU's AI Data Center Boom Threatens Climate Targets As Energy Demand Soars\nDecember 3, 2026\nPerspective\nThe Frontlines of Extremist Games Reach Beyond the Games Themselves\nDecember 2, 2026\nPerspective\nThe EU KIDS Act Shows What's Wrong with Europe's Tech Policymaking\nDecember 2, 2026\nPodcast\nView more\nRecent\nView more\nPerspective\nThe EU KIDS Act Shows What's Wrong with Europe's Tech Policymaking\nDecember 2, 2026\nPerspective\nRegulating AI Well Requires Paying Down Our Regulatory Debt\nDecember 2, 2026\nAnalysis\nEU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI\nDecember 2, 2026\nPerspective\nHow Data Center Organizers Do Their Work, and Where It Goes Next\nDecember 2, 2026\nAnalysis\nNovember 2026 US Tech Policy Roundup\nDecember 1, 2026\nAnalysis\n5 Things to Know About the Digital Services Act 2026 Risk Reports\nDecember 1, 2026\nPerspective\nThe 6 Phases of the Death of the Open Internet\nDecember 1, 2026\nAnalysis\nEU Delays on Gig Worker Rights Leave Millions Without Protection\nDecember 1, 2026\nOur content delivered to your inbox\nJoin our newsletter on issues and ideas at the intersection of tech and democracy.\nThank you!\nYou have successfully joined our mailing list.\nMore to come in January 2021 !\nWant to get in touch now?\nEmail us\nAround the globe"
   },
   "https://www.un.org/digital-emerging-technologies/events": {
    "links": [
@@ -39073,10 +40146,10 @@
    "links": [
     "https://www.unesco.org/en/articles/how-youth-bridging-digital-knowledge-divide-course-ai-and-human-rights",
     "https://www.unesco.org/en/articles/jalisco-strengthens-its-leadership-ethical-ai-latin-america-strategy-based-unescos-participatory",
-    "https://www.unesco.org/en/articles/open-licensing-age-ai-who-benefits-knowledge-commons",
     "https://www.unesco.org/en/articles/recommendation-ethics-artificial-intelligence?hub=195885",
     "https://www.unesco.org/en/articles/unesco-advances-data-governance-responsible-ai-and-digital-public-infrastructure-latin-america-and",
-    "https://www.unesco.org/en/articles/unesco-and-fiji-strengthen-civil-service-capacity-responsible-ai-and-digital-transformation",
+    "https://www.unesco.org/en/articles/unesco-joins-un-panel-equitable-data-governance-sustainable-development",
+    "https://www.unesco.org/en/articles/unesco-smart-africa-and-datawise-advance-dialogue-ai-ready-data-across-africa",
     "https://www.unesco.org/en/artificial-intelligence/ai-public-sector",
     "https://www.unesco.org/en/artificial-intelligence/culture",
     "https://www.unesco.org/en/artificial-intelligence/gender-equality",
@@ -39100,7 +40173,7 @@
     "https://www.unesco.org/ethics-ai/en",
     "https://www.unesco.org/ethics-ai/en/ram?hub=195885"
    ],
-   "text": "Shutterstock\nShutterstock\nArtificial Intelligence and emerging technologies\nUNESCO is committed to a future where AI and emerging technologies work for the people\nHome\nOur actions\nSharing knowledge\nFor governments\nFor the judiciary\nFor policy-makers\nFor teachers\nFor students\nBuilding standards\nRecommendation on the Ethics of Neurotechnology\nRecommendation on the Ethics of Artificial Intelligence\nPromoting inclusion\nAI for gender equality\nDigital Inclusion\nAI and human rights for youth\nGreen digital transformation\nSustainable AI and Climate Action at COP31\nResources\nBuilding standards together: emerging technology ethics\nUNESCO’s normative recommendations guide the ethical use of technologies, helping ensure they respect human rights, promote fairness, and benefit everyone.\nRecommendation on the Ethics of Neurotechnology\nThe 2025 UNESCO Recommendation on the Ethics of Neurotechnology sets global principles to ensure neurotechnology is developed and used in ways that respect human rights, dignity, and societal well-being.\nRecommendation on the Ethics of AI\nIn 2021, UNESCO adopted the Recommendation on the Ethics of Artificial Intelligence, guiding its work and helping Member States develop ethically aligned AI policies and capacities.\nOur impact\nHow UNESCO is shaping an ethical digital future.\nEducation\nWe convene leaders, experts, and innovators to address the impact of AI and technology in education, promoting human-centered, inclusive, and equitable approaches to the benefit of all learners.\nGender\nNew technologies risk widening gender gaps, especially when AI learns from biased data. UNESCO’s work on AI and gender guides policymakers and innovators to close these divides.\nCulture\nAs AI transforms how culture is created, accessed, managed, and experienced, UNESCO works to ensure AI’s development and use protect and promote cultural diversity, creativity, and access for all.\nGreen Digital Transformation\nWe foster global collaboration to make AI more sustainable, inclusive, and resilient for everyone.\nDigital transformation\nWe promote a human-centered digital transformation, wherein AI, data, and open solutions build capacity, foster inclusion, protect diversity, and drive sustainable, rights-based innovation.\nQuantum computing\nWe are helping the world prepare for the quantum revolution, wherein quantum mechanics helps solve problems too complex for today’s computers, in areas like medicine, encryption, and materials science.\nNeurotechnology\nWe are developing ethical frameworks to ensure these technologies fulfill their promise in health while upholding equity, mental privacy, freedom of thought, and protection of the most vulnerable.\nNatural science\nWe leverage AI to advance innovative, science-based solutions for sustainable development – from managing water and biodiversity to reducing disaster risks and strengthening climate resilience.\nInformation integrity\nAlgorithms and generative AI are reshaping how people access and trust information, with major effects on journalism, expression, and rights. We foster media literacy and inform digital platform governance.\nKey initiatives\nG20 Technology Policy Assistance Facility\nA G20-backed platform that helps policymakers and stakeholders research, design, and implement ethical, inclusive, and future-ready technology and AI policies.\nGlobal AI Ethics and Governance Observatory\nThe Observatory supports global stakeholders in promoting ethical and responsible AI through research, tools, and best practices.\nReadiness Assessment Methodology (RAM)\nThe RAM program helps governments identify and address gaps in their AI policies, strategies, and legislation, so that AI is deployed ethically and responsibly to the benefit of their their citizens.\nInternet Universality Indicators\nThis tool helps countries assess their Internet landscape, guide evidence-based policies, and foster inclusive, future-ready digital governance.\nUN Global Dialogue on AI Governance\nThe UN Global Dialogue on AI Governance brings together Member States and stakeholders to engage in the meaningful global conversation on AI that the world needs.\nCoordinated by UNESCO and the ITU as the joint UN Secretariat, the Dialogue—mandated by the General Assembly—aims to ensure that AI governance reflects the priorities of all nations, not just the most technologically advanced. International cooperation on AI governance is essential to ensure that AI development benefits all of us.\nMore information\nRegister here\nThumbnail\nplay_arrow\n©UNESCO\nNews and stories\nNews\nJalisco strengthens its leadership in ethical AI in Latin America with a strategy based on UNESCO's participatory methodology\n3 December 2026\nNews\nUNESCO advances data governance for responsible AI and digital public infrastructure in Latin America and the Caribbean\n3 December 2026\nNews\nUNESCO and Fiji strengthen civil service capacity for responsible AI and digital transformation\n3 December 2026\nNews\nOpen licensing in the age of AI: who benefits from the knowledge commons?\n27 November 2026\nLoad more"
+   "text": "Shutterstock\nShutterstock\nArtificial Intelligence and emerging technologies\nUNESCO is committed to a future where AI and emerging technologies work for the people\nHome\nOur actions\nSharing knowledge\nFor governments\nFor the judiciary\nFor policy-makers\nFor teachers\nFor students\nBuilding standards\nRecommendation on the Ethics of Neurotechnology\nRecommendation on the Ethics of Artificial Intelligence\nPromoting inclusion\nAI for gender equality\nDigital Inclusion\nAI and human rights for youth\nGreen digital transformation\nSustainable AI and Climate Action at COP31\nResources\nBuilding standards together: emerging technology ethics\nUNESCO’s normative recommendations guide the ethical use of technologies, helping ensure they respect human rights, promote fairness, and benefit everyone.\nRecommendation on the Ethics of Neurotechnology\nThe 2025 UNESCO Recommendation on the Ethics of Neurotechnology sets global principles to ensure neurotechnology is developed and used in ways that respect human rights, dignity, and societal well-being.\nRecommendation on the Ethics of AI\nIn 2021, UNESCO adopted the Recommendation on the Ethics of Artificial Intelligence, guiding its work and helping Member States develop ethically aligned AI policies and capacities.\nOur impact\nHow UNESCO is shaping an ethical digital future.\nEducation\nWe convene leaders, experts, and innovators to address the impact of AI and technology in education, promoting human-centered, inclusive, and equitable approaches to the benefit of all learners.\nGender\nNew technologies risk widening gender gaps, especially when AI learns from biased data. UNESCO’s work on AI and gender guides policymakers and innovators to close these divides.\nCulture\nAs AI transforms how culture is created, accessed, managed, and experienced, UNESCO works to ensure AI’s development and use protect and promote cultural diversity, creativity, and access for all.\nGreen Digital Transformation\nWe foster global collaboration to make AI more sustainable, inclusive, and resilient for everyone.\nDigital transformation\nWe promote a human-centered digital transformation, wherein AI, data, and open solutions build capacity, foster inclusion, protect diversity, and drive sustainable, rights-based innovation.\nQuantum computing\nWe are helping the world prepare for the quantum revolution, wherein quantum mechanics helps solve problems too complex for today’s computers, in areas like medicine, encryption, and materials science.\nNeurotechnology\nWe are developing ethical frameworks to ensure these technologies fulfill their promise in health while upholding equity, mental privacy, freedom of thought, and protection of the most vulnerable.\nNatural science\nWe leverage AI to advance innovative, science-based solutions for sustainable development – from managing water and biodiversity to reducing disaster risks and strengthening climate resilience.\nInformation integrity\nAlgorithms and generative AI are reshaping how people access and trust information, with major effects on journalism, expression, and rights. We foster media literacy and inform digital platform governance.\nKey initiatives\nG20 Technology Policy Assistance Facility\nA G20-backed platform that helps policymakers and stakeholders research, design, and implement ethical, inclusive, and future-ready technology and AI policies.\nGlobal AI Ethics and Governance Observatory\nThe Observatory supports global stakeholders in promoting ethical and responsible AI through research, tools, and best practices.\nReadiness Assessment Methodology (RAM)\nThe RAM program helps governments identify and address gaps in their AI policies, strategies, and legislation, so that AI is deployed ethically and responsibly to the benefit of their their citizens.\nInternet Universality Indicators\nThis tool helps countries assess their Internet landscape, guide evidence-based policies, and foster inclusive, future-ready digital governance.\nUN Global Dialogue on AI Governance\nThe UN Global Dialogue on AI Governance brings together Member States and stakeholders to engage in the meaningful global conversation on AI that the world needs.\nCoordinated by UNESCO and the ITU as the joint UN Secretariat, the Dialogue—mandated by the General Assembly—aims to ensure that AI governance reflects the priorities of all nations, not just the most technologically advanced. International cooperation on AI governance is essential to ensure that AI development benefits all of us.\nMore information\nRegister here\nThumbnail\nplay_arrow\n©UNESCO\nNews and stories\nNews\nUNESCO, Smart Africa and Datawise advance dialogue on AI-Ready Data across Africa\n4 December 2026\nNews\nUNESCO joins UN Panel on equitable data governance for sustainable development\n4 December 2026\nNews\nJalisco strengthens its leadership in ethical AI in Latin America with a strategy based on UNESCO's participatory methodology\n3 December 2026\nNews\nUNESCO advances data governance for responsible AI and digital public infrastructure in Latin America and the Caribbean\n3 December 2026\nLoad more"
   }
  },
  "threads": {
