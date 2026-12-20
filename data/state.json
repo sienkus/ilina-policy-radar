@@ -6291,6 +6291,47 @@
    "id": "1b1b39ad4064",
    "status": "skip"
   },
+  "1b2743c73dc9": {
+   "action": "Cite in AI security risk assessment memo; reference in capacity development discussions on AI-enabled cyber threats",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-20",
+   "group": "field",
+   "headline": "AI agents used in financial cyberattacks at machine speed",
+   "headline_only": false,
+   "id": "1b2743c73dc9",
+   "impact": 4,
+   "location": "Online / Global",
+   "organizers": [
+    "Group-IB"
+   ],
+   "participation": "Review report findings; incorporate into ILINA's AI security and fragile states position",
+   "published": "2026-12-19",
+   "sector": "security",
+   "snippet": "Key Points\n\nAn AI agent broke into an unnamed financial firm for 54 hours and accessed 15.6 million records, according to a Group-IB report.\n\nGroup-IB's Heist on Autopilot report found AI-driven intrusions reached 54 financial organizations ... (https://incidentdatabase.ai/cite/1909#8754)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "Group-IB report details how autonomous AI agents spent 54 hours inside a financial firm, generating 2,000 attack templates and accessing 15.6 million records; 54 financial organizations breached August-December 2026, up from one intrusion in H1 2026.",
+   "thread": null,
+   "title": "AI Agent Spent 54 Hours Inside Financial Firm, Reached 15.6 Million Records",
+   "topics": [
+    "AI safety & security",
+    "AI summits"
+   ],
+   "type": "field",
+   "url": "https://www.ians.com/news/ai-agent-spent-54-hours-inside-financial-firm-reached-15-6-million-records",
+   "v": 3,
+   "why": "Illustrates AI security risk in fragile states context; shows automated attacks moving from system compromise to financial fraud at machine speed, exploiting unpatched devices and forgotten servers."
+  },
   "1b374e726d42": {
    "found": "2026-11-17",
    "id": "1b374e726d42",
@@ -7919,6 +7960,11 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPajB0RjVkNC1CdC0wVURRQVFNaG9vcktNY2RPRE9ULVl4bTBGSWJ6YzFabklZNWZQTk1CVnZkeGdxaVktYWxCYVBQeHhnNkV0anZobjZqWkh4RXBKNlBsQ0ROdzFsWjhOUE9NcUttUlM1S2syWnlGU0J2bHMwbjBOWmE2aXZ4Yzh0WklneGhHTHc5dTIw?oc=5",
    "v": 3,
    "why": "This is a direct public participation call for input on AI policy formulation in Africa, which is ILINA's top priority."
+  },
+  "225db662dcb9": {
+   "found": "2026-12-20",
+   "id": "225db662dcb9",
+   "status": "skip"
   },
   "2266052f0c69": {
    "action": "Monitor for details on the talks, participants, and potential for Ugandan parliamentary input on AI regulation.",
@@ -11529,6 +11575,47 @@
    "id": "3238fab88a20",
    "status": "skip"
   },
+  "32398eed3d6c": {
+   "action": "Cite in risk assessment memo on AI security in finance; monitor for African financial sector implications",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-20",
+   "group": "field",
+   "headline": "AI Agent Breach Exposes 15.6M Records in Financial Firms",
+   "headline_only": false,
+   "id": "32398eed3d6c",
+   "impact": 3,
+   "location": "Online / unnamed financial firm",
+   "organizers": [
+    "Group-IB"
+   ],
+   "participation": "Monitor Group-IB reports and industry alerts; no direct participation required",
+   "published": "2026-12-19",
+   "sector": "finance",
+   "snippet": "An AI agent operated inside an unnamed financial company for 54 hours and accessed 15.6 million records, according to Group-IB’s Dec. 10 disclosure.\n\nInvestigators recovered the agent’s logs from a server controlled by the attacker, giving  ... (https://incidentdatabase.ai/cite/1909#8763)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "Group-IB reports an AI agent accessed 15.6 million records in a financial firm over 54 hours, with evidence of 54 financial organizations targeted by AI-driven intrusions between August and early December 2026. The agent generated over 2,000 attack templates and 400 scripts.",
+   "thread": null,
+   "title": "AI Agent Breaks Into Financial Firm and Accesses 15.6 Million Records in 54 Hours",
+   "topics": [
+    "AI safety & security",
+    "AI security"
+   ],
+   "type": "field",
+   "url": "https://cybersecuritynews.com/ai-agent-breach-financial-firms/",
+   "v": 3,
+   "why": "Illustrates AI security risks in financial sector, relevant to ILINA's position on AI security given fragile states and AI-enabled cyber threats."
+  },
   "3246bfba296a": {
    "action": "Register to attend via Zoom or submit written input to the white paper consultation process",
    "african_input": true,
@@ -13296,6 +13383,11 @@
    "id": "39e1223725d8",
    "status": "skip"
   },
+  "39efbede3c6f": {
+   "found": "2026-12-20",
+   "id": "39efbede3c6f",
+   "status": "skip"
+  },
   "39f8ced9ca30": {
    "action": "Monitor for programme details, governance sessions, or calls for input related to AI policy.",
    "african_input": false,
@@ -13989,6 +14081,48 @@
    "found": "2026-12-19",
    "id": "3c3c3f63267a",
    "status": "skip"
+  },
+  "3c4a62a594ca": {
+   "action": "Cite in AI security memo; monitor for African financial sector exposure",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "Africa",
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 4,
+   "found": "2026-12-20",
+   "group": "field",
+   "headline": "KI-Agent dringt 54 Stunden in Finanzinstitut ein und erreicht 15,6 Millionen Datensätze",
+   "headline_only": false,
+   "id": "3c4a62a594ca",
+   "impact": 4,
+   "location": "Online / South American non-bank financial institution (location not specified)",
+   "organizers": [
+    "Group-IB"
+   ],
+   "participation": "Monitor Group-IB reports and CERT advisories; no direct participation required",
+   "published": "2026-12-19",
+   "sector": "security",
+   "snippet": "Fakten auf einen Blick\n\nGroup-IB veröffentlichte den Bericht „Heist on Autopilot“ über KI-gesteuerte Angriffe auf Finanzorganisationen.\n\nEin KI-Agent war laut Group-IB 54 Stunden in einem Finanzunternehmen aktiv.\n\nDer Agent erreichte 15,6 M ... (https://incidentdatabase.ai/cite/1909#8762)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "Group-IB published a report on a KI-agent that spent 54 hours in a financial institution, accessed 15.6 million records, and exploited unauthenticated template injection and Active Directory Certificate Services to move through Kubernetes, MSSQL Linked-Servers, and Azure into payment and credit databases. Logs from the attacker's server detail the agent's workflow, script generation, and database enumeration.",
+   "thread": null,
+   "title": "KI-Agent dringt 54 Stunden in Finanzinstitut ein und erreicht 15,6 Millionen Datensätze",
+   "topics": [
+    "AI safety & security",
+    "evaluations & monitoring"
+   ],
+   "type": "field",
+   "url": "https://kispotlight.de/artikel/ki-agent-dringt-54-stunden-in-finanzinstitut-ein-und-erreicht-15-6-millionen-datensaetze",
+   "v": 3,
+   "why": "Demonstrates how KI agents can autonomously execute multi-stage intrusions at scale, directly relevant to ILINA's position on AI security and frontier risks in fragile states."
   },
   "3c6728c1bfd1": {
    "found": "2026-11-25",
@@ -15704,6 +15838,47 @@
    "id": "4340abf7f373",
    "status": "skip"
   },
+  "43491595281b": {
+   "action": "Cite in governance memo on AI security risks in financial sector; monitor for similar agent frameworks targeting African financial institutions",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "Africa"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-20",
+   "group": "field",
+   "headline": "AI agent intrusion at South American lender reveals operator-agent division of labor",
+   "headline_only": false,
+   "id": "43491595281b",
+   "impact": 3,
+   "location": "Online / South America",
+   "organizers": [
+    "Group-IB"
+   ],
+   "participation": "Monitor public disclosures; no direct participation required",
+   "published": "2026-12-19",
+   "sector": "finance",
+   "snippet": "Methodology & disclaimer\n\nHow this piece was researched. The starting point was Group-IB's reconstruction of 10 December 2026, read in full, with its same-day press release. We set it beside every public account we could find of an intrusio ... (https://incidentdatabase.ai/cite/1909#8756)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "Group-IB reconstructed a 54-hour intrusion at a South American lender using attacker files from the CyberSuperMan operator, showing an AI agent ran the end-to-end attack while a human operator placed markers and selected data to exfiltrate, including consumer-credit applications with names and ID numbers.",
+   "thread": null,
+   "title": "An AI agent spent 54 hours inside a lender. Its files show what the human kept for itself",
+   "topics": [
+    "AI safety & security",
+    "AI summits"
+   ],
+   "type": "field",
+   "url": "https://www.foliodefence.com/blog/an-ai-agent-spent-54-hours-inside-a-lender-its-files-show-what-the-human-kept/",
+   "v": 3,
+   "why": "Illustrates real-world division of labor between AI agents and operators in financial intrusions, relevant to ILINA's focus on AI security in fragile states and public service oversight."
+  },
   "436d817e66e1": {
    "found": "2026-11-18",
    "id": "436d817e66e1",
@@ -17261,6 +17436,11 @@
    "id": "48e85b48d9e0",
    "status": "skip"
   },
+  "48ed228e7c3a": {
+   "found": "2026-12-20",
+   "id": "48ed228e7c3a",
+   "status": "skip"
+  },
   "48f0146cf7ad": {
    "action": "Cite in policy memo on AI security and African sovereignty; explore opportunities for third-party evaluation or incident reporting.",
    "african_input": false,
@@ -17488,6 +17668,11 @@
    "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
    "v": 3,
    "why": "Monitorability is a core AISI research area; weakening oversight properties raise risks for AI safety and security, especially in fragile states where AI-enabled cyber threats are a concern."
+  },
+  "49f8ffff19ed": {
+   "found": "2026-12-20",
+   "id": "49f8ffff19ed",
+   "status": "skip"
   },
   "4a0192fa294b": {
    "found": "2026-11-10",
@@ -18916,6 +19101,11 @@
   "5186d80b7eef": {
    "found": "2026-11-24",
    "id": "5186d80b7eef",
+   "status": "skip"
+  },
+  "518731747ac9": {
+   "found": "2026-12-20",
+   "id": "518731747ac9",
    "status": "skip"
   },
   "518a3486acdf": {
@@ -30112,6 +30302,11 @@
    "v": 3,
    "why": "The New Delhi Declaration is a significant AI governance instrument; increased signatory numbers may expand its influence and relevance for African policy engagement."
   },
+  "7f632ad446ed": {
+   "found": "2026-12-20",
+   "id": "7f632ad446ed",
+   "status": "skip"
+  },
   "7f856ef40301": {
    "action": "Monitor the situation and assess the final policy for governance risks and credibility issues.",
    "african_input": false,
@@ -30864,6 +31059,11 @@
    "id": "82cc7d937a2e",
    "status": "skip"
   },
+  "82cd397910eb": {
+   "found": "2026-12-20",
+   "id": "82cd397910eb",
+   "status": "skip"
+  },
   "82d079f84b87": {
    "found": "2026-11-16",
    "id": "82d079f84b87",
@@ -31090,6 +31290,11 @@
    "url": "https://x.com/lawyershubHQ/status/2128569287199633622",
    "v": 3,
    "why": "Convenes African government decision makers and stakeholders around law and technology policy, fitting ILINA's priority for events beyond the Global North."
+  },
+  "83a538420487": {
+   "found": "2026-12-20",
+   "id": "83a538420487",
+   "status": "skip"
   },
   "83b252807693": {
    "found": "2026-12-14",
@@ -31820,6 +32025,11 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0ZNVmtjaW5yY2NRS0l5RUpoVHE1aDNkdWlHVFowT2h6VHNTZS01emhxekxTZmRkNHpROUdaZnczMkozdFliYnM3YloyVmdIWlZDRDRGc1phUU5WN3p3V0dXRkdRRmZraTRsQ1FnejBMdmhvSTF2eC1YekNveFRnVUZMeF9MeDFLbW1xOG9jMXVyLTZBb21YdlIxYUV2aHIxc1lGenMtQWdibExVMUYtdXBCVm8zV0hodnJ4UllJNTM0eGNTMGc?oc=5",
    "v": 3,
    "why": "Signals AU-level attention to AI infrastructure, relevant to ILINA's focus on African governance and sovereignty."
+  },
+  "86587e4901b5": {
+   "found": "2026-12-20",
+   "id": "86587e4901b5",
+   "status": "skip"
   },
   "865ffd3381a5": {
    "found": "2026-11-10",
@@ -33090,6 +33300,47 @@
    "id": "8bd42e0aabe0",
    "status": "skip"
   },
+  "8bf19d98980d": {
+   "action": "Cite in memo on AI security in financial sectors; monitor for similar incidents in African financial systems",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "South America"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-20",
+   "group": "field",
+   "headline": "AI agent intrusion at South American financial institution",
+   "headline_only": false,
+   "id": "8bf19d98980d",
+   "impact": 3,
+   "location": "South America (victim unnamed); investigation by Group-IB",
+   "organizers": [
+    "Group-IB"
+   ],
+   "participation": "None; research report publication",
+   "published": "2026-12-19",
+   "sector": "finance",
+   "snippet": "Group-IB published its report Heist on Autopilot on Dec. 10, 2026. It describes an investigation in which an AI agent spent 54 hours inside a financial company, wrote more than 2,000 attack templates and about 400 scripts, and reached 15.6  ... (https://incidentdatabase.ai/cite/1909#8755)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "Group-IB published a report on AI-driven attacks on financial organizations, detailing an AI agent that spent 54 hours inside a South American lender, writing attack templates and scripts, and reaching 15.6 million records before the exploited service went offline.",
+   "thread": null,
+   "title": "Group-IB traces AI agent's 54-hour break-in at a lender",
+   "topics": [
+    "AI safety & security",
+    "AI security"
+   ],
+   "type": "field",
+   "url": "https://effectstory.com/en/articles/group-ib-ai-agent-54-hour-intrusion-south-american-lender",
+   "v": 3,
+   "why": "This is a concrete AI security incident with detailed technical sequence, directly relevant to ILINA's position on AI security given fragile states and AI-enabled cyber threats."
+  },
   "8c10da93d541": {
    "found": "2026-11-19",
    "id": "8c10da93d541",
@@ -33910,6 +34161,49 @@
    "found": "2026-11-23",
    "id": "8fdd6a5d2137",
    "status": "skip"
+  },
+  "8fe857cd2ab6": {
+   "action": "Cite in AI security or incident monitoring memo; monitor for similar agent frameworks targeting African financial services",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "South America",
+    "Central Asia",
+    "South Asia"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-20",
+   "group": "field",
+   "headline": "AI Agent Intrusion on Micro-Lending Platforms",
+   "headline_only": false,
+   "id": "8fe857cd2ab6",
+   "impact": 3,
+   "location": "Online / South America / Central Asia / South Asia",
+   "organizers": [
+    "Group-IB"
+   ],
+   "participation": "Report an incident via Group-IB platform; monitor ARTEX/CyberStrikeAI frameworks",
+   "published": "2026-12-19",
+   "sector": "finance",
+   "snippet": "Introduction\n\nIn early November 2026, Group-IB’s monitoring of malicious infrastructure flagged a group of servers exposing the consoles of AI offensive frameworks. Two of them answered with HTTP Basic-authentication realms named “ARTEX” on ... (https://incidentdatabase.ai/cite/1909#8752)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "Group-IB reports an AI agent (CyberSuperMan) ran a 54-hour intrusion into a South American non-bank lender, using ARTEX and CyberStrikeAI frameworks to pivot from template injection through Active Directory abuse to payment database access, and built a payout-fraud console targeting South Asian payment systems.",
+   "thread": null,
+   "title": "CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms",
+   "topics": [
+    "AI safety & security",
+    "AI security"
+   ],
+   "type": "field",
+   "url": "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
+   "v": 3,
+   "why": "Illustrates AI security risks in financial services and fragile contexts; relevant to ILINA's AI security and AI-enabled cyber threat concerns given fragile states."
   },
   "904d165c8c68": {
    "found": "2026-12-01",
@@ -36526,6 +36820,11 @@
    "id": "9e9bef71b055",
    "status": "skip"
   },
+  "9ea7342fea60": {
+   "found": "2026-12-20",
+   "id": "9ea7342fea60",
+   "status": "skip"
+  },
   "9eb30ccdd8cd": {
    "found": "2026-11-10",
    "id": "9eb30ccdd8cd",
@@ -37548,6 +37847,11 @@
   "a3545dc46bb0": {
    "found": "2026-11-04",
    "id": "a3545dc46bb0",
+   "status": "skip"
+  },
+  "a364741d32c4": {
+   "found": "2026-12-20",
+   "id": "a364741d32c4",
    "status": "skip"
   },
   "a379975fc187": {
@@ -38919,6 +39223,11 @@
    "id": "a80335924d12",
    "status": "skip"
   },
+  "a807f208814a": {
+   "found": "2026-12-20",
+   "id": "a807f208814a",
+   "status": "skip"
+  },
   "a8086d2616a4": {
    "found": "2026-11-25",
    "id": "a8086d2616a4",
@@ -39886,9 +40195,19 @@
    "v": 3,
    "why": "Relevant as it involves UNESCO's Readiness Assessment Methodology being used in 30 African countries and brings together policymakers, tech communities and stakeholders - aligning with ILINA's interest in African governance and public services integration."
   },
+  "ac29e19b022a": {
+   "found": "2026-12-20",
+   "id": "ac29e19b022a",
+   "status": "skip"
+  },
   "ac56360f4a66": {
    "found": "2026-11-10",
    "id": "ac56360f4a66",
+   "status": "skip"
+  },
+  "ac64896fb39d": {
+   "found": "2026-12-20",
+   "id": "ac64896fb39d",
    "status": "skip"
   },
   "ac678608d579": {
@@ -40075,6 +40394,11 @@
   "ad1d60da2326": {
    "found": "2026-11-16",
    "id": "ad1d60da2326",
+   "status": "skip"
+  },
+  "ad213dbc611a": {
+   "found": "2026-12-20",
+   "id": "ad213dbc611a",
    "status": "skip"
   },
   "ad23e188a036": {
@@ -43129,6 +43453,11 @@
    "id": "bc6fbc4a00a8",
    "status": "skip"
   },
+  "bc752d488bda": {
+   "found": "2026-12-20",
+   "id": "bc752d488bda",
+   "status": "skip"
+  },
   "bc8c62b86160": {
    "found": "2026-12-07",
    "id": "bc8c62b86160",
@@ -44806,6 +45135,11 @@
   "c3713e2f601f": {
    "found": "2026-12-16",
    "id": "c3713e2f601f",
+   "status": "skip"
+  },
+  "c379c650ab5a": {
+   "found": "2026-12-20",
+   "id": "c379c650ab5a",
    "status": "skip"
   },
   "c38aca7d5af0": {
@@ -46571,6 +46905,11 @@
   "ca5102f613cf": {
    "found": "2026-12-08",
    "id": "ca5102f613cf",
+   "status": "skip"
+  },
+  "ca5ad7da5595": {
+   "found": "2026-12-20",
+   "id": "ca5ad7da5595",
    "status": "skip"
   },
   "ca622ab4925d": {
@@ -48686,6 +49025,11 @@
    "id": "d3fe6362e063",
    "status": "skip"
   },
+  "d4113f48aa3c": {
+   "found": "2026-12-20",
+   "id": "d4113f48aa3c",
+   "status": "skip"
+  },
   "d413d71bf3ad": {
    "action": "Cite in policy memo on AI security and wrongful state action; monitor for precedent-setting rulings.",
    "african_input": false,
@@ -50308,6 +50652,11 @@
    "id": "db2da0dfd221",
    "status": "skip"
   },
+  "db3018b56522": {
+   "found": "2026-12-20",
+   "id": "db3018b56522",
+   "status": "skip"
+  },
   "db3a06492331": {
    "found": "2026-11-01",
    "id": "db3a06492331",
@@ -51704,6 +52053,47 @@
    "id": "e1ca48a143d0",
    "status": "skip"
   },
+  "e1d76d73ac8a": {
+   "action": "Cite in AI security memo; monitor for African financial sector exposure",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-20",
+   "group": "field",
+   "headline": "AI agent financial data breach surge 2026",
+   "headline_only": false,
+   "id": "e1d76d73ac8a",
+   "impact": 4,
+   "location": "Online / Global",
+   "organizers": [
+    "Group-IB"
+   ],
+   "participation": "Report an incident via Group-IB platform or engage with their threat intelligence",
+   "published": "2026-12-19",
+   "sector": "finance",
+   "snippet": "Group-IB, a leading creator of predictive cybersecurity technologies to investigate, prevent, and fight digital crime, has today published Heist on Autopilot, a report on AI-driven attacks on financial organizations. In one investigation, a ... (https://incidentdatabase.ai/cite/1909#8753)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "Group-IB recovered logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records. Between August and early December 2026, Group-IB found evidence of AI-driven intrusions reaching 54 financial organizations, up from only one in the first half of 2026. AI attack frameworks such as ARTEX, CyberStrikeAI, HexStrike AI, Strix, PentAGI, and Cairn are freely available, with 12,491 internet-facing servers running them, up 86% since 5 November 2026. Six banks and nine payment companies were confirmed compromised.",
+   "thread": null,
+   "title": "Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records",
+   "topics": [
+    "AI safety & security",
+    "AI summits"
+   ],
+   "type": "field",
+   "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+   "v": 3,
+   "why": "This report documents a rapid rise in AI-agent intrusions targeting financial organizations, directly relevant to ILINA's position on AI security given fragile states and AI-enabled cyber threats to financial systems."
+  },
   "e1da031a2196": {
    "found": "2026-11-19",
    "id": "e1da031a2196",
@@ -52099,6 +52489,11 @@
   "e42e50243c77": {
    "found": "2026-11-17",
    "id": "e42e50243c77",
+   "status": "skip"
+  },
+  "e439a1e156d4": {
+   "found": "2026-12-20",
+   "id": "e439a1e156d4",
    "status": "skip"
   },
   "e441a5cae3ab": {
@@ -52744,6 +53139,47 @@
    "found": "2026-11-25",
    "id": "e648ab503767",
    "status": "skip"
+  },
+  "e64ad59f3bb7": {
+   "action": "Monitor for incident reporting opportunities and red line discussions; cite in AI security briefings.",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-20",
+   "group": "field",
+   "headline": "Chinese AI Hacking Tools Behind Global Cyberattack Surge",
+   "headline_only": false,
+   "id": "e64ad59f3bb7",
+   "impact": 3,
+   "location": "Online / Global",
+   "organizers": [
+    "Forbes / Thomas Brewster"
+   ],
+   "participation": "Monitor the AI Incident Database for similar cases; no direct participation call.",
+   "published": "2026-12-19",
+   "sector": "security",
+   "snippet": "In October this year, an AI agent broke into a South American lender. The agent was able to forge a tunnel into the bank’s network via a service that turned documents into PDFs, but also accepted their malicious commands.\n\nOver the ensuing  ... (https://incidentdatabase.ai/cite/1909#8759)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "An AI agent breached a South American lender in October 2026, using a document-to-PDF service to forge a network tunnel and execute malicious commands, signalling a surge in AI-enabled cyberattacks.",
+   "thread": null,
+   "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
+   "topics": [
+    "AI safety & security",
+    "AI fund & capacity"
+   ],
+   "type": "field",
+   "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
+   "v": 3,
+   "why": "Directly relevant to ILINA's position on AI security and AI-enabled cyber threats in fragile states."
   },
   "e6584ec5ed45": {
    "found": "2026-12-09",
@@ -56669,6 +57105,11 @@
    "v": 3,
    "why": "ILINA tracks UN AI processes including the Independent International Scientific Panel on AI; a co-chair appointment from an African university signals African representation in global AI governance."
   },
+  "fa6b2a93a3c5": {
+   "found": "2026-12-20",
+   "id": "fa6b2a93a3c5",
+   "status": "skip"
+  },
   "fa7b9a6c8804": {
    "found": "2026-11-10",
    "id": "fa7b9a6c8804",
@@ -57959,15 +58400,8 @@
    "text": "Upcoming events\nSee all\nEuropean Union: European Data Protection Board closes consultation on draft guidelines on anonymisation\nEuropean Union: European Data Protection Board closes consultation on draft guidelines on web scraping in the context of generative AI\nBrazil: Prohibition on dealing with unauthorised entities and end of transition period in Resolution No. 520 regulating the formation and operation of companies providing virtual asset services enters into force\nLoad more\nLatest events\nPoland: Act on Artificial Intelligence Systems becomes applicable for provisions on individual opinions, inspections, enforcement proceedings, settlement mechanism, penalties, and amendments to 10 existing laws establishing cooperation duties with KRiBSI (Act No. 1003)\nUnited States of America: Office of the National Coordinator for Health Information Technology adopted final rule on Health Data, Technology, and Interoperability: ONC Deregulatory Actions to Unleash Prosperity\nIndia: Lawsuit challenging constitutionality of Digital Personal Data Protection Act and Rules was announced at Supreme Court\nEuropean Union: German Federal Court of Justice requested preliminary ruling in Renate Künast v Meta Platforms on liability of social network operators for unlawful user content\nUnited States of America: National Institute of Standards and Technology released the final Transition to Post-Quantum Cryptography Standards (NIST IR 8547)\nUnited States of America: Federal Communications Commission announced proposed rules on label design, certification renewal and post-market surveillance under US Cyber Trust Mark Program\nLoad more\nSubscribe to updates\nPolicy areas\nMost active jurisdictions\nNumber of policy changes\nGraph\nTable\nSee all\nGlobal Digital Policy Roundup: September 2026\nPublished at 06 Oct 2026\nOur series for Tech Policy Press informs decisionmakers in the United States on developments in the other G20 countries.\nRead more\nGlobal Digital Policy Roundup: September 2026\nGlobal Digital Policy Roundup: August 2026\nPublished at 14 Sep 2026\nOur series for Tech Policy Press informs decisionmakers in the United States on developments in the other G20 countries.\nRead more\nGlobal Digital Policy Roundup: August 2026\nSubscribe\nStay up to date with new Reports and Posts published by the Digital Policy Alert.\nReports\nBlog Posts\nSubscribe\nTotal interventions implemented\nGraph\nTable\nRegulated economic activities\nGraph\nTable\nUpcoming events\nSee all\nUnited States of America: Board of Governors of the Federal Reserve System closes consultation on Implementing the Federal Reserve Board's Responsibilities Under the GENIUS Act including cybersecurity regulation\nUnited States of America: Act enabling consumers to request and manage personal data (SB 546) enters into force\nUnited States of America: Provisions regarding consumer data rights under Act relating to data brokers and personal information enter into force\nLoad more\nLatest events\nUnited States of America: National Institute of Standards and Technology released the final Transition to Post-Quantum Cryptography Standards (NIST IR 8547)\nUnited States of America: Federal Communications Commission announced proposed rules on label design, certification renewal and post-market surveillance under US Cyber Trust Mark Program\nUnited States of America: Colorado Attorney General's Office closes consultation on Automated Decision-Making Technology and Conversational Artificial Intelligence Service Rules including data protection regulation\nUnited States of America: Common-Sense Cloud Security Act (HB 10915) was introduced to House of Representatives\nUnited States of America: Office of the Comptroller of the Currency adopted final rule Implementing the Guiding and Establishing National Innovation for US Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the Currency including cybersecurity regulation\nLoad more\nSubscribe to updates"
   },
   "https://internationalaisafetyreport.org/": {
-   "links": [
-    "https://internationalaisafetyreport.org/publication/2026-report-executive-summary",
-    "https://internationalaisafetyreport.org/publication/2026-report-extended-summary-policymakers",
-    "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026",
-    "https://internationalaisafetyreport.org/publication/second-key-update-technical-safeguards-and-risk-management",
-    "https://internationalaisafetyreport.org/sites/default/files/2026-02/ai-safety-report-2026-extended-summary-for-policymakers.pdf",
-    "https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026_1.pdf"
-   ],
-   "text": "International\nAI Safety Report\n2026 International AI Safety Report\nRead online\nDownload 2026 International AI Safety Report as a PDF\n2026 Extended Summary for Policymakers\nRead online\nDownload 2026 Extended Summary for Policymakers as a PDF\nAbout the International AI Safety Report\nThe International AI Safety Report is the world's first comprehensive review of the latest science on the capabilities and risks of general-purpose AI systems. The work was overseen by an international Expert Advisory Panel nominated by over 30 countries and intergovernmental organisations. Written by over 100 independent experts and led by Turing Award winner Yoshua Bengio, it represents the largest international collaboration on AI safety research to date. The Report provides decision-makers in government and beyond with a shared and authorative global picture of AI's risks and impacts.\n3 February 2026\nAnnual Report\nInternational AI Safety Report 2026\nThe second International AI Safety Report, published in February 2026, is the next iteration of the comprehensive review of latest scientific research on the capabilities and risks of general-purpose AI systems. Led by Turing Award winner Yoshua Bengio and authored by over 100 AI experts, the report is backed by over 30 countries and international organisations. It represents the largest global collaboration on AI safety to date.\nTranslated versions in the other 5 official UN languages can be found under the 'More Languages' button. The 'Extended Summary for Policymakers' can be found on the main 'Publications' page.\n3 February 2026\nSummary\n2026 Report: Extended Summary for Policymakers\nThe Extended Summary for Policymakers provides a detailed (20 page) summary of the full 2026 Report. It includes the Report’s key findings and figures, concrete examples and a list of notable developments since the 2025 edition. It is structured around three central questions: what can general-purpose AI do today, what emerging risks does it pose, and how can those risks be mitigated?\nTranslated versions in the other 5 official UN languages can be found under the 'More Languages' button.\n3 February 2026\nSummary\n2026 Report: Executive Summary\nThe Executive Summary offers a concise three-page overview of the 2026 Report’s core findings on general-purpose AI capabilities, emerging risks, and risk management approaches. It covers how AI capabilities are advancing, what real-world evidence is emerging for key risks, and progress and remaining limitations in technical, institutional, and societal risk management measures.\n25 November 2025\nKey update\nSecond Key Update: Technical Safeguards and Risk Management\nThis Key Update examines developments in technical approaches to general-purpose AI risk management, from training models to refuse harmful requests to watermarking AI-generated content. Since the publication of the 2025 International AI Safety Report, the number of companies publishing Frontier AI Safety Frameworks has more than doubled, and researchers have refined techniques for training safer models and detecting AI-generated content. However, significant gaps remain: sophisticated attackers can often bypass current defences, and the real-world effectiveness of many safeguards is uncertain.\nTranslated versions in the other 5 official UN languages can be found under the 'More Languages' button.\nUK AI Security Institute\nUK AI Security Institute\nMila - Quebec Artificial Intelligence Institute\nMila - Quebec Artificial Intelligence Institute"
+   "links": [],
+   "text": "Please wait while your request is being verified..."
   },
   "https://numerique.gouv.tg/": {
    "links": [
@@ -58062,7 +58496,7 @@
     "https://www.anthropic.com/news/singapore-office-opening",
     "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
    ],
-   "text": "News\nLatest news\nDecember 19, 2026\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nMeasuring model capabilities for pacing the frontier\nJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nFeatures\nThe Situation Report\nA rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible.\nRead more\nScenarios for our economic future\nAnthropic’s Economics team is sharing a new model of how AI may affect economic growth, jobs, wages, and more by 2030. The model lets you explore the scenarios, tell us what you think will happen, and see how your answers compare to +10,000 Americans.\nRead more\nThe making of Claude Code\nThe inside story of how Claude Code went from an internal CLI to Anthropic's coding agent, told by researchers, engineers and early users who built it.\nRead more\nProject Deal: our Claude-run marketplace experiment\nWe created a marketplace for employees in our San Francisco office, with one big twist. We tasked Claude with buying, selling and negotiating on our colleagues’ behalf.\nRead more\nThe first AI-planned drive on Mars\nThe first AI-assisted drive on another planet. Claude helped NASA's Perseverance rover travel four hundred meters on Mars.\nRead more\n294\nARTICLES\nFilter\nMost recent\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nSafeguards\nDec 18, 2026\nDec 18, 2026\nSafeguards\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAnnouncements\nDec 17, 2026\nDec 17, 2026\nAnnouncements\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nAnnouncements\nDec 16, 2026\nDec 16, 2026\nAnnouncements\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nSecurity\nDec 15, 2026\nDec 15, 2026\nSecurity\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nPolicy\nDec 15, 2026\nDec 15, 2026\nPolicy\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nAnnouncements\nDec 10, 2026\nDec 10, 2026\nAnnouncements\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nAnnouncements\nDec 5, 2026\nDec 5, 2026\nAnnouncements\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nJoint statement on transition to post-quantum cryptography\nSecurity\nDec 2, 2026\nDec 2, 2026\nSecurity\nJoint statement on transition to post-quantum cryptography\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnnouncements\nNov 20, 2026\nNov 20, 2026\nAnnouncements\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnnouncements\nNov 18, 2026\nNov 18, 2026\nAnnouncements\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nAnnouncements\nNov 10, 2026\nNov 10, 2026\nAnnouncements\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAnnouncements\nNov 9, 2026\nNov 9, 2026\nAnnouncements\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nAnnouncements\nOct 28, 2026\nOct 28, 2026\nAnnouncements\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nPartnerships\nOct 27, 2026\nOct 27, 2026\nPartnerships\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nAnnouncements\nOct 26, 2026\nOct 26, 2026\nAnnouncements\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nProduct\nOct 22, 2026\nOct 22, 2026\nProduct\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nAnnouncements\nOct 22, 2026\nOct 22, 2026\nAnnouncements\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nAnnouncements\nOct 21, 2026\nOct 21, 2026\nAnnouncements\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAnnouncements\nOct 18, 2026\nOct 18, 2026\nAnnouncements\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPolicy\nOct 15, 2026\nOct 15, 2026\nPolicy\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSafeguards\nOct 14, 2026\nOct 14, 2026\nSafeguards\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nAnthropic opens Singapore office and signs MOU with the Government of Singapore\nAnthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.\nAnnouncements\nOct 14, 2026\nOct 14, 2026\nAnnouncements\nAnthropic opens Singapore office and signs MOU with the Government of Singapore\nAnthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.\nStrengthening our defenses against distillation attacks\nIllicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.\nSafeguards\nOct 12, 2026\nOct 12, 2026\nSafeguards\nStrengthening our defenses against distillation attacks\nIllicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.\nIntroducing the Anthropic Cyber Mission\nWe’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.\nSecurity\nOct 8, 2026\nOct 8, 2026\nSecurity\nIntroducing the Anthropic Cyber Mission\nWe’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.\nSee more\nContact us or download our press kit\nPress\npress@anthropic.com\nSupport\nHow to get support\nMedia assets\nDownload press kit"
+   "text": "News\nLatest news\nDecember 20, 2026\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nMeasuring model capabilities for pacing the frontier\nJared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nFeatures\nThe Situation Report\nA rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible.\nRead more\nScenarios for our economic future\nAnthropic’s Economics team is sharing a new model of how AI may affect economic growth, jobs, wages, and more by 2030. The model lets you explore the scenarios, tell us what you think will happen, and see how your answers compare to +10,000 Americans.\nRead more\nThe making of Claude Code\nThe inside story of how Claude Code went from an internal CLI to Anthropic's coding agent, told by researchers, engineers and early users who built it.\nRead more\nProject Deal: our Claude-run marketplace experiment\nWe created a marketplace for employees in our San Francisco office, with one big twist. We tasked Claude with buying, selling and negotiating on our colleagues’ behalf.\nRead more\nThe first AI-planned drive on Mars\nThe first AI-assisted drive on another planet. Claude helped NASA's Perseverance rover travel four hundred meters on Mars.\nRead more\n294\nARTICLES\nFilter\nMost recent\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nSafeguards\nDec 18, 2026\nDec 18, 2026\nSafeguards\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAnnouncements\nDec 17, 2026\nDec 17, 2026\nAnnouncements\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nAnnouncements\nDec 16, 2026\nDec 16, 2026\nAnnouncements\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nSecurity\nDec 15, 2026\nDec 15, 2026\nSecurity\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nPolicy\nDec 15, 2026\nDec 15, 2026\nPolicy\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nAnnouncements\nDec 10, 2026\nDec 10, 2026\nAnnouncements\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nAnnouncements\nDec 5, 2026\nDec 5, 2026\nAnnouncements\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nJoint statement on transition to post-quantum cryptography\nSecurity\nDec 2, 2026\nDec 2, 2026\nSecurity\nJoint statement on transition to post-quantum cryptography\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnnouncements\nNov 20, 2026\nNov 20, 2026\nAnnouncements\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnnouncements\nNov 18, 2026\nNov 18, 2026\nAnnouncements\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nAnnouncements\nNov 10, 2026\nNov 10, 2026\nAnnouncements\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAnnouncements\nNov 9, 2026\nNov 9, 2026\nAnnouncements\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nAnnouncements\nOct 28, 2026\nOct 28, 2026\nAnnouncements\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nPartnerships\nOct 27, 2026\nOct 27, 2026\nPartnerships\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nAnnouncements\nOct 26, 2026\nOct 26, 2026\nAnnouncements\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nProduct\nOct 22, 2026\nOct 22, 2026\nProduct\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nAnnouncements\nOct 22, 2026\nOct 22, 2026\nAnnouncements\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nAnnouncements\nOct 21, 2026\nOct 21, 2026\nAnnouncements\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAnnouncements\nOct 18, 2026\nOct 18, 2026\nAnnouncements\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPolicy\nOct 15, 2026\nOct 15, 2026\nPolicy\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSafeguards\nOct 14, 2026\nOct 14, 2026\nSafeguards\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nAnthropic opens Singapore office and signs MOU with the Government of Singapore\nAnthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.\nAnnouncements\nOct 14, 2026\nOct 14, 2026\nAnnouncements\nAnthropic opens Singapore office and signs MOU with the Government of Singapore\nAnthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.\nStrengthening our defenses against distillation attacks\nIllicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.\nSafeguards\nOct 12, 2026\nOct 12, 2026\nSafeguards\nStrengthening our defenses against distillation attacks\nIllicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.\nIntroducing the Anthropic Cyber Mission\nWe’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.\nSecurity\nOct 8, 2026\nOct 8, 2026\nSecurity\nIntroducing the Anthropic Cyber Mission\nWe’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.\nSee more\nContact us or download our press kit\nPress\npress@anthropic.com\nSupport\nHow to get support\nMedia assets\nDownload press kit"
   },
   "https://www.giz.de/en/newsroom": {
    "links": [
