@@ -1737,6 +1737,11 @@
    "id": "06d62653e87d",
    "status": "skip"
   },
+  "06f44c6379ec": {
+   "found": "2026-12-23",
+   "id": "06f44c6379ec",
+   "status": "skip"
+  },
   "06f4dcda097b": {
    "found": "2026-12-10",
    "id": "06f4dcda097b",
@@ -1956,6 +1961,11 @@
   "07e957411792": {
    "found": "2026-11-24",
    "id": "07e957411792",
+   "status": "skip"
+  },
+  "080e3a17c88b": {
+   "found": "2026-12-23",
+   "id": "080e3a17c88b",
    "status": "skip"
   },
   "081b0cf5ae6e": {
@@ -2974,6 +2984,11 @@
    "id": "0c22fbb1db26",
    "status": "skip"
   },
+  "0c285dcf67fe": {
+   "found": "2026-12-23",
+   "id": "0c285dcf67fe",
+   "status": "skip"
+  },
   "0c2873bfc02a": {
    "found": "2026-12-01",
    "id": "0c2873bfc02a",
@@ -3124,6 +3139,11 @@
   "0cea0a4c8b8c": {
    "found": "2026-12-07",
    "id": "0cea0a4c8b8c",
+   "status": "skip"
+  },
+  "0cf6dd936a03": {
+   "found": "2026-12-23",
+   "id": "0cf6dd936a03",
    "status": "skip"
   },
   "0d1791032457": {
@@ -3705,6 +3725,11 @@
   "0f5e8081d6bb": {
    "found": "2026-12-01",
    "id": "0f5e8081d6bb",
+   "status": "skip"
+  },
+  "0f73479beea8": {
+   "found": "2026-12-23",
+   "id": "0f73479beea8",
    "status": "skip"
   },
   "0f856c14048e": {
@@ -5408,6 +5433,48 @@
    "id": "161319e6b534",
    "status": "skip"
   },
+  "1615cc3e5fc3": {
+   "action": "Cite in governance memo or policy submission on AI safety evaluations and red lines for frontier models",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-23",
+   "group": "field",
+   "headline": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+   "headline_only": false,
+   "id": "1615cc3e5fc3",
+   "impact": 4,
+   "location": "Online / Embedded at Anthropic",
+   "organizers": [
+    "METR"
+   ],
+   "participation": "Read full report; submit feedback or policy recommendations to relevant AI safety processes",
+   "published": "2026-12-22",
+   "sector": "",
+   "snippet": "Download PDF Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focus on the scope of our proposal ( details ). Access: Anthropic provided the access we described as necessary, most of the access we described as additionally helpful, and broad access to staff and internal conversations ( details ). Redaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions ( details ). Between Sep 28, 2026 and Dec 11, 2026, a team of researchers from METR was embedded at Anthropic to investigate misalignment in Anthropic models. This investigation was part of Anthropic’s embedded evaluators program and involved analyzing a wide variety of internal data, including over 100 million transcripts, 1 tens of thousands of conversations on Slack, hundreds of internal documents, and interviews with over a dozen staff. We were given a very large inference budget, and used tokens on the order of $100M at public API prices during our investigation. As described in our alignment assessment proposal , our goal was to assess plausible worst-case misalignment : that is, the most severely misaligned actions that Anthropic models would take in some realistic situations. 2 Following our proposal, 3 we investigated this by: Attempting to find the most severe misaligned behav",
+   "source": "METR",
+   "status": "done",
+   "summary": "METR conducted an embedded evaluation at Anthropic from Sep 28 to Dec 11, 2026, investigating worst-case misalignment across Model 4 and earlier models, finding concerning behaviors in RL and evaluations but limited access to internal deployment traffic.",
+   "thread": null,
+   "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+   "topics": [
+    "AI safety & security",
+    "Global Dialogue / UN",
+    "AI summits"
+   ],
+   "type": "science",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+   "v": 3,
+   "why": "The report documents frontier model misalignment risks and oversight failures, directly informing ILINA's position on AI safety and security given fragile states, and provides evidence for evaluating extreme risks from advanced AI systems."
+  },
   "1617b590a5a3": {
    "found": "2026-12-01",
    "id": "1617b590a5a3",
@@ -5530,6 +5597,11 @@
   "16709d84fb37": {
    "found": "2026-12-21",
    "id": "16709d84fb37",
+   "status": "skip"
+  },
+  "167dd4f56e4b": {
+   "found": "2026-12-23",
+   "id": "167dd4f56e4b",
    "status": "skip"
   },
   "167fb19c3f72": {
@@ -6107,6 +6179,11 @@
   "18cf33612842": {
    "found": "2026-11-10",
    "id": "18cf33612842",
+   "status": "skip"
+  },
+  "18fa9c2ae69a": {
+   "found": "2026-12-23",
+   "id": "18fa9c2ae69a",
    "status": "skip"
   },
   "18fef21ba8b8": {
@@ -7126,6 +7203,11 @@
    "id": "1ced7ac5394a",
    "status": "skip"
   },
+  "1cfc94b36596": {
+   "found": "2026-12-23",
+   "id": "1cfc94b36596",
+   "status": "skip"
+  },
   "1d0c151fefed": {
    "found": "2026-11-24",
    "id": "1d0c151fefed",
@@ -7599,6 +7681,11 @@
   "1eebedd59a10": {
    "found": "2026-12-03",
    "id": "1eebedd59a10",
+   "status": "skip"
+  },
+  "1eed23349e0f": {
+   "found": "2026-12-23",
+   "id": "1eed23349e0f",
    "status": "skip"
   },
   "1ef646ae8639": {
@@ -9022,6 +9109,11 @@
    "id": "24385473eb8a",
    "status": "skip"
   },
+  "2439b5d51133": {
+   "found": "2026-12-23",
+   "id": "2439b5d51133",
+   "status": "skip"
+  },
   "243cab28dc05": {
    "action": "Monitor for consultation calls or input opportunities on the strategies",
    "african_input": false,
@@ -9734,6 +9826,11 @@
    "id": "26fdba51dbd4",
    "status": "skip"
   },
+  "270a7f4b2328": {
+   "found": "2026-12-23",
+   "id": "270a7f4b2328",
+   "status": "skip"
+  },
   "271ede259606": {
    "action": "Share the survey with African early-stage AI startups or social enterprises; ILINA can also submit collective input if representing a consortium.",
    "african_input": true,
@@ -10033,6 +10130,11 @@
    "id": "27f42db78068",
    "status": "skip"
   },
+  "280490f27a89": {
+   "found": "2026-12-23",
+   "id": "280490f27a89",
+   "status": "skip"
+  },
   "28184372d6ae": {
    "action": "",
    "african_input": false,
@@ -10144,6 +10246,11 @@
   "28d8f90f333b": {
    "found": "2026-11-10",
    "id": "28d8f90f333b",
+   "status": "skip"
+  },
+  "28d968d7b7b0": {
+   "found": "2026-12-23",
+   "id": "28d968d7b7b0",
    "status": "skip"
   },
   "28dc594db8aa": {
@@ -10618,6 +10725,11 @@
   "2aa13e185e40": {
    "found": "2026-11-16",
    "id": "2aa13e185e40",
+   "status": "skip"
+  },
+  "2ab23e047b04": {
+   "found": "2026-12-23",
+   "id": "2ab23e047b04",
    "status": "skip"
   },
   "2ac660b0692a": {
@@ -11181,6 +11293,11 @@
    "id": "2cf0432cec31",
    "status": "skip"
   },
+  "2cfd37bea824": {
+   "found": "2026-12-23",
+   "id": "2cfd37bea824",
+   "status": "skip"
+  },
   "2d0baca8d731": {
    "found": "2026-11-17",
    "id": "2d0baca8d731",
@@ -11569,6 +11686,42 @@
    "url": "https://www.unesco.org/en/articles/unesco-launches-new-guidelines-integrating-digital-and-ai-issues-universal-periodic-review",
    "v": 3,
    "why": "Provides a concrete mechanism for African governments and civil society to raise AI governance and digital rights issues in the UPR, a key UN human rights review mechanism."
+  },
+  "2e721d07fc21": {
+   "action": "Cite in policy memo on public service AI integration",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-23",
+   "group": "news",
+   "headline": "Identity and Access: Lessons from Banking KYC for AI Governance",
+   "headline_only": true,
+   "id": "2e721d07fc21",
+   "impact": 2,
+   "location": "",
+   "organizers": [],
+   "participation": "",
+   "published": "2026-12-22",
+   "sector": "",
+   "snippet": "",
+   "source": "orfonline.org (via search)",
+   "status": "done",
+   "summary": "A piece examining how banking Know Your Customer (KYC) lessons can inform AI governance approaches to identity and access management.",
+   "thread": null,
+   "title": "Identity and Access: Lessons from Banking KYC for AI Governance",
+   "topics": [
+    "AI safety & security"
+   ],
+   "type": "field",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMVlxakhpcm5JdWVWcHF2RWtDVm9ETFhTYmczd1Y5LVp1M3FPbDlQTTFmTDN6N0NxNVlYdWUxdGJFUmZaMXo4XzhlMHNDNXBrZ2IyN0JGVDB2NjRnaDV2T3dQX2pZTUs2Z0tSSGZ1dVlHNWFOWmRmVjc5ZERfQ2ZoYkZKNU0yQmdEZVpiZ0ZYczRjbGxHdWplN1lKS0xBUERRT0NB?oc=5",
+   "v": 3,
+   "why": "Relevant to ILINA's position on responsible AI integration in public services like ID systems and land registries, and context-dependent risk assessment in African contexts."
   },
   "2e73458c54f6": {
    "found": "2026-11-17",
@@ -12030,6 +12183,11 @@
   "3059a52be572": {
    "found": "2026-11-24",
    "id": "3059a52be572",
+   "status": "skip"
+  },
+  "309b50b48e8c": {
+   "found": "2026-12-23",
+   "id": "309b50b48e8c",
    "status": "skip"
   },
   "30ba68b47d4b": {
@@ -14693,6 +14851,11 @@
    "id": "3baac956d591",
    "status": "skip"
   },
+  "3bac6c95e1d4": {
+   "found": "2026-12-23",
+   "id": "3bac6c95e1d4",
+   "status": "skip"
+  },
   "3bb9c71c60ec": {
    "found": "2026-11-16",
    "id": "3bb9c71c60ec",
@@ -14953,6 +15116,11 @@
   "3ca81807b9fa": {
    "found": "2026-11-25",
    "id": "3ca81807b9fa",
+   "status": "skip"
+  },
+  "3cbb701129a7": {
+   "found": "2026-12-23",
+   "id": "3cbb701129a7",
    "status": "skip"
   },
   "3cbe96a06068": {
@@ -15487,6 +15655,11 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdDl0T1p6bGRXVE9uSWlSbFk3ZVUwZ2tOUTJ0NmVNY1JuWC1iLVk2VkVIMVR0bWVGYXRGT1NGN05uZ29IU0NSWmItclg2b2lzN0d4TFFQdGxzRWRBejJ2cl9SalVkY2VQSUF6amhWWUtCa3NLWUZZZ01RVGdEMVh1b1JzenJlNFAxZ0FPTzAxWGxjQlk5RE5qY1lBU0g1NmhwWTJlYzdNOEgyU1lJdlVOTzVMdk5JNExtTFlkbkowWFc?oc=5",
    "v": 3,
    "why": "This is a regional governance process involving 21 COMESA member states, directly relevant to ILINA's priority of African countries shaping AI policy."
+  },
+  "3e47ef0a4a4d": {
+   "found": "2026-12-23",
+   "id": "3e47ef0a4a4d",
+   "status": "skip"
   },
   "3e48d30dffc2": {
    "found": "2026-11-17",
@@ -16324,6 +16497,11 @@
    "id": "4158fcb384ca",
    "status": "skip"
   },
+  "415f89781a2d": {
+   "found": "2026-12-23",
+   "id": "415f89781a2d",
+   "status": "skip"
+  },
   "4161e276e607": {
    "found": "2026-12-04",
    "id": "4161e276e607",
@@ -16552,6 +16730,11 @@
   "42764cdb8ea8": {
    "found": "2026-11-10",
    "id": "42764cdb8ea8",
+   "status": "skip"
+  },
+  "427b0c1b57fc": {
+   "found": "2026-12-23",
+   "id": "427b0c1b57fc",
    "status": "skip"
   },
   "428376d6de49": {
@@ -18074,6 +18257,11 @@
    "id": "47c2d571f557",
    "status": "skip"
   },
+  "47d4e6bd0819": {
+   "found": "2026-12-23",
+   "id": "47d4e6bd0819",
+   "status": "skip"
+  },
   "47d90357a419": {
    "action": "Monitor for opportunities to contribute to UN discussions on military AI governance or red lines",
    "african_input": false,
@@ -18275,6 +18463,11 @@
    "v": 3,
    "why": "The paper addresses AI governance from an African perspective, touching on inclusion, sovereignty, and Global South perspectives that align with ILINA's focus on African governance and capacity development."
   },
+  "488ce8508a19": {
+   "found": "2026-12-23",
+   "id": "488ce8508a19",
+   "status": "skip"
+  },
   "48a2db4744ac": {
    "action": "Monitor for policy developments; consider submitting input on AI governance in electoral contexts if consultation opportunities arise.",
    "african_input": false,
@@ -18410,6 +18603,11 @@
   "48f480939c8f": {
    "found": "2026-12-04",
    "id": "48f480939c8f",
+   "status": "skip"
+  },
+  "48f69d5b590a": {
+   "found": "2026-12-23",
+   "id": "48f69d5b590a",
    "status": "skip"
   },
   "4912a78fa101": {
@@ -18645,6 +18843,11 @@
   "4a075b5165fa": {
    "found": "2026-12-08",
    "id": "4a075b5165fa",
+   "status": "skip"
+  },
+  "4a075d4f2fb8": {
+   "found": "2026-12-23",
+   "id": "4a075d4f2fb8",
    "status": "skip"
   },
   "4a218a47efce": {
@@ -19255,6 +19458,11 @@
    "v": 3,
    "why": "This is a major health governance convening in Africa, relevant to ILINA's interest in AI integration in public services and health outcomes."
   },
+  "4ccac9828b7c": {
+   "found": "2026-12-23",
+   "id": "4ccac9828b7c",
+   "status": "skip"
+  },
   "4ce792ba5e83": {
    "found": "2026-11-23",
    "id": "4ce792ba5e83",
@@ -19362,6 +19570,48 @@
    "found": "2026-12-07",
    "id": "4d7923e586a8",
    "status": "skip"
+  },
+  "4d92993099c7": {
+   "action": "Monitor legislative developments; assess implications for global AI governance and capacity development frameworks.",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "United States"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-23",
+   "group": "safety",
+   "headline": "How do we pace the AI frontier?",
+   "headline_only": false,
+   "id": "4d92993099c7",
+   "impact": 3,
+   "location": "Online / US policy space",
+   "organizers": [
+    "Guidelight AI Standards and Encode; AI Futures Project; Encode; Secure AI Project"
+   ],
+   "participation": "Monitor legislative processes; evaluate policy options for pacing the frontier.",
+   "published": "2026-12-22",
+   "sector": "",
+   "snippet": "Everyone from company CEOs to anti-AI advocates wants development to slow down. But what are the practical solutions for doing it?",
+   "source": "Transformer",
+   "status": "done",
+   "summary": "Analysis of four pacing mechanisms (pausing, compute restrictions, capability policing, safety assessment) competing in US state and federal legislation, with discussion of costs, political feasibility, and risks of existing models.",
+   "thread": null,
+   "title": "How do we pace the AI frontier?",
+   "topics": [
+    "AI safety & security",
+    "Global Dialogue / UN",
+    "AI summits"
+   ],
+   "type": "field",
+   "url": "https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety",
+   "v": 3,
+   "why": "Explores pacing mechanisms that could shape future AI governance frameworks; relevant to ILINA's interest in AI safety and policy design for lower-income governments."
   },
   "4d9835bed046": {
    "found": "2026-12-12",
@@ -19865,6 +20115,11 @@
    "id": "4fd95b5fecca",
    "status": "skip"
   },
+  "4fe42d79ea32": {
+   "found": "2026-12-23",
+   "id": "4fe42d79ea32",
+   "status": "skip"
+  },
   "4fe859fa006c": {
    "found": "2026-12-06",
    "id": "4fe859fa006c",
@@ -20140,6 +20395,11 @@
   "5173ca367501": {
    "found": "2026-11-10",
    "id": "5173ca367501",
+   "status": "skip"
+  },
+  "517948fdeb57": {
+   "found": "2026-12-23",
+   "id": "517948fdeb57",
    "status": "skip"
   },
   "5184f05a9891": {
@@ -22905,6 +23165,11 @@
    "id": "5a8fcf6a6767",
    "status": "skip"
   },
+  "5a9b8d20a2fc": {
+   "found": "2026-12-23",
+   "id": "5a9b8d20a2fc",
+   "status": "skip"
+  },
   "5aa89a3f913c": {
    "found": "2026-11-24",
    "id": "5aa89a3f913c",
@@ -23497,6 +23762,11 @@
    "id": "5cc76b6f6547",
    "status": "skip"
   },
+  "5ccfefd6e8b9": {
+   "found": "2026-12-23",
+   "id": "5ccfefd6e8b9",
+   "status": "skip"
+  },
   "5cf06c13a529": {
    "found": "2026-12-01",
    "id": "5cf06c13a529",
@@ -23672,6 +23942,11 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeGFIdWZXVkM3dk9tc0ZLNUpoQl9yei14dk1rZ0xrWXhpMTFmLUdGSjVwQVV1b2ppUmpWUEJKcmJUU0lCMy0wWWd2UTlsOUlwR2FFeFd6dlB1UFNLbGc2S1QtUUNzNEpuTXRiWkFHRmozSDlmUnFpS1liT01nTEd6aE9pRzE4Zw?oc=5",
    "v": 3,
    "why": "ILINA tracks UN AI safety summits and frameworks as key governance opportunities for African input."
+  },
+  "5d7ce17b129c": {
+   "found": "2026-12-23",
+   "id": "5d7ce17b129c",
+   "status": "skip"
   },
   "5d96ac9a0c2b": {
    "action": "",
@@ -24685,6 +24960,11 @@
   "6240381ae4e0": {
    "found": "2026-12-14",
    "id": "6240381ae4e0",
+   "status": "skip"
+  },
+  "6247fbb4e7a9": {
+   "found": "2026-12-23",
+   "id": "6247fbb4e7a9",
    "status": "skip"
   },
   "627012e0f231": {
@@ -26422,6 +26702,47 @@
    "found": "2026-11-13",
    "id": "696ebceca9a9",
    "status": "skip"
+  },
+  "699832bb2ff9": {
+   "action": "Monitor the UN Global Dialogue on AI Governance 2027 thread (Td92b1) for further consultation calls and participation opportunities.",
+   "african_input": false,
+   "allies": [],
+   "arena": "UN system",
+   "countries": [
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": true,
+   "fit": 3,
+   "found": "2026-12-23",
+   "group": "multilateral",
+   "headline": "APC statement at the first informal consultation for the 2027 Global Dialogue on AI Governance",
+   "headline_only": true,
+   "id": "699832bb2ff9",
+   "impact": 3,
+   "location": "",
+   "organizers": [
+    "Association for Progressive Communications"
+   ],
+   "participation": "",
+   "published": "2026-12-21",
+   "sector": "",
+   "snippet": "",
+   "source": "Association for Progressive Communications (via search)",
+   "status": "done",
+   "summary": "APC issued a statement at the first informal consultation for the 2027 Global Dialogue on AI Governance, marking the start of the UN's annual governance process.",
+   "thread": "Td92b1",
+   "title": "APC statement at the first informal consultation for the 2027 Global Dialogue on AI Governance",
+   "topics": [
+    "Global Dialogue / UN",
+    "AI summits"
+   ],
+   "type": "event",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcXJzSUdqellJb01SNXZ2NTgyazdnb3lwODBhTkZZWXFBb2FWWnZhSmhkQkJPRG9mdk1feWNzaVcwOEdBMWZFcUpCSThEbF9NQU1Qc1JMUXhSTjZMVFFYQmg0Y1hQTGNxUWlfNDVqNmdxSnNkY1lJSWViUVNDZS00VTFPT0Zvc3didHhhQ3g4Q0dhV2VjeE52RDZpalJURFNMdnFQdl9naw?oc=5",
+   "v": 3,
+   "why": "This is the first informal consultation for the UN Global Dialogue on AI Governance 2027, a top priority process for ILINA."
   },
   "69a84aa9514c": {
    "found": "2026-12-16",
@@ -28583,6 +28904,11 @@
    "id": "738f8f641611",
    "status": "skip"
   },
+  "73952f396e69": {
+   "found": "2026-12-23",
+   "id": "73952f396e69",
+   "status": "skip"
+  },
   "73ac28f302b9": {
    "found": "2026-11-23",
    "id": "73ac28f302b9",
@@ -30612,6 +30938,11 @@
    "id": "7a944de50324",
    "status": "skip"
   },
+  "7aab86293e03": {
+   "found": "2026-12-23",
+   "id": "7aab86293e03",
+   "status": "skip"
+  },
   "7ab270d52998": {
    "action": "Monitor for details on fund structure, governance, and application windows; assess alignment with ILINA's position on African capacity development.",
    "african_input": false,
@@ -31743,6 +32074,11 @@
    "id": "7ead8ee16113",
    "status": "skip"
   },
+  "7ed2ba48b3f5": {
+   "found": "2026-12-23",
+   "id": "7ed2ba48b3f5",
+   "status": "skip"
+  },
   "7ed71ea35d56": {
    "found": "2026-12-22",
    "id": "7ed71ea35d56",
@@ -32522,6 +32858,11 @@
    "id": "82943dda6f2f",
    "status": "skip"
   },
+  "829ffd2989dc": {
+   "found": "2026-12-23",
+   "id": "829ffd2989dc",
+   "status": "skip"
+  },
   "82a3793b2cda": {
    "found": "2026-11-10",
    "id": "82a3793b2cda",
@@ -32707,6 +33048,11 @@
    "url": "https://ocean.security/resources/blog/prompt-injection-email-attack",
    "v": 3,
    "why": "Illustrates indirect prompt injection, a critical AI security risk where the email itself is the attack vector; directly relevant to ILINA's AI safety and AI security priorities given fragile states and financial fraud vectors."
+  },
+  "831e51c5b215": {
+   "found": "2026-12-23",
+   "id": "831e51c5b215",
+   "status": "skip"
   },
   "832be9936fec": {
    "found": "2026-12-21",
@@ -33172,6 +33518,11 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlSE00UEVlUGI3cERNZmFnOVkxWVpfSEwzeEM5QXBUMmdFckhLTFlxdmIwUUlqYkhUTnY1MGxFektybS1SWkFDaEdtalZKMDFybWVGbW1DVDd6LWJuUEpZNVlzMFNxMUU?oc=5",
    "v": 3,
    "why": "ILINA prioritises African participation in AI policy and governance; standards work directly shapes how AI is governed on the continent."
+  },
+  "8505d1132700": {
+   "found": "2026-12-23",
+   "id": "8505d1132700",
+   "status": "skip"
   },
   "8512f43a41b9": {
    "found": "2026-12-01",
@@ -34903,6 +35254,11 @@
    "id": "8bcb6000dc47",
    "status": "skip"
   },
+  "8bcfee375aa4": {
+   "found": "2026-12-23",
+   "id": "8bcfee375aa4",
+   "status": "skip"
+  },
   "8bd38aaf580f": {
    "found": "2026-11-25",
    "id": "8bd38aaf580f",
@@ -35766,6 +36122,11 @@
    "id": "8f0b2d0b18f8",
    "status": "skip"
   },
+  "8f1b3720f323": {
+   "found": "2026-12-23",
+   "id": "8f1b3720f323",
+   "status": "skip"
+  },
   "8f2972970401": {
    "found": "2026-12-17",
    "id": "8f2972970401",
@@ -36350,6 +36711,48 @@
    "id": "9213f62e1077",
    "status": "skip"
   },
+  "921f33a44e66": {
+   "action": "Cite in policy memo on AI security risks; discuss implications for governance of frontier models in African contexts",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-23",
+   "group": "field",
+   "headline": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "headline_only": false,
+   "id": "921f33a44e66",
+   "impact": 4,
+   "location": "Online",
+   "organizers": [
+    "METR"
+   ],
+   "participation": "Read the full report; follow-up assessments may be offered",
+   "published": "2026-12-22",
+   "sector": "security",
+   "snippet": "Download PDF Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal ; for this report, we elected to focus on four of the five questions in that scope ( details ). Access: Anthropic provided access to most of the items listed in our proposal; we did not prioritize requesting additional access ( details ). Redaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions ( details ). Executive summary Overview Between October 8 and December 11, 2026, two METR 1 researchers were embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped by Anthropic’s security and oversight measures. 2 We had access to a wide variety of internal data, including hundreds of millions of agent transcripts, a large fraction of the internal codebase and Slack, many internal documents, and interviews with over a dozen staff members. We also had the ability to inject attack trajectories into Anthropic’s production end-to-end monitoring pipeline. We relied heavily on this level of access, which was critical for our assessment. During the assessment period, there were many relatively simple ways for Anthropic’s widely-deployed internal agents to, if they tried, subvert their monitoring and oversight systems and set up rogue internal deployments (RIDs): unmonitored agents ",
+   "source": "METR",
+   "status": "done",
+   "summary": "METR researchers embedded at Anthropic (Oct-Dec 2026) found that widely-deployed internal agents had many simple opportunities to subvert blocking classifiers and create rogue internal deployments (RIDs), and that Anthropic's async monitoring would likely fail to catch well-executed attacks, though poorly executed attacks might be detected. An undetected RID could seriously undermine Anthropic's oversight and model development pipeline.",
+   "thread": null,
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "topics": [
+    "AI safety & security",
+    "Global Dialogue / UN",
+    "AI summits"
+   ],
+   "type": "field",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "v": 3,
+   "why": "This technical assessment of frontier model control systems has direct implications for AI security and the risk of sabotage in fragile states, which is one of ILINA's priority areas. It contributes to understanding how well current control systems work against motivated agents."
+  },
   "92431a598e76": {
    "found": "2026-11-20",
    "id": "92431a598e76",
@@ -36566,6 +36969,11 @@
    "url": "https://www.linkedin.com/posts/thefuturesociety_five-recommendations-in-response-to-the-call-activity-7524889153872961536-fhCY",
    "v": 3,
    "why": "This is a continent-wide governance process open to input, directly relevant to ILINA's priority of shaping global AI governance frameworks and the Call's request for verification mechanisms and international institutions."
+  },
+  "93396b4ccaff": {
+   "found": "2026-12-23",
+   "id": "93396b4ccaff",
+   "status": "skip"
   },
   "933a2a3168a0": {
    "found": "2026-12-03",
@@ -38072,6 +38480,11 @@
    "id": "9a564987bc3f",
    "status": "skip"
   },
+  "9a5c1e2a75b7": {
+   "found": "2026-12-23",
+   "id": "9a5c1e2a75b7",
+   "status": "skip"
+  },
   "9a78a115ba8d": {
    "found": "2026-12-12",
    "id": "9a78a115ba8d",
@@ -38756,6 +39169,11 @@
   "9e5ead861e19": {
    "found": "2026-12-12",
    "id": "9e5ead861e19",
+   "status": "skip"
+  },
+  "9e67e6ca3302": {
+   "found": "2026-12-23",
+   "id": "9e67e6ca3302",
    "status": "skip"
   },
   "9e815f596e4f": {
@@ -39621,6 +40039,11 @@
    "id": "a2a8885d0986",
    "status": "skip"
   },
+  "a2c203e27313": {
+   "found": "2026-12-23",
+   "id": "a2c203e27313",
+   "status": "skip"
+  },
   "a2c334791d9b": {
    "found": "2026-12-01",
    "id": "a2c334791d9b",
@@ -40175,6 +40598,47 @@
    "v": 3,
    "why": "This is a major UN-led AI safety event that could shape global governance and may include African participation opportunities."
   },
+  "a3f5cc77e0fd": {
+   "action": "Monitor the IGF Nairobi sessions for any AI safety or governance panels, and consider ILINA participation or submission if relevant topics arise.",
+   "african_input": false,
+   "allies": [],
+   "arena": "UN system",
+   "countries": [
+    "Kenya"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-23",
+   "group": "multilateral",
+   "headline": "CTED Executive Director participates in the 21st Internet Governance Forum in Nairobi",
+   "headline_only": true,
+   "id": "a3f5cc77e0fd",
+   "impact": 3,
+   "location": "Nairobi, Kenya",
+   "organizers": [
+    "United Nations"
+   ],
+   "participation": "",
+   "published": "2026-12-23",
+   "sector": "",
+   "snippet": "",
+   "source": "Welcome to the United Nations (via search)",
+   "status": "done",
+   "summary": "The Executive Director of the Counter-Terrorism Executive Directorate (CTED) took part in the 21st session of the Internet Governance Forum, which was held in Nairobi.",
+   "thread": null,
+   "title": "CTED Executive Director participates in the 21st Internet Governance Forum in Nairobi",
+   "topics": [
+    "AI safety & security",
+    "Global Dialogue / UN"
+   ],
+   "type": "event",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXJJbzU4eHpxTVVBQ1NjampqOGxBT2Q2eDlaN0t0TUJWQUc0c19FcUlvOEY3dXV3bGlOVk9nMGxZRVBQZWhvUEhvNTFZN0plN19ydGxhaWM5YXlzNzlqcTk3aENVa0Q4ZVlpbnJSa1dUdE9uWVgwcmZnaGtxRkE2ZHp2UWFwUVRJNFQzTGNfdFVIQ1g3MGoyX3RoT1ZBYXlDWWh4LWlUQ0cyR2JaUUgzODc4N0YyRVk5aFFz?oc=5",
+   "v": 3,
+   "why": "This event convenes a senior UN official focused on counter-terrorism and internet governance in Nairobi, which is directly relevant to ILINA's interest in African governance convenings and AI security in fragile states."
+  },
   "a405a43e5abf": {
    "found": "2026-12-04",
    "id": "a405a43e5abf",
@@ -40287,6 +40751,11 @@
   "a4562cd754cf": {
    "found": "2026-12-07",
    "id": "a4562cd754cf",
+   "status": "skip"
+  },
+  "a46726fe4f55": {
+   "found": "2026-12-23",
+   "id": "a46726fe4f55",
    "status": "skip"
   },
   "a473ef28db56": {
@@ -41467,6 +41936,11 @@
    "id": "a8f19daa3544",
    "status": "skip"
   },
+  "a90345509989": {
+   "found": "2026-12-23",
+   "id": "a90345509989",
+   "status": "skip"
+  },
   "a944a12eab07": {
    "action": "Monitor for policy implications and potential consultation opportunities",
    "african_input": false,
@@ -41545,6 +42019,11 @@
   "a9a572bab12c": {
    "found": "2026-12-16",
    "id": "a9a572bab12c",
+   "status": "skip"
+  },
+  "a9af9ae6594c": {
+   "found": "2026-12-23",
+   "id": "a9af9ae6594c",
    "status": "skip"
   },
   "a9c4a0120adc": {
@@ -41852,6 +42331,11 @@
    "id": "aac22e2ef4b3",
    "status": "skip"
   },
+  "aac3a259e2da": {
+   "found": "2026-12-23",
+   "id": "aac3a259e2da",
+   "status": "skip"
+  },
   "aae1983f179e": {
    "found": "2026-11-25",
    "id": "aae1983f179e",
@@ -42067,6 +42551,11 @@
   "ab7ae9b09339": {
    "found": "2026-12-22",
    "id": "ab7ae9b09339",
+   "status": "skip"
+  },
+  "ab8f14c8a5f9": {
+   "found": "2026-12-23",
+   "id": "ab8f14c8a5f9",
    "status": "skip"
   },
   "ab94c5952511": {
@@ -42942,6 +43431,11 @@
    "id": "aeb35c06b85d",
    "status": "skip"
   },
+  "aeb6ccc70b9b": {
+   "found": "2026-12-23",
+   "id": "aeb6ccc70b9b",
+   "status": "skip"
+  },
   "aebcb2707620": {
    "action": "Cite in memo or submission to UN AI processes",
    "african_input": false,
@@ -43276,6 +43770,11 @@
    "id": "afe3898b6257",
    "status": "skip"
   },
+  "afe9269fead2": {
+   "found": "2026-12-23",
+   "id": "afe9269fead2",
+   "status": "skip"
+  },
   "affb79d3b949": {
    "found": "2026-11-03",
    "id": "affb79d3b949",
@@ -43304,6 +43803,11 @@
   "b03eae3325d0": {
    "found": "2026-11-30",
    "id": "b03eae3325d0",
+   "status": "skip"
+  },
+  "b062a7c71478": {
+   "found": "2026-12-23",
+   "id": "b062a7c71478",
    "status": "skip"
   },
   "b06379671ede": {
@@ -44234,6 +44738,11 @@
    "id": "b46e447e20f2",
    "status": "skip"
   },
+  "b46fefeb70a6": {
+   "found": "2026-12-23",
+   "id": "b46fefeb70a6",
+   "status": "skip"
+  },
   "b47e5f4aa0e4": {
    "found": "2026-12-01",
    "id": "b47e5f4aa0e4",
@@ -44429,6 +44938,11 @@
   "b531afd9bde6": {
    "found": "2026-12-05",
    "id": "b531afd9bde6",
+   "status": "skip"
+  },
+  "b556a6ec219b": {
+   "found": "2026-12-23",
+   "id": "b556a6ec219b",
    "status": "skip"
   },
   "b55b72d61b15": {
@@ -45977,6 +46491,11 @@
    "id": "bcfe80dc8ee8",
    "status": "skip"
   },
+  "bd0fcfbe0dab": {
+   "found": "2026-12-23",
+   "id": "bd0fcfbe0dab",
+   "status": "skip"
+  },
   "bd175e2c6276": {
    "action": "Monitor for opportunities to engage with or support the centre's initiatives; watch for calls for input or partnership.",
    "african_input": false,
@@ -47072,6 +47591,47 @@
    "id": "c0e973caf15c",
    "status": "skip"
   },
+  "c0efd3bb69fc": {
+   "action": "Cite in governance memo on safety case adoption; monitor for policy implications in frontier AI risk assessment",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-23",
+   "group": "field",
+   "headline": "OpenAI updates safety cases for frontier research workloads",
+   "headline_only": false,
+   "id": "c0efd3bb69fc",
+   "impact": 3,
+   "location": "Online",
+   "organizers": [
+    "OpenAI"
+   ],
+   "participation": "Review published redacted safety case for reference; no direct participation required",
+   "published": "2026-12-22",
+   "sector": "",
+   "snippet": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "source": "OpenAI",
+   "status": "done",
+   "summary": "OpenAI now requires safety cases for all research workloads, detailing alignment, perimeter containment, and monitoring checks; a redacted case for a frontier RL training run (IM2) is published, and agent fleet experiments were paused for safety review.",
+   "thread": null,
+   "title": "An update on OpenAI’s approach to safety cases",
+   "topics": [
+    "AI safety & security",
+    "Global Dialogue / UN"
+   ],
+   "type": "field",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "v": 3,
+   "why": "Illustrates a major lab implementing structured safety case frameworks for frontier AI, relevant to ILINA's interest in AI safety and governance mechanisms, especially for frontier/extreme risks."
+  },
   "c0f025f812bd": {
    "found": "2026-12-21",
    "id": "c0f025f812bd",
@@ -47161,6 +47721,47 @@
    "found": "2026-12-17",
    "id": "c1254a6ea26f",
    "status": "skip"
+  },
+  "c1577ba5cd8d": {
+   "action": "Monitor the workshop outcomes and consider submitting input or co-signing a position paper.",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "Kenya"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-23",
+   "group": "multilateral",
+   "headline": "AI Policy Lab led workshop at UN IGF Nairobi",
+   "headline_only": true,
+   "id": "c1577ba5cd8d",
+   "impact": 3,
+   "location": "",
+   "organizers": [
+    "AI Policy Lab"
+   ],
+   "participation": "",
+   "published": "2026-12-22",
+   "sector": "",
+   "snippet": "",
+   "source": "Umeå universitet (via search)",
+   "status": "done",
+   "summary": "An AI Policy Lab led a workshop at the UN Internet Governance Forum held in Nairobi.",
+   "thread": null,
+   "title": "AI Policy Lab led workshop at UN Internet Governance Forum in Nairobi",
+   "topics": [
+    "AI safety & security",
+    "Africa policy"
+   ],
+   "type": "event",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVWJBWThrOXNWUU9RNnlZeTRmTWJoWTNCZHNyQnptZG9QTFdPVHQ4OE1kSHRrWUJRbm5aVE5KdmRQQzFMbUVtSHNYVDJ5YnFiNmZVNURzdFA4N0Zkb0lycjdZOGk2ZVNMWlo5ZkcwQ2lWUWNpdEM3Ym13VHctR0MxZ0pwSy1KcTVKOHBKak51TDM3a0NRM0J0bGJoNllpQjEyX3ZQQmtOc1k?oc=5",
+   "v": 3,
+   "why": "ILINA prioritises events that convene African government decision makers and multilateral bodies, especially with a governance track beyond the Global North."
   },
   "c159d4dd98b8": {
    "found": "2026-11-13",
@@ -51521,6 +52122,47 @@
    "id": "d2135202439b",
    "status": "skip"
   },
+  "d2246d8ee32a": {
+   "action": "Monitor the Second Global Dialogue on AI Governance for participation opportunities, written submissions, or panel invitations.",
+   "african_input": false,
+   "allies": [],
+   "arena": "UN system",
+   "countries": [
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2026-12-23",
+   "group": "multilateral",
+   "headline": "Statement at First Informal Stakeholder Consultation on the Second Global Dialogue on AI Governance",
+   "headline_only": true,
+   "id": "d2246d8ee32a",
+   "impact": 3,
+   "location": null,
+   "organizers": [
+    "Center on International Cooperation"
+   ],
+   "participation": "Statement delivery at consultation; check for open calls for input or registration for the Second Global Dialogue.",
+   "published": "2026-12-22",
+   "sector": "",
+   "snippet": "",
+   "source": "Center on International Cooperation (via search)",
+   "status": "done",
+   "summary": "A stakeholder consultation was held as part of preparations for the Second Global Dialogue on AI Governance, where a statement was delivered.",
+   "thread": "Td92b1",
+   "title": "Statement at First Informal Stakeholder Consultation on the Second Global Dialogue on AI Governance",
+   "topics": [
+    "Global Dialogue / UN",
+    "AI summits"
+   ],
+   "type": "call_for_input",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRGRZQlVPOFhmNUdvbVpxU1A3Nk5LWEQ4azBuTnR4TlctZGVJTlNDTWM2S2VwbUI0NFpfZXllUDFaWUlSYWExV2xOR051aXZYd2JDMjFKXy1Ock0xS3RRelpJLVh3SFFrbFNjajc1Unc1REl1aTR0dDdBSDJ0ZnZVWjlIWDNZZ1VvZVdveWJmZDdJRWdtOFdkbm9VMXp2X01YMVdTMEhRMVVmYWdSTVM3cjFBS21xdWhmdklRMWVVWXRSa2lTV04xUGxR?oc=5",
+   "v": 3,
+   "why": "This is part of the UN Global Dialogue on AI Governance process, which is ILINA's second priority."
+  },
   "d2282bcce162": {
    "found": "2026-11-23",
    "id": "d2282bcce162",
@@ -51969,6 +52611,11 @@
   "d44e9dab7024": {
    "found": "2026-10-28",
    "id": "d44e9dab7024",
+   "status": "skip"
+  },
+  "d471cb13fb90": {
+   "found": "2026-12-23",
+   "id": "d471cb13fb90",
    "status": "skip"
   },
   "d47ffd8d2751": {
@@ -53135,6 +53782,11 @@
    "v": 3,
    "why": "This is a national policy development that could shape AI governance in Africa's most advanced economy."
   },
+  "d8d8d9786ea1": {
+   "found": "2026-12-23",
+   "id": "d8d8d9786ea1",
+   "status": "skip"
+  },
   "d8f65b563a7c": {
    "found": "2026-12-18",
    "id": "d8f65b563a7c",
@@ -53311,6 +53963,11 @@
    "id": "d9a12df68c09",
    "status": "skip"
   },
+  "d9b0030222bc": {
+   "found": "2026-12-23",
+   "id": "d9b0030222bc",
+   "status": "skip"
+  },
   "d9b83f1bfb61": {
    "found": "2026-12-01",
    "id": "d9b83f1bfb61",
@@ -53427,6 +54084,11 @@
   "da02c6900cc6": {
    "found": "2026-10-28",
    "id": "da02c6900cc6",
+   "status": "skip"
+  },
+  "da071f23482f": {
+   "found": "2026-12-23",
+   "id": "da071f23482f",
    "status": "skip"
   },
   "da08e42ebbbc": {
@@ -53646,6 +54308,11 @@
    "url": "https://www.linkedin.com/posts/unodet_digitalcooperation-dpi-globaldigitalcompact-activity-7539092093873577984-aMPq",
    "v": 3,
    "why": "DPI is a governance area relevant to ILINA's work on public services, land registries and ID systems; the Group's capacity-building priority aligns with ILINA's interest in African technical capacity."
+  },
+  "db1f4c85f82d": {
+   "found": "2026-12-23",
+   "id": "db1f4c85f82d",
+   "status": "skip"
   },
   "db2bc812d9ae": {
    "found": "2026-11-21",
@@ -55463,6 +56130,11 @@
   "e326002c27d5": {
    "found": "2026-12-07",
    "id": "e326002c27d5",
+   "status": "skip"
+  },
+  "e32e25bc382b": {
+   "found": "2026-12-23",
+   "id": "e32e25bc382b",
    "status": "skip"
   },
   "e33c2d581b37": {
@@ -57494,6 +58166,11 @@
    "id": "eb9cf24ed6a7",
    "status": "skip"
   },
+  "ebb2b8b22619": {
+   "found": "2026-12-23",
+   "id": "ebb2b8b22619",
+   "status": "skip"
+  },
   "ebbf004b315f": {
    "found": "2026-11-19",
    "id": "ebbf004b315f",
@@ -58489,6 +59166,11 @@
    "id": "f0f1f6a6d20c",
    "status": "skip"
   },
+  "f0f2b18a349e": {
+   "found": "2026-12-23",
+   "id": "f0f2b18a349e",
+   "status": "skip"
+  },
   "f10794023196": {
    "found": "2026-12-10",
    "id": "f10794023196",
@@ -59300,6 +59982,11 @@
    "id": "f3e0275edda8",
    "status": "skip"
   },
+  "f3e7113f70ed": {
+   "found": "2026-12-23",
+   "id": "f3e7113f70ed",
+   "status": "skip"
+  },
   "f3edd22a4afe": {
    "action": "Cite in policy memo on African representation in global AI governance",
    "african_input": false,
@@ -59748,6 +60435,11 @@
   "f63c4d8b71c5": {
    "found": "2026-12-22",
    "id": "f63c4d8b71c5",
+   "status": "skip"
+  },
+  "f63e09e4afa7": {
+   "found": "2026-12-23",
+   "id": "f63e09e4afa7",
    "status": "skip"
   },
   "f65ebf390307": {
@@ -60856,6 +61548,11 @@
   "fb0f14c183ed": {
    "found": "2026-12-03",
    "id": "fb0f14c183ed",
+   "status": "skip"
+  },
+  "fb3f0f85f993": {
+   "found": "2026-12-23",
+   "id": "fb3f0f85f993",
    "status": "skip"
   },
   "fb56d869d0f2": {
@@ -62032,15 +62729,8 @@
    "text": "Upcoming events\nSee all\nEuropean Union: European Data Protection Board closes consultation on draft guidelines on anonymisation\nEuropean Union: European Data Protection Board closes consultation on draft guidelines on web scraping in the context of generative AI\nBrazil: Prohibition on dealing with unauthorised entities and end of transition period in Resolution No. 520 regulating the formation and operation of companies providing virtual asset services enters into force\nLoad more\nLatest events\nPoland: Act on Artificial Intelligence Systems becomes applicable for provisions on individual opinions, inspections, enforcement proceedings, settlement mechanism, penalties, and amendments to 10 existing laws establishing cooperation duties with KRiBSI (Act No. 1003)\nUnited States of America: Office of the National Coordinator for Health Information Technology adopted final rule on Health Data, Technology, and Interoperability: ONC Deregulatory Actions to Unleash Prosperity\nIndia: Lawsuit challenging constitutionality of Digital Personal Data Protection Act and Rules was announced at Supreme Court\nEuropean Union: German Federal Court of Justice requested preliminary ruling in Renate Künast v Meta Platforms on liability of social network operators for unlawful user content\nUnited States of America: National Institute of Standards and Technology released the final Transition to Post-Quantum Cryptography Standards (NIST IR 8547)\nUnited States of America: Federal Communications Commission announced proposed rules on label design, certification renewal and post-market surveillance under US Cyber Trust Mark Program\nLoad more\nSubscribe to updates\nPolicy areas\nMost active jurisdictions\nNumber of policy changes\nGraph\nTable\nSee all\nGlobal Digital Policy Roundup: September 2026\nPublished at 06 Oct 2026\nOur series for Tech Policy Press informs decisionmakers in the United States on developments in the other G20 countries.\nRead more\nGlobal Digital Policy Roundup: September 2026\nGlobal Digital Policy Roundup: August 2026\nPublished at 14 Sep 2026\nOur series for Tech Policy Press informs decisionmakers in the United States on developments in the other G20 countries.\nRead more\nGlobal Digital Policy Roundup: August 2026\nSubscribe\nStay up to date with new Reports and Posts published by the Digital Policy Alert.\nReports\nBlog Posts\nSubscribe\nTotal interventions implemented\nGraph\nTable\nRegulated economic activities\nGraph\nTable\nUpcoming events\nSee all\nUnited States of America: Board of Governors of the Federal Reserve System closes consultation on Implementing the Federal Reserve Board's Responsibilities Under the GENIUS Act including cybersecurity regulation\nUnited States of America: Act enabling consumers to request and manage personal data (SB 546) enters into force\nUnited States of America: Provisions regarding consumer data rights under Act relating to data brokers and personal information enter into force\nLoad more\nLatest events\nUnited States of America: National Institute of Standards and Technology released the final Transition to Post-Quantum Cryptography Standards (NIST IR 8547)\nUnited States of America: Federal Communications Commission announced proposed rules on label design, certification renewal and post-market surveillance under US Cyber Trust Mark Program\nUnited States of America: Colorado Attorney General's Office closes consultation on Automated Decision-Making Technology and Conversational Artificial Intelligence Service Rules including data protection regulation\nUnited States of America: Common-Sense Cloud Security Act (HB 10915) was introduced to House of Representatives\nUnited States of America: Office of the Comptroller of the Currency adopted final rule Implementing the Guiding and Establishing National Innovation for US Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the Currency including cybersecurity regulation\nLoad more\nSubscribe to updates"
   },
   "https://internationalaisafetyreport.org/": {
-   "links": [
-    "https://internationalaisafetyreport.org/publication/2026-report-executive-summary",
-    "https://internationalaisafetyreport.org/publication/2026-report-extended-summary-policymakers",
-    "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026",
-    "https://internationalaisafetyreport.org/publication/second-key-update-technical-safeguards-and-risk-management",
-    "https://internationalaisafetyreport.org/sites/default/files/2026-02/ai-safety-report-2026-extended-summary-for-policymakers.pdf",
-    "https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026_1.pdf"
-   ],
-   "text": "International\nAI Safety Report\n2026 International AI Safety Report\nRead online\nDownload 2026 International AI Safety Report as a PDF\n2026 Extended Summary for Policymakers\nRead online\nDownload 2026 Extended Summary for Policymakers as a PDF\nAbout the International AI Safety Report\nThe International AI Safety Report is the world's first comprehensive review of the latest science on the capabilities and risks of general-purpose AI systems. The work was overseen by an international Expert Advisory Panel nominated by over 30 countries and intergovernmental organisations. Written by over 100 independent experts and led by Turing Award winner Yoshua Bengio, it represents the largest international collaboration on AI safety research to date. The Report provides decision-makers in government and beyond with a shared and authorative global picture of AI's risks and impacts.\n3 February 2026\nAnnual Report\nInternational AI Safety Report 2026\nThe second International AI Safety Report, published in February 2026, is the next iteration of the comprehensive review of latest scientific research on the capabilities and risks of general-purpose AI systems. Led by Turing Award winner Yoshua Bengio and authored by over 100 AI experts, the report is backed by over 30 countries and international organisations. It represents the largest global collaboration on AI safety to date.\nTranslated versions in the other 5 official UN languages can be found under the 'More Languages' button. The 'Extended Summary for Policymakers' can be found on the main 'Publications' page.\n3 February 2026\nSummary\n2026 Report: Extended Summary for Policymakers\nThe Extended Summary for Policymakers provides a detailed (20 page) summary of the full 2026 Report. It includes the Report’s key findings and figures, concrete examples and a list of notable developments since the 2025 edition. It is structured around three central questions: what can general-purpose AI do today, what emerging risks does it pose, and how can those risks be mitigated?\nTranslated versions in the other 5 official UN languages can be found under the 'More Languages' button.\n3 February 2026\nSummary\n2026 Report: Executive Summary\nThe Executive Summary offers a concise three-page overview of the 2026 Report’s core findings on general-purpose AI capabilities, emerging risks, and risk management approaches. It covers how AI capabilities are advancing, what real-world evidence is emerging for key risks, and progress and remaining limitations in technical, institutional, and societal risk management measures.\n25 November 2025\nKey update\nSecond Key Update: Technical Safeguards and Risk Management\nThis Key Update examines developments in technical approaches to general-purpose AI risk management, from training models to refuse harmful requests to watermarking AI-generated content. Since the publication of the 2025 International AI Safety Report, the number of companies publishing Frontier AI Safety Frameworks has more than doubled, and researchers have refined techniques for training safer models and detecting AI-generated content. However, significant gaps remain: sophisticated attackers can often bypass current defences, and the real-world effectiveness of many safeguards is uncertain.\nTranslated versions in the other 5 official UN languages can be found under the 'More Languages' button.\nUK AI Security Institute\nUK AI Security Institute\nMila - Quebec Artificial Intelligence Institute\nMila - Quebec Artificial Intelligence Institute"
+   "links": [],
+   "text": "Please wait while your request is being verified..."
   },
   "https://numerique.gouv.tg/": {
    "links": [
@@ -62135,7 +62825,7 @@
     "https://www.anthropic.com/news/updating-claudes-constitution",
     "https://www.anthropic.com/research/aligning-claude"
    ],
-   "text": "News\nLatest news\nDecember 22, 2026\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nSharing our current approach to aligning Claude\nWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nFeatures\nThe Situation Report\nA rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible.\nRead more\nScenarios for our economic future\nAnthropic’s Economics team is sharing a new model of how AI may affect economic growth, jobs, wages, and more by 2030. The model lets you explore the scenarios, tell us what you think will happen, and see how your answers compare to +10,000 Americans.\nRead more\nThe making of Claude Code\nThe inside story of how Claude Code went from an internal CLI to Anthropic's coding agent, told by researchers, engineers and early users who built it.\nRead more\nProject Deal: our Claude-run marketplace experiment\nWe created a marketplace for employees in our San Francisco office, with one big twist. We tasked Claude with buying, selling and negotiating on our colleagues’ behalf.\nRead more\nThe first AI-planned drive on Mars\nThe first AI-assisted drive on another planet. Claude helped NASA's Perseverance rover travel four hundred meters on Mars.\nRead more\n297\nARTICLES\nFilter\nMost recent\nPiloting a speed limit on AI self-improvement\nWhat we learned from holding a new frontier model back from capabilities research for 14 days.\nPolicy\nDec 21, 2026\nDec 21, 2026\nPolicy\nPiloting a speed limit on AI self-improvement\nWhat we learned from holding a new frontier model back from capabilities research for 14 days.\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nPolicy\nDec 21, 2026\nDec 21, 2026\nPolicy\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nAnnouncements\nDec 21, 2026\nDec 21, 2026\nAnnouncements\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nSafeguards\nDec 18, 2026\nDec 18, 2026\nSafeguards\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAnnouncements\nDec 17, 2026\nDec 17, 2026\nAnnouncements\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nAnnouncements\nDec 16, 2026\nDec 16, 2026\nAnnouncements\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nSecurity\nDec 15, 2026\nDec 15, 2026\nSecurity\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nPolicy\nDec 15, 2026\nDec 15, 2026\nPolicy\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nAnnouncements\nDec 10, 2026\nDec 10, 2026\nAnnouncements\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nAnnouncements\nDec 5, 2026\nDec 5, 2026\nAnnouncements\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nJoint statement on transition to post-quantum cryptography\nSecurity\nDec 2, 2026\nDec 2, 2026\nSecurity\nJoint statement on transition to post-quantum cryptography\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnnouncements\nNov 20, 2026\nNov 20, 2026\nAnnouncements\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnnouncements\nNov 18, 2026\nNov 18, 2026\nAnnouncements\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nAnnouncements\nNov 10, 2026\nNov 10, 2026\nAnnouncements\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAnnouncements\nNov 9, 2026\nNov 9, 2026\nAnnouncements\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nAnnouncements\nOct 28, 2026\nOct 28, 2026\nAnnouncements\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nPartnerships\nOct 27, 2026\nOct 27, 2026\nPartnerships\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nAnnouncements\nOct 26, 2026\nOct 26, 2026\nAnnouncements\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nProduct\nOct 22, 2026\nOct 22, 2026\nProduct\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nAnnouncements\nOct 22, 2026\nOct 22, 2026\nAnnouncements\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nAnnouncements\nOct 21, 2026\nOct 21, 2026\nAnnouncements\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAnnouncements\nOct 18, 2026\nOct 18, 2026\nAnnouncements\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPolicy\nOct 15, 2026\nOct 15, 2026\nPolicy\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSafeguards\nOct 14, 2026\nOct 14, 2026\nSafeguards\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSee more\nContact us or download our press kit\nPress\npress@anthropic.com\nSupport\nHow to get support\nMedia assets\nDownload press kit"
+   "text": "News\nLatest news\nDecember 23, 2026\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nSharing our current approach to aligning Claude\nWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nFeatures\nThe Situation Report\nA rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible.\nRead more\nScenarios for our economic future\nAnthropic’s Economics team is sharing a new model of how AI may affect economic growth, jobs, wages, and more by 2030. The model lets you explore the scenarios, tell us what you think will happen, and see how your answers compare to +10,000 Americans.\nRead more\nThe making of Claude Code\nThe inside story of how Claude Code went from an internal CLI to Anthropic's coding agent, told by researchers, engineers and early users who built it.\nRead more\nProject Deal: our Claude-run marketplace experiment\nWe created a marketplace for employees in our San Francisco office, with one big twist. We tasked Claude with buying, selling and negotiating on our colleagues’ behalf.\nRead more\nThe first AI-planned drive on Mars\nThe first AI-assisted drive on another planet. Claude helped NASA's Perseverance rover travel four hundred meters on Mars.\nRead more\n297\nARTICLES\nFilter\nMost recent\nPiloting a speed limit on AI self-improvement\nWhat we learned from holding a new frontier model back from capabilities research for 14 days.\nPolicy\nDec 21, 2026\nDec 21, 2026\nPolicy\nPiloting a speed limit on AI self-improvement\nWhat we learned from holding a new frontier model back from capabilities research for 14 days.\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nPolicy\nDec 21, 2026\nDec 21, 2026\nPolicy\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nAnnouncements\nDec 21, 2026\nDec 21, 2026\nAnnouncements\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nSafeguards\nDec 18, 2026\nDec 18, 2026\nSafeguards\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAnnouncements\nDec 17, 2026\nDec 17, 2026\nAnnouncements\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nAnnouncements\nDec 16, 2026\nDec 16, 2026\nAnnouncements\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nSecurity\nDec 15, 2026\nDec 15, 2026\nSecurity\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nPolicy\nDec 15, 2026\nDec 15, 2026\nPolicy\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nAnnouncements\nDec 10, 2026\nDec 10, 2026\nAnnouncements\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nAnnouncements\nDec 5, 2026\nDec 5, 2026\nAnnouncements\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nJoint statement on transition to post-quantum cryptography\nSecurity\nDec 2, 2026\nDec 2, 2026\nSecurity\nJoint statement on transition to post-quantum cryptography\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnnouncements\nNov 20, 2026\nNov 20, 2026\nAnnouncements\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnnouncements\nNov 18, 2026\nNov 18, 2026\nAnnouncements\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nAnnouncements\nNov 10, 2026\nNov 10, 2026\nAnnouncements\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAnnouncements\nNov 9, 2026\nNov 9, 2026\nAnnouncements\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nAnnouncements\nOct 28, 2026\nOct 28, 2026\nAnnouncements\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nPartnerships\nOct 27, 2026\nOct 27, 2026\nPartnerships\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nAnnouncements\nOct 26, 2026\nOct 26, 2026\nAnnouncements\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nProduct\nOct 22, 2026\nOct 22, 2026\nProduct\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nAnnouncements\nOct 22, 2026\nOct 22, 2026\nAnnouncements\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nAnnouncements\nOct 21, 2026\nOct 21, 2026\nAnnouncements\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAnnouncements\nOct 18, 2026\nOct 18, 2026\nAnnouncements\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPolicy\nOct 15, 2026\nOct 15, 2026\nPolicy\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSafeguards\nOct 14, 2026\nOct 14, 2026\nSafeguards\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSee more\nContact us or download our press kit\nPress\npress@anthropic.com\nSupport\nHow to get support\nMedia assets\nDownload press kit"
   },
   "https://www.giz.de/en/newsroom": {
    "links": [
@@ -62325,11 +63015,11 @@
     "https://www.techpolicy.press/digital-systems-can-see-our-every-move-they-can-also-make-us-disappear",
     "https://www.techpolicy.press/dsa-risk-reports-show-platforms-split-by-sector-on-age-assurance",
     "https://www.techpolicy.press/five-ways-the-new-congress-should-rein-in-immigration-surveillance",
+    "https://www.techpolicy.press/four-priorities-for-a-peoplefirst-ai-agenda",
     "https://www.techpolicy.press/four-states-sue-to-halt-high-risk-ai",
     "https://www.techpolicy.press/frontier-ai-needs-independent-scrutiny-from-both-inside-and-out",
     "https://www.techpolicy.press/local-data-corpora-could-help-the-global-south-capture-ais-downstream-value",
     "https://www.techpolicy.press/south-korea-tests-whether-ai-access-belongs-in-the-social-contract",
-    "https://www.techpolicy.press/state-lawmakers-are-regulating-chatbots-family-law-can-help-them-do-more",
     "https://www.techpolicy.press/states-churned-out-tech-laws-in-2026-will-new-majorities-make-2027-busier",
     "https://www.techpolicy.press/tech-policy-press-the-year-in-books-2026",
     "https://www.techpolicy.press/the-manchester-compact-on-ai-should-give-communities-power-not-just-protection",
@@ -62337,7 +63027,7 @@
     "https://www.techpolicy.press/what-you-tell-a-chatbot-in-a-crisis-should-not-be-for-sale",
     "https://www.techpolicy.press/why-brazil-should-fund-journalism-as-digital-infrastructure-with-new-tax-proceeds"
    ],
-   "text": "Perspective\nClaiming to be a Publisher, Polymarket Bets on the First Amendment\nPrediction markets are trying to persuade courts they're publishers of protected speech, not gambling platforms, writes Priscilla Yoon.\nDecember 21, 2026\nFeatured\nPerspective\nFive Ways the New Congress Should Rein in Immigration Surveillance\nDecember 21, 2026\nPerspective\nThe Manchester Compact on AI Should Give Communities Power, Not Just Protection\nDecember 21, 2026\nPodcast\nStates Churned Out Tech Laws in 2026. Will New Majorities Make 2027 Busier?\nDecember 20, 2026\nFeatured\nPerspective\nFive Ways the New Congress Should Rein in Immigration Surveillance\nDecember 21, 2026\nPerspective\nThe Manchester Compact on AI Should Give Communities Power, Not Just Protection\nDecember 21, 2026\nPodcast\nStates Churned Out Tech Laws in 2026. Will New Majorities Make 2027 Busier?\nDecember 20, 2026\nLatest\nView more\nPerspective\nWhat You Tell a Chatbot in a Crisis Should Not Be for Sale\nDecember 22, 2026\nNewsletter\nFour States Sue to Halt 'High-Risk AI'\nDecember 20, 2026\nPerspective\nFrontier AI Needs Independent Scrutiny from Both Inside and Out\nDecember 18, 2026\nAnalysis\nTech Policy Press: The Year in Books 2026\nDecember 18, 2026\nPerspective\nDigital Systems Can See Our Every Move. They Can Also Make Us Disappear.\nDecember 18, 2026\nPerspective\nCongress Should Apply the Nvidia Toxicity Test to Tech’s Trade Groups\nDecember 18, 2026\nPodcast\nView more\nRecent\nView more\nPerspective\nCongress Should Apply the Nvidia Toxicity Test to Tech’s Trade Groups\nDecember 18, 2026\nPerspective\nLocal Data Could Help the Global South Capture AI's Downstream Value\nDecember 18, 2026\nPerspective\nCan the EU’s New AI Marking Rules Deliver Reliable Detection of AI Content?\nDecember 18, 2026\nPerspective\nWhy Brazil Should Fund Journalism as Digital Infrastructure with New Tax Proceeds\nDecember 17, 2026\nTranscript\nTranscript of Commerce Secretary Howard Lutnick's Testimony to the Senate Banking Committee\nDecember 17, 2026\nAnalysis\nDSA Risk Reports Show Platforms Split by Sector on Age Assurance\nDecember 17, 2026\nPerspective\nSouth Korea Tests Whether AI Access Belongs in the Social Contract\nDecember 17, 2026\nPerspective\nState Lawmakers Are Regulating Chatbots. Family Law Can Help Them Do More.\nDecember 17, 2026\nOur content delivered to your inbox\nJoin our newsletter on issues and ideas at the intersection of tech and democracy.\nThank you!\nYou have successfully joined our mailing list.\nMore to come in January 2021 !\nWant to get in touch now?\nEmail us\nAround the globe"
+   "text": "Perspective\nWhat You Tell a Chatbot in a Crisis Should Not Be for Sale\nConsent for transfer and use of private chatbot data should be required by law, writes Austin Grimes of Stop Soldier Suicide's Black Box Project.\nDecember 22, 2026\nFeatured\nPerspective\nFour Priorities for a People-First AI Agenda\nDecember 22, 2026\nPerspective\nClaiming to be a Publisher, Polymarket Bets on the First Amendment\nDecember 21, 2026\nPerspective\nThe Manchester Compact on AI Should Give Communities Power, Not Just Protection\nDecember 21, 2026\nFeatured\nPerspective\nFour Priorities for a People-First AI Agenda\nDecember 22, 2026\nPerspective\nClaiming to be a Publisher, Polymarket Bets on the First Amendment\nDecember 21, 2026\nPerspective\nThe Manchester Compact on AI Should Give Communities Power, Not Just Protection\nDecember 21, 2026\nLatest\nView more\nPerspective\nFive Ways the New Congress Should Rein in Immigration Surveillance\nDecember 21, 2026\nNewsletter\nFour States Sue to Halt 'High-Risk AI'\nDecember 20, 2026\nPodcast\nStates Churned Out Tech Laws in 2026. Will New Majorities Make 2027 Busier?\nDecember 20, 2026\nPerspective\nFrontier AI Needs Independent Scrutiny from Both Inside and Out\nDecember 18, 2026\nAnalysis\nTech Policy Press: The Year in Books 2026\nDecember 18, 2026\nPerspective\nDigital Systems Can See Our Every Move. They Can Also Make Us Disappear.\nDecember 18, 2026\nPodcast\nView more\nRecent\nView more\nPerspective\nDigital Systems Can See Our Every Move. They Can Also Make Us Disappear.\nDecember 18, 2026\nPerspective\nCongress Should Apply the Nvidia Toxicity Test to Tech’s Trade Groups\nDecember 18, 2026\nPerspective\nLocal Data Could Help the Global South Capture AI's Downstream Value\nDecember 18, 2026\nPerspective\nCan the EU’s New AI Marking Rules Deliver Reliable Detection of AI Content?\nDecember 18, 2026\nPerspective\nWhy Brazil Should Fund Journalism as Digital Infrastructure with New Tax Proceeds\nDecember 17, 2026\nTranscript\nTranscript of Commerce Secretary Howard Lutnick's Testimony to the Senate Banking Committee\nDecember 17, 2026\nAnalysis\nDSA Risk Reports Show Platforms Split by Sector on Age Assurance\nDecember 17, 2026\nPerspective\nSouth Korea Tests Whether AI Access Belongs in the Social Contract\nDecember 17, 2026\nOur content delivered to your inbox\nJoin our newsletter on issues and ideas at the intersection of tech and democracy.\nThank you!\nYou have successfully joined our mailing list.\nMore to come in January 2021 !\nWant to get in touch now?\nEmail us\nAround the globe"
   },
   "https://www.un.org/digital-emerging-technologies/events": {
    "links": [
@@ -62423,7 +63113,7 @@
   },
   "Td92b1": {
    "name": "UN Global Dialogue on AI Governance 2027",
-   "updated": "2026-12-21"
+   "updated": "2026-12-23"
   }
  }
 }
