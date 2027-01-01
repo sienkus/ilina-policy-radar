@@ -829,6 +829,11 @@
    "v": 3,
    "why": "Indicates Kenya is actively positioning itself in global AI governance, which aligns with ILINA's priority of African countries shaping frontier AI development."
   },
+  "028be6e2a393": {
+   "found": "2027-01-01",
+   "id": "028be6e2a393",
+   "status": "skip"
+  },
   "028cbc28916d": {
    "found": "2026-12-13",
    "id": "028cbc28916d",
@@ -2954,6 +2959,46 @@
    "id": "0ac8655fff30",
    "status": "skip"
   },
+  "0acfeaa882e2": {
+   "action": "Monitor for policy formulation opportunities and consultation calls from African governments or the AU.",
+   "african_input": false,
+   "allies": [],
+   "arena": "National government",
+   "countries": [
+    "Morocco",
+    "Africa"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-01",
+   "group": "multilateral",
+   "headline": "AI Regulation Model for Morocco and Africa",
+   "headline_only": true,
+   "id": "0acfeaa882e2",
+   "impact": 3,
+   "location": "",
+   "organizers": [],
+   "participation": "",
+   "published": "2026-12-28",
+   "sector": "",
+   "snippet": "",
+   "source": "Morocco World News (via search)",
+   "status": "done",
+   "summary": "An article discussing the need to find the right AI regulation model for Morocco and the African continent, following telecoms regulation.",
+   "thread": null,
+   "title": "After Telecoms: Finding the Right AI Regulation Model for Morocco and Africa",
+   "topics": [
+    "AI safety & security",
+    "Africa policy"
+   ],
+   "type": "field",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWTBQWUpDaXQ3OXZJMDBlcVl4VXdHRjF2ekF1QWlJcEszVnZzYW45Ni1WTGJFRFBDUDRvc1NrYUt4bENPQUtTMzlVbk1NS3lQSERLMEhydFhlMXdaczBNbUhSZF85eVNuNm1qVkE2MHAydmlFVmhCcDU2LW9Ebkc3dTVmLWhkSkxyTWdXUUwybkNpWUxsOU5PM1lJTVMtem9JWWxYX2w4czZtRDNXOHBBZHFMNk4wd2w3cUpMZm8xN0tNUQ?oc=5",
+   "v": 3,
+   "why": "Directly addresses AI governance and regulation in Africa, fitting ILINA's priority of African countries shaping frontier AI development and policy."
+  },
   "0adb2864a71b": {
    "found": "2026-12-10",
    "id": "0adb2864a71b",
@@ -3260,6 +3305,11 @@
   "0c5e83517061": {
    "found": "2026-12-07",
    "id": "0c5e83517061",
+   "status": "skip"
+  },
+  "0c6b8046e6e0": {
+   "found": "2027-01-01",
+   "id": "0c6b8046e6e0",
    "status": "skip"
   },
   "0c6bbce16bdc": {
@@ -4112,6 +4162,11 @@
   "0fd32f299da0": {
    "found": "2026-12-10",
    "id": "0fd32f299da0",
+   "status": "skip"
+  },
+  "0fdd9b1d564e": {
+   "found": "2027-01-01",
+   "id": "0fdd9b1d564e",
    "status": "skip"
   },
   "0fe8161c5918": {
@@ -5525,6 +5580,11 @@
    "v": 3,
    "why": "ILINA's priority includes the design of the Global Fund for AI Capacity Development, making this UN Panel brief directly relevant to ILINA's governance and capacity-building work."
   },
+  "1516b2acd681": {
+   "found": "2027-01-01",
+   "id": "1516b2acd681",
+   "status": "skip"
+  },
   "151f6462480c": {
    "found": "2026-12-09",
    "id": "151f6462480c",
@@ -6390,6 +6450,11 @@
   "17e792aba6bb": {
    "found": "2026-11-30",
    "id": "17e792aba6bb",
+   "status": "skip"
+  },
+  "17ec3b517ae2": {
+   "found": "2027-01-01",
+   "id": "17ec3b517ae2",
    "status": "skip"
   },
   "17f9b683091e": {
@@ -8292,6 +8357,11 @@
    "id": "1ed4174f8e3b",
    "status": "skip"
   },
+  "1ed8e09c14bb": {
+   "found": "2027-01-01",
+   "id": "1ed8e09c14bb",
+   "status": "skip"
+  },
   "1eda5b81c72f": {
    "found": "2026-12-01",
    "id": "1eda5b81c72f",
@@ -9447,6 +9517,11 @@
    "id": "229f376b7e60",
    "status": "skip"
   },
+  "22bc2712b13e": {
+   "found": "2027-01-01",
+   "id": "22bc2712b13e",
+   "status": "skip"
+  },
   "22c314803c34": {
    "found": "2026-12-11",
    "id": "22c314803c34",
@@ -10341,6 +10416,11 @@
   "257bab04e1f6": {
    "found": "2026-12-03",
    "id": "257bab04e1f6",
+   "status": "skip"
+  },
+  "25816c39c683": {
+   "found": "2027-01-01",
+   "id": "25816c39c683",
    "status": "skip"
   },
   "2581ce7dc96b": {
@@ -13299,6 +13379,11 @@
    "id": "318a25edaf56",
    "status": "skip"
   },
+  "319c12fdbae8": {
+   "found": "2027-01-01",
+   "id": "319c12fdbae8",
+   "status": "skip"
+  },
   "319ec05136e5": {
    "action": "Monitor the development of the IISP-AI's role in the Second Global Dialogue and assess opportunities for African input.",
    "african_input": false,
@@ -14923,6 +15008,11 @@
   "371765ac87fe": {
    "found": "2026-12-01",
    "id": "371765ac87fe",
+   "status": "skip"
+  },
+  "37211a90a7bd": {
+   "found": "2027-01-01",
+   "id": "37211a90a7bd",
    "status": "skip"
   },
   "3728a5d0f7a0": {
@@ -18075,6 +18165,11 @@
    "id": "42d2f6c98860",
    "status": "skip"
   },
+  "42da16f20802": {
+   "found": "2027-01-01",
+   "id": "42da16f20802",
+   "status": "skip"
+  },
   "42e75c4eeacc": {
    "found": "2026-12-01",
    "id": "42e75c4eeacc",
@@ -18083,6 +18178,11 @@
   "42f24d3ed8e6": {
    "found": "2026-11-17",
    "id": "42f24d3ed8e6",
+   "status": "skip"
+  },
+  "42f67b8643da": {
+   "found": "2027-01-01",
+   "id": "42f67b8643da",
    "status": "skip"
   },
   "42f77b810165": {
@@ -19082,6 +19182,11 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONkpFbnpXV0czVXhDV3BEZlRfMXpoR0RkZDkwWWVuOGdtTERoMHBFc1l0TG01NXRhMER6ZjNVLXVibnFqNVFCWkRoX0FEQkdHSTFvSE5TdlF0VjAtUzdkSldGbXQxUE9Rb2dmWklBRXoxUlBWZWRVMm9yOGlQS3Jvek1BSVhkNGF6VS1tNlZpUklhQmFLUXR5c1pxX1RObEdSdHc?oc=5",
    "v": 3,
    "why": "A sitting African head of state directly engaging major AI developers signals a governance and policy moment relevant to ILINA's focus on African sovereignty and public service AI."
+  },
+  "45a9dfb819c7": {
+   "found": "2027-01-01",
+   "id": "45a9dfb819c7",
+   "status": "skip"
   },
   "45bdd73e2452": {
    "found": "2026-12-21",
@@ -21418,6 +21523,44 @@
    "id": "4eef95815a09",
    "status": "skip"
   },
+  "4ef7b8e6fb35": {
+   "action": "",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "Pakistan"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-01",
+   "group": "multilateral",
+   "headline": "AI-powered cyber threats outpace international cybersecurity safeguards",
+   "headline_only": true,
+   "id": "4ef7b8e6fb35",
+   "impact": 3,
+   "location": "",
+   "organizers": [],
+   "participation": "",
+   "published": "2026-12-30",
+   "sector": "security",
+   "snippet": "",
+   "source": "Independent News Pakistan (via search)",
+   "status": "done",
+   "summary": "A report or article from Independent News Pakistan indicating that AI-powered cyber threats are outpacing international cybersecurity safeguards.",
+   "thread": null,
+   "title": "AI-powered cyber threats outpace international cybersecurity safeguards-INP",
+   "topics": [
+    "AI safety & security"
+   ],
+   "type": "field",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV0h6UWMtLW5BODRQWmV4QTExNkl3d0VSM2tISXhLYlRtVk1PQ1FCYy1rOFM5Z1EzdVhLdXFSUm02YVR4b1RPZFItWjNjX3E5WDlPM2ZQX3dYc3JxNm9CRmlPVTEyYjZ6X0tBWWRNNW56QTUzYl9FSmVqUmZ1VUVmSHdjczMzNHpNcFk2eTVWYkVnS251YlFINU9OZV8teFBmSnN3Ujgza29DeUVmajBmY2NfdlNPRFRnWktNeFZYQQ?oc=5",
+   "v": 3,
+   "why": "ILINA's positions include AI safety and AI security given fragile states; this item directly addresses AI security risks."
+  },
   "4f0c029845bf": {
    "found": "2026-12-06",
    "id": "4f0c029845bf",
@@ -21521,6 +21664,11 @@
   "504013a74957": {
    "found": "2026-11-18",
    "id": "504013a74957",
+   "status": "skip"
+  },
+  "5042cfc8fe85": {
+   "found": "2027-01-01",
+   "id": "5042cfc8fe85",
    "status": "skip"
   },
   "504348c5b6dd": {
@@ -26263,6 +26411,11 @@
    "v": 3,
    "why": "This is a governance and capacity-building initiative from AUDA-NEPAD, directly aligned with ILINA's focus on AI for agriculture, healthcare and education sovereignty."
   },
+  "606f30ec63cd": {
+   "found": "2027-01-01",
+   "id": "606f30ec63cd",
+   "status": "skip"
+  },
   "6078d04722da": {
    "found": "2026-12-16",
    "id": "6078d04722da",
@@ -26657,6 +26810,11 @@
   "62a23087888d": {
    "found": "2026-12-21",
    "id": "62a23087888d",
+   "status": "skip"
+  },
+  "62ab6c75dd3e": {
+   "found": "2027-01-01",
+   "id": "62ab6c75dd3e",
    "status": "skip"
   },
   "62ad0313cb0f": {
@@ -27198,6 +27356,11 @@
   "6575a144a480": {
    "found": "2026-12-24",
    "id": "6575a144a480",
+   "status": "skip"
+  },
+  "657903984d7c": {
+   "found": "2027-01-01",
+   "id": "657903984d7c",
    "status": "skip"
   },
   "657a4832a447": {
@@ -28982,6 +29145,11 @@
   "6bc7a3a8e19c": {
    "found": "2026-12-13",
    "id": "6bc7a3a8e19c",
+   "status": "skip"
+  },
+  "6bdf763ca389": {
+   "found": "2027-01-01",
+   "id": "6bdf763ca389",
    "status": "skip"
   },
   "6be48ec0fdd8": {
@@ -30861,6 +31029,11 @@
    "id": "73611432b934",
    "status": "skip"
   },
+  "737247ec60b6": {
+   "found": "2027-01-01",
+   "id": "737247ec60b6",
+   "status": "skip"
+  },
   "7379159793ef": {
    "found": "2026-12-18",
    "id": "7379159793ef",
@@ -30926,6 +31099,11 @@
   "7395ccff9f27": {
    "found": "2026-12-28",
    "id": "7395ccff9f27",
+   "status": "skip"
+  },
+  "73a816a50fc3": {
+   "found": "2027-01-01",
+   "id": "73a816a50fc3",
    "status": "skip"
   },
   "73ac28f302b9": {
@@ -31211,6 +31389,51 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41M2s1cGJVMkVHNGt1a2xGcFFfOTN6eXpuTUxZZVh5b3F3dFBIbENXUzh6QWhESl9BQkY2NXBDQVE2dlJLVFZrTHZKbHgyWlNmZi1nY0tjU1R6V3RRSlg0VnFrYkROSnBYWk44TUwxdWhyc00?oc=5",
    "v": 3,
    "why": "This appears to be a Kenya-led AI governance or investment event, which aligns with ILINA's interest in African government decision-makers and AI policy formulation."
+  },
+  "74a4399e626e": {
+   "action": "Cite in policy memo on adoption gaps and infrastructure dependency",
+   "african_input": false,
+   "allies": [
+    "GIZ"
+   ],
+   "arena": "Research & civil society",
+   "countries": [
+    "Africa"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-01",
+   "group": "news",
+   "headline": "2026 in review: What did Africa actually do with AI?",
+   "headline_only": false,
+   "id": "74a4399e626e",
+   "impact": 3,
+   "location": "Online / Africa",
+   "organizers": [
+    "TechCabal"
+   ],
+   "participation": "",
+   "published": "2026-12-31",
+   "sector": "",
+   "snippet": "AI moved beyond hype in Africa in 2026. Data centres attracted major investment, startups explored commercial opportunities, governments developed local-language models, and companies restructured their workforces. But who captured the value?",
+   "source": "TechCabal",
+   "status": "done",
+   "summary": "Africa announced AI strategies and data centre projects in 2026, but pilots outpaced commercial returns; adoption rose while enterprise scaling and profitability remained limited, with language barriers and compute costs as key constraints.",
+   "thread": null,
+   "title": "2026 in review: What did Africa actually do with AI?",
+   "topics": [
+    "AI safety & security",
+    "Africa policy",
+    "public services",
+    "health / agriculture / education"
+   ],
+   "type": "field",
+   "url": "https://techcabal.com/2026/12/31/2026-in-review-what-did-africa-do-with-ai/",
+   "v": 3,
+   "why": "Shows real AI activity across African public services and businesses, but highlights the gap between experimentation and economic value—relevant for ILINA's focus on sovereign capacity and context-dependent risk assessment."
   },
   "74a93a493cdc": {
    "found": "2026-11-20",
@@ -31718,6 +31941,11 @@
    "id": "76224094b49c",
    "status": "skip"
   },
+  "762750cd6899": {
+   "found": "2027-01-01",
+   "id": "762750cd6899",
+   "status": "skip"
+  },
   "762c10e7f70e": {
    "found": "2026-12-08",
    "id": "762c10e7f70e",
@@ -31726,6 +31954,11 @@
   "762dc7f2c186": {
    "found": "2026-12-28",
    "id": "762dc7f2c186",
+   "status": "skip"
+  },
+  "7636dfe0d937": {
+   "found": "2027-01-01",
+   "id": "7636dfe0d937",
    "status": "skip"
   },
   "763f7b94f118": {
@@ -32853,6 +33086,11 @@
    "id": "79b40ea56497",
    "status": "skip"
   },
+  "79c7b628b706": {
+   "found": "2027-01-01",
+   "id": "79c7b628b706",
+   "status": "skip"
+  },
   "79d49c9bb91f": {
    "found": "2026-12-16",
    "id": "79d49c9bb91f",
@@ -33928,6 +34166,11 @@
    "id": "7d1873b29c42",
    "status": "skip"
   },
+  "7d2c255650db": {
+   "found": "2027-01-01",
+   "id": "7d2c255650db",
+   "status": "skip"
+  },
   "7d4554cc83d8": {
    "found": "2026-11-19",
    "id": "7d4554cc83d8",
@@ -34358,6 +34601,11 @@
    "id": "7eeec0cf6888",
    "status": "skip"
   },
+  "7ef29c6356a2": {
+   "found": "2027-01-01",
+   "id": "7ef29c6356a2",
+   "status": "skip"
+  },
   "7ef54e7439e8": {
    "found": "2026-12-01",
    "id": "7ef54e7439e8",
@@ -34386,6 +34634,11 @@
   "7f33cbca9099": {
    "found": "2026-12-10",
    "id": "7f33cbca9099",
+   "status": "skip"
+  },
+  "7f3600a13843": {
+   "found": "2027-01-01",
+   "id": "7f3600a13843",
    "status": "skip"
   },
   "7f3f805ad502": {
@@ -34578,6 +34831,60 @@
    "found": "2026-12-08",
    "id": "800e56b855aa",
    "status": "skip"
+  },
+  "8020a4ad8476": {
+   "action": "Monitor for follow-up opportunities; consider contributing to future CIPESA capacity-building workshops or policy engagement.",
+   "african_input": false,
+   "allies": [
+    "Global Center on AI Governance",
+    "African Union"
+   ],
+   "arena": "African regional bloc",
+   "countries": [
+    "Ethiopia",
+    "Kenya",
+    "Ghana",
+    "Mauritius",
+    "Other 9 African countries (unspecified)"
+   ],
+   "deadline": null,
+   "event_end": "2026-11-27",
+   "event_start": "2026-11-26",
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-01",
+   "group": "partner",
+   "headline": "CIPESA training on translating Africa's Continental AI Strategy into national safeguards",
+   "headline_only": false,
+   "id": "8020a4ad8476",
+   "impact": 3,
+   "location": "Addis Ababa, Ethiopia",
+   "organizers": [
+    "CIPESA",
+    "Global Center on AI Governance",
+    "Kenya's Ministry of Information, Communications and the Digital Economy",
+    "Ghana's Ministry of Communications, Digital Technology and Innovation",
+    "Mauritius Emerging Technologies Council",
+    "Center for Artificial Intelligence and Robotics at Addis Ababa University"
+   ],
+   "participation": "By invitation only; no public application. ILINA can monitor outcomes and follow-up engagements from this training.",
+   "published": "2026-12-31",
+   "sector": "public services",
+   "snippet": "By CIPESA Writer | Strengthening the capacity of African countries to translate artificial intelligence (AI) governance commitments into enforceable national safeguards is central to the work of the Collaboration on International ICT Policy for East and Southern Africa (CIPESA) to advance human rights-centred AI governance. Through research, policy advocacy and institutional capacity strengthening, CIPESA is …",
+   "source": "CIPESA",
+   "status": "done",
+   "summary": "CIPESA convened 28 policymakers and regulators from nine African countries in Addis Ababa, Ethiopia on November 26-27, 2026 to strengthen their ability to translate continental AI governance principles into practical national safeguards.",
+   "thread": null,
+   "title": "CIPESA Advances Translation of Africa’s Continental AI Strategy into National Safeguards",
+   "topics": [
+    "AI safety & security",
+    "Africa policy",
+    "evaluations & monitoring"
+   ],
+   "type": "event",
+   "url": "https://cipesa.org/2026/12/cipesa-advances-translation-of-africas-continental-ai-strategy-into-national-safeguards/",
+   "v": 3,
+   "why": "Directly builds African institutional capacity to domesticate the AU Continental AI Strategy, aligning with ILINA's priority on African governance representation and cross-border funding streams."
   },
   "8024f63727b7": {
    "found": "2026-11-27",
@@ -38194,6 +38501,11 @@
    "id": "8d5f783ae04a",
    "status": "skip"
   },
+  "8d6f761cb74c": {
+   "found": "2027-01-01",
+   "id": "8d6f761cb74c",
+   "status": "skip"
+  },
   "8d77d76f0b48": {
    "found": "2026-12-07",
    "id": "8d77d76f0b48",
@@ -38824,6 +39136,49 @@
    "found": "2026-12-31",
    "id": "8f745a14a2bf",
    "status": "skip"
+  },
+  "8f77bdfa0d29": {
+   "action": "Monitor the Committee's agenda for AI policy opportunities; consider ILINA submission or engagement",
+   "african_input": false,
+   "allies": [
+    "African Union"
+   ],
+   "arena": "African Union",
+   "countries": [
+    "Ghana",
+    "Africa"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-01",
+   "group": "multilateral",
+   "headline": "Ghana Minister chairs AU Committee on Communication and ICT",
+   "headline_only": true,
+   "id": "8f77bdfa0d29",
+   "impact": 3,
+   "location": "",
+   "organizers": [
+    "African Union"
+   ],
+   "participation": "",
+   "published": "2026-12-31",
+   "sector": "",
+   "snippet": "",
+   "source": "Tech Review Africa (via search)",
+   "status": "done",
+   "summary": "Ghana's Communications Minister has been confirmed as Chair of the African Union Committee on Communication and ICT.",
+   "thread": null,
+   "title": "Ghana’s Communications Minister confirmed as Chair of AU Committee on Communication and ICT",
+   "topics": [
+    "Africa policy"
+   ],
+   "type": "appointment",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTF9FSDJlakRDZUp6bUkxbGwtZlhmX2oxOHFmMnM2OVpfZE45WnkwR1hqUDBYdzE1bXZxTmhUTkQyTHNtZG1ybzI1YTEzY0dyUzMtNTJfZEVZNTdheDhGanNfQ1huU09uTkZicE4tcml4SDFDQW5BM2xNTnY2Qy1Yd2QtRHgyQ1lySWFVYUxfUkduU0pUR2ZycWhaZVRLa195c3pJZFpDcjB5LW1RTVE?oc=5",
+   "v": 3,
+   "why": "This appointment places a Ghanaian government official in a leadership role over Africa's ICT governance, directly affecting how AU AI policy and coordination are shaped."
   },
   "8f85f99154ec": {
    "found": "2026-12-30",
@@ -40506,6 +40861,11 @@
    "id": "96a54afac712",
    "status": "skip"
   },
+  "96aee62dbf5f": {
+   "found": "2027-01-01",
+   "id": "96aee62dbf5f",
+   "status": "skip"
+  },
   "96b7646b6f11": {
    "found": "2026-12-18",
    "id": "96b7646b6f11",
@@ -41731,6 +42091,11 @@
   "9c01cc41e398": {
    "found": "2026-12-11",
    "id": "9c01cc41e398",
+   "status": "skip"
+  },
+  "9c044176af44": {
+   "found": "2027-01-01",
+   "id": "9c044176af44",
    "status": "skip"
   },
   "9c0fa41bfcc6": {
@@ -45116,6 +45481,11 @@
    "id": "a851d6b27b33",
    "status": "skip"
   },
+  "a85a0f98dd56": {
+   "found": "2027-01-01",
+   "id": "a85a0f98dd56",
+   "status": "skip"
+  },
   "a85de055c640": {
    "found": "2026-11-10",
    "id": "a85de055c640",
@@ -47155,6 +47525,48 @@
    "id": "b00dc6bd1c04",
    "status": "skip"
   },
+  "b01251180736": {
+   "action": "Monitor for official programme, side events, and written submission calls as the date approaches.",
+   "african_input": false,
+   "allies": [],
+   "arena": "National government",
+   "countries": [
+    "Kenya",
+    "Africa"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 5,
+   "found": "2027-01-01",
+   "group": "people",
+   "headline": "Kenya to host fourth REAIM Summit in Nairobi in April 2027",
+   "headline_only": true,
+   "id": "b01251180736",
+   "impact": 5,
+   "location": "Nairobi, Kenya",
+   "organizers": [
+    "Kenya"
+   ],
+   "participation": "Open to international attendees; look for registration and submission calls.",
+   "published": "2026-12-18",
+   "sector": "",
+   "snippet": "",
+   "source": "Tech Review Africa (via search)",
+   "status": "done",
+   "summary": "Kenya will host the fourth REAIM Summit in Nairobi in April 2027.",
+   "thread": null,
+   "title": "Kenya to host fourth REAIM Summit in Nairobi in April 2027",
+   "topics": [
+    "AI summits",
+    "Africa policy"
+   ],
+   "type": "event",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGxJYWw4SWNUWjhvb3IzemV4Y0hLeEllenhZZ1NWbmhCdDJwaF8zNDhtdkE4dEdlS2ZUNDVMdC1aOFlhWHN1RjlvRlNNYWhZMFFVSWxjREFUV3RUaUs2NzdNWkhiTUVDMFo3N0FCYXdiQ1VZVm5KZVQwb04yMUZHSVpXemtrSUpNMjFhd0RkNG9QR1ZrdHRDR2JTYjduZw?oc=5",
+   "v": 3,
+   "why": "This is a major AI governance summit hosted by an African government, directly aligning with ILINA's priority of African countries shaping frontier AI development and the UN Global Dialogue on AI Governance."
+  },
   "b012b879a072": {
    "found": "2026-11-10",
    "id": "b012b879a072",
@@ -47173,6 +47585,11 @@
   "b03eae3325d0": {
    "found": "2026-11-30",
    "id": "b03eae3325d0",
+   "status": "skip"
+  },
+  "b041a8480bc6": {
+   "found": "2027-01-01",
+   "id": "b041a8480bc6",
    "status": "skip"
   },
   "b0563936f4b3": {
@@ -48325,6 +48742,11 @@
    "id": "b4c00a53782b",
    "status": "skip"
   },
+  "b4d0aafcdaba": {
+   "found": "2027-01-01",
+   "id": "b4d0aafcdaba",
+   "status": "skip"
+  },
   "b4d9ab659b09": {
    "found": "2026-12-01",
    "id": "b4d9ab659b09",
@@ -48343,6 +48765,11 @@
   "b520e249f4a5": {
    "found": "2026-12-14",
    "id": "b520e249f4a5",
+   "status": "skip"
+  },
+  "b5248be2bb03": {
+   "found": "2027-01-01",
+   "id": "b5248be2bb03",
    "status": "skip"
   },
   "b527b6f0ddce": {
@@ -48959,6 +49386,11 @@
    "id": "b814e4b70e82",
    "status": "skip"
   },
+  "b8266b09bba3": {
+   "found": "2027-01-01",
+   "id": "b8266b09bba3",
+   "status": "skip"
+  },
   "b830dfc42c7f": {
    "found": "2026-12-04",
    "id": "b830dfc42c7f",
@@ -49138,6 +49570,11 @@
   "b94e9a364c66": {
    "found": "2026-11-23",
    "id": "b94e9a364c66",
+   "status": "skip"
+  },
+  "b9679d3b3e18": {
+   "found": "2027-01-01",
+   "id": "b9679d3b3e18",
    "status": "skip"
   },
   "b9691a9fcd9b": {
@@ -49655,6 +50092,11 @@
    "id": "bb59c1759a0e",
    "status": "skip"
   },
+  "bb5bd80cc3db": {
+   "found": "2027-01-01",
+   "id": "bb5bd80cc3db",
+   "status": "skip"
+  },
   "bb6684ebf122": {
    "found": "2026-12-12",
    "id": "bb6684ebf122",
@@ -49996,6 +50438,11 @@
    "v": 3,
    "why": "Provides a global picture of AI risks and impacts, informing policy and governance discussions relevant to ILINA's work on AI safety and governance."
   },
+  "bcf70dde4a36": {
+   "found": "2027-01-01",
+   "id": "bcf70dde4a36",
+   "status": "skip"
+  },
   "bcf7721a689f": {
    "found": "2026-11-30",
    "id": "bcf7721a689f",
@@ -50004,6 +50451,11 @@
   "bcfe80dc8ee8": {
    "found": "2026-12-09",
    "id": "bcfe80dc8ee8",
+   "status": "skip"
+  },
+  "bd0294390385": {
+   "found": "2027-01-01",
+   "id": "bd0294390385",
    "status": "skip"
   },
   "bd0fcfbe0dab": {
@@ -51991,6 +52443,11 @@
   "c4126e7f920e": {
    "found": "2026-12-21",
    "id": "c4126e7f920e",
+   "status": "skip"
+  },
+  "c42068129fd0": {
+   "found": "2027-01-01",
+   "id": "c42068129fd0",
    "status": "skip"
   },
   "c42112f94422": {
@@ -54106,6 +54563,11 @@
   "cc69c22159e5": {
    "found": "2026-11-10",
    "id": "cc69c22159e5",
+   "status": "skip"
+  },
+  "cc6e8d0ac194": {
+   "found": "2027-01-01",
+   "id": "cc6e8d0ac194",
    "status": "skip"
   },
   "cc72fce98c94": {
@@ -57963,6 +58425,11 @@
    "id": "d9784147235e",
    "status": "skip"
   },
+  "d97b6ca5a22d": {
+   "found": "2027-01-01",
+   "id": "d97b6ca5a22d",
+   "status": "skip"
+  },
   "d97ce1c8b3f1": {
    "found": "2026-12-07",
    "id": "d97ce1c8b3f1",
@@ -58933,6 +59400,11 @@
   "dd5a3d073ea3": {
    "found": "2026-12-07",
    "id": "dd5a3d073ea3",
+   "status": "skip"
+  },
+  "dd5b078fc748": {
+   "found": "2027-01-01",
+   "id": "dd5b078fc748",
    "status": "skip"
   },
   "dd68d8e50b29": {
@@ -60163,6 +60635,11 @@
    "id": "e29adce19e63",
    "status": "skip"
   },
+  "e29ef3b87525": {
+   "found": "2027-01-01",
+   "id": "e29ef3b87525",
+   "status": "skip"
+  },
   "e2a52b157a99": {
    "found": "2026-11-28",
    "id": "e2a52b157a99",
@@ -60349,6 +60826,11 @@
   "e3915f7e4cf0": {
    "found": "2026-11-23",
    "id": "e3915f7e4cf0",
+   "status": "skip"
+  },
+  "e394ded4b195": {
+   "found": "2027-01-01",
+   "id": "e394ded4b195",
    "status": "skip"
   },
   "e39e538dd680": {
@@ -60623,9 +61105,19 @@
    "v": 3,
    "why": "Highlights the policy gap in Nigeria regarding AI governance, which is directly relevant to ILINA's focus on AI security in fragile states and responsible public service integration."
   },
+  "e4762e15489a": {
+   "found": "2027-01-01",
+   "id": "e4762e15489a",
+   "status": "skip"
+  },
   "e476c8fad27a": {
    "found": "2026-11-24",
    "id": "e476c8fad27a",
+   "status": "skip"
+  },
+  "e484457693b4": {
+   "found": "2027-01-01",
+   "id": "e484457693b4",
    "status": "skip"
   },
   "e4861ccce455": {
@@ -60924,6 +61416,11 @@
   "e5515cff66ad": {
    "found": "2026-11-13",
    "id": "e5515cff66ad",
+   "status": "skip"
+  },
+  "e558fe30853f": {
+   "found": "2027-01-01",
+   "id": "e558fe30853f",
    "status": "skip"
   },
   "e56f295ca59f": {
@@ -63363,6 +63860,44 @@
    "v": 3,
    "why": "The event convened African stakeholders and addressed technology policy, standards, and capacity building, which aligns with ILINA's interest in African governance representation and responsible AI integration."
   },
+  "efd537ab0720": {
+   "action": "Monitor for public participation calls or input opportunities on implementation",
+   "african_input": false,
+   "allies": [],
+   "arena": "National government",
+   "countries": [
+    "Chad"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": true,
+   "fit": 3,
+   "found": "2027-01-01",
+   "group": "multilateral",
+   "headline": "Chad validates its first national AI strategy",
+   "headline_only": true,
+   "id": "efd537ab0720",
+   "impact": 3,
+   "location": "",
+   "organizers": [
+    "Chadian government"
+   ],
+   "participation": "",
+   "published": "2026-12-31",
+   "sector": "",
+   "snippet": "",
+   "source": "Digital Watch Observatory (via search)",
+   "status": "done",
+   "summary": "Chad has validated its first national AI strategy, marking the country's formal adoption of AI governance frameworks.",
+   "thread": null,
+   "title": "Chad validates its first national AI strategy",
+   "topics": null,
+   "type": "policy_change",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YenAwb0JsMG1HZ1lIYWN2Y0RzSEVLbUp5NVRRTGtBN1VZZlZxbXMzdVlJOWZWU2lxNkJxendzX3VvUXdiV2FqNnd0a3A5cFVabVFQaDJyNGUwUF90TVFPTw?oc=5",
+   "v": 3,
+   "why": "This is a policy change from an African government, relevant to ILINA's priority of African countries shaping frontier AI development and deployment."
+  },
   "efdb85049202": {
    "found": "2026-12-17",
    "id": "efdb85049202",
@@ -64233,6 +64768,16 @@
    "id": "f2bc4aa85753",
    "status": "skip"
   },
+  "f2ce117f5275": {
+   "found": "2027-01-01",
+   "id": "f2ce117f5275",
+   "status": "skip"
+  },
+  "f2d404c9874e": {
+   "found": "2027-01-01",
+   "id": "f2d404c9874e",
+   "status": "skip"
+  },
   "f2e3250ddf79": {
    "found": "2026-11-19",
    "id": "f2e3250ddf79",
@@ -64492,6 +65037,11 @@
    "url": "https://www.reuters.com/business/gemini-hacked-three-companies-first-known-breakout-by-google-ai-wsj-reports-2026-09-18/",
    "v": 3,
    "why": "This incident raises AI security concerns relevant to ILINA's position on AI security in fragile states and frontier AI risks, particularly regarding AI-enabled cyber threats."
+  },
+  "f3d6971ae8ae": {
+   "found": "2027-01-01",
+   "id": "f3d6971ae8ae",
+   "status": "skip"
   },
   "f3dea01dc2e7": {
    "found": "2026-12-08",
@@ -64817,6 +65367,11 @@
    "url": "https://www.linkedin.com/posts/lawyers-hub-kenya_africalawtechfestival-technology-aigovernance-activity-7533145856879783936-7f7d",
    "v": 3,
    "why": "ILINA prioritises events that convene African government decision makers and AI safety organisations beyond the Global North; this festival directly engages ministers and legal leaders on AI governance."
+  },
+  "f53af1ab990d": {
+   "found": "2027-01-01",
+   "id": "f53af1ab990d",
+   "status": "skip"
   },
   "f53e9771e371": {
    "found": "2026-12-17",
@@ -66580,6 +67135,11 @@
    "id": "fcb57762912a",
    "status": "skip"
   },
+  "fcdc0822325d": {
+   "found": "2027-01-01",
+   "id": "fcdc0822325d",
+   "status": "skip"
+  },
   "fce0634541c9": {
    "found": "2026-11-22",
    "id": "fce0634541c9",
@@ -66892,6 +67452,11 @@
   "fe5a9918ed48": {
    "found": "2026-11-12",
    "id": "fe5a9918ed48",
+   "status": "skip"
+  },
+  "fe5b0c8193e0": {
+   "found": "2027-01-01",
+   "id": "fe5b0c8193e0",
    "status": "skip"
   },
   "fe65a8401734": {
@@ -67620,7 +68185,7 @@
     "https://www.anthropic.com/news/updating-claudes-constitution",
     "https://www.anthropic.com/research/aligning-claude"
    ],
-   "text": "News\nLatest news\nDecember 31, 2026\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nSharing our current approach to aligning Claude\nWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nFeatures\nThe Situation Report\nA rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible.\nRead more\nScenarios for our economic future\nAnthropic’s Economics team is sharing a new model of how AI may affect economic growth, jobs, wages, and more by 2030. The model lets you explore the scenarios, tell us what you think will happen, and see how your answers compare to +10,000 Americans.\nRead more\nThe making of Claude Code\nThe inside story of how Claude Code went from an internal CLI to Anthropic's coding agent, told by researchers, engineers and early users who built it.\nRead more\nProject Deal: our Claude-run marketplace experiment\nWe created a marketplace for employees in our San Francisco office, with one big twist. We tasked Claude with buying, selling and negotiating on our colleagues’ behalf.\nRead more\nThe first AI-planned drive on Mars\nThe first AI-assisted drive on another planet. Claude helped NASA's Perseverance rover travel four hundred meters on Mars.\nRead more\n297\nARTICLES\nFilter\nMost recent\nPiloting a speed limit on AI self-improvement\nWhat we learned from holding a new frontier model back from capabilities research for 14 days.\nPolicy\nDec 21, 2026\nDec 21, 2026\nPolicy\nPiloting a speed limit on AI self-improvement\nWhat we learned from holding a new frontier model back from capabilities research for 14 days.\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nPolicy\nDec 21, 2026\nDec 21, 2026\nPolicy\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nAnnouncements\nDec 21, 2026\nDec 21, 2026\nAnnouncements\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nSafeguards\nDec 18, 2026\nDec 18, 2026\nSafeguards\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAnnouncements\nDec 17, 2026\nDec 17, 2026\nAnnouncements\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nAnnouncements\nDec 16, 2026\nDec 16, 2026\nAnnouncements\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nSecurity\nDec 15, 2026\nDec 15, 2026\nSecurity\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nPolicy\nDec 15, 2026\nDec 15, 2026\nPolicy\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nAnnouncements\nDec 10, 2026\nDec 10, 2026\nAnnouncements\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nAnnouncements\nDec 5, 2026\nDec 5, 2026\nAnnouncements\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nJoint statement on transition to post-quantum cryptography\nSecurity\nDec 2, 2026\nDec 2, 2026\nSecurity\nJoint statement on transition to post-quantum cryptography\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnnouncements\nNov 20, 2026\nNov 20, 2026\nAnnouncements\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnnouncements\nNov 18, 2026\nNov 18, 2026\nAnnouncements\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nAnnouncements\nNov 10, 2026\nNov 10, 2026\nAnnouncements\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAnnouncements\nNov 9, 2026\nNov 9, 2026\nAnnouncements\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nAnnouncements\nOct 28, 2026\nOct 28, 2026\nAnnouncements\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nPartnerships\nOct 27, 2026\nOct 27, 2026\nPartnerships\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nAnnouncements\nOct 26, 2026\nOct 26, 2026\nAnnouncements\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nProduct\nOct 22, 2026\nOct 22, 2026\nProduct\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nAnnouncements\nOct 22, 2026\nOct 22, 2026\nAnnouncements\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nAnnouncements\nOct 21, 2026\nOct 21, 2026\nAnnouncements\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAnnouncements\nOct 18, 2026\nOct 18, 2026\nAnnouncements\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPolicy\nOct 15, 2026\nOct 15, 2026\nPolicy\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSafeguards\nOct 14, 2026\nOct 14, 2026\nSafeguards\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSee more\nContact us or download our press kit\nPress\npress@anthropic.com\nSupport\nHow to get support\nMedia assets\nDownload press kit"
+   "text": "News\nLatest news\nJanuary 1, 2027\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nSharing our current approach to aligning Claude\nWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nFeatures\nThe Situation Report\nA rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible.\nRead more\nScenarios for our economic future\nAnthropic’s Economics team is sharing a new model of how AI may affect economic growth, jobs, wages, and more by 2030. The model lets you explore the scenarios, tell us what you think will happen, and see how your answers compare to +10,000 Americans.\nRead more\nThe making of Claude Code\nThe inside story of how Claude Code went from an internal CLI to Anthropic's coding agent, told by researchers, engineers and early users who built it.\nRead more\nProject Deal: our Claude-run marketplace experiment\nWe created a marketplace for employees in our San Francisco office, with one big twist. We tasked Claude with buying, selling and negotiating on our colleagues’ behalf.\nRead more\nThe first AI-planned drive on Mars\nThe first AI-assisted drive on another planet. Claude helped NASA's Perseverance rover travel four hundred meters on Mars.\nRead more\n297\nARTICLES\nFilter\nMost recent\nPiloting a speed limit on AI self-improvement\nWhat we learned from holding a new frontier model back from capabilities research for 14 days.\nPolicy\nDec 21, 2026\nDec 21, 2026\nPolicy\nPiloting a speed limit on AI self-improvement\nWhat we learned from holding a new frontier model back from capabilities research for 14 days.\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nPolicy\nDec 21, 2026\nDec 21, 2026\nPolicy\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nAnnouncements\nDec 21, 2026\nDec 21, 2026\nAnnouncements\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nSafeguards\nDec 18, 2026\nDec 18, 2026\nSafeguards\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAnnouncements\nDec 17, 2026\nDec 17, 2026\nAnnouncements\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nAnnouncements\nDec 16, 2026\nDec 16, 2026\nAnnouncements\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nSecurity\nDec 15, 2026\nDec 15, 2026\nSecurity\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nPolicy\nDec 15, 2026\nDec 15, 2026\nPolicy\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nAnnouncements\nDec 10, 2026\nDec 10, 2026\nAnnouncements\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nAnnouncements\nDec 5, 2026\nDec 5, 2026\nAnnouncements\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nJoint statement on transition to post-quantum cryptography\nSecurity\nDec 2, 2026\nDec 2, 2026\nSecurity\nJoint statement on transition to post-quantum cryptography\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnnouncements\nNov 20, 2026\nNov 20, 2026\nAnnouncements\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnnouncements\nNov 18, 2026\nNov 18, 2026\nAnnouncements\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nAnnouncements\nNov 10, 2026\nNov 10, 2026\nAnnouncements\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAnnouncements\nNov 9, 2026\nNov 9, 2026\nAnnouncements\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nAnnouncements\nOct 28, 2026\nOct 28, 2026\nAnnouncements\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nPartnerships\nOct 27, 2026\nOct 27, 2026\nPartnerships\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nAnnouncements\nOct 26, 2026\nOct 26, 2026\nAnnouncements\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nProduct\nOct 22, 2026\nOct 22, 2026\nProduct\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nAnnouncements\nOct 22, 2026\nOct 22, 2026\nAnnouncements\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nAnnouncements\nOct 21, 2026\nOct 21, 2026\nAnnouncements\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAnnouncements\nOct 18, 2026\nOct 18, 2026\nAnnouncements\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPolicy\nOct 15, 2026\nOct 15, 2026\nPolicy\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSafeguards\nOct 14, 2026\nOct 14, 2026\nSafeguards\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSee more\nContact us or download our press kit\nPress\npress@anthropic.com\nSupport\nHow to get support\nMedia assets\nDownload press kit"
   },
   "https://www.giz.de/en/newsroom": {
    "links": [
@@ -67822,7 +68387,7 @@
     "https://www.techpolicy.press/what-to-expect-from-ai-and-cybersecurity-in-2027",
     "https://www.techpolicy.press/what-you-tell-a-chatbot-in-a-crisis-should-not-be-for-sale"
    ],
-   "text": "Podcast\nWhat to Expect From AI and Cybersecurity in 2027\nA conversation with Vinh Nguyen, senior fellow for artificial intelligence at the Council on Foreign Relations and a former National Security Agency official.\nDecember 27, 2026\nFeatured\nAnalysis\nThe People Who Contributed to Tech Policy Press in 2026\nDecember 23, 2026\nPodcast\nTop 20 Most Listened Tech Policy Press Podcasts in 2026\nDecember 23, 2026\nAnalysis\nTech Policy Press: The Year in Books 2026\nDecember 18, 2026\nFeatured\nAnalysis\nThe People Who Contributed to Tech Policy Press in 2026\nDecember 23, 2026\nPodcast\nTop 20 Most Listened Tech Policy Press Podcasts in 2026\nDecember 23, 2026\nAnalysis\nTech Policy Press: The Year in Books 2026\nDecember 18, 2026\nLatest\nView more\nNewsletter\nLooking Back on 2026, Looking Ahead to 2027 in Tech Policy\nDecember 27, 2026\nPerspective\nIndia’s Data Center Boom Must Make Room for Community Sovereignty\nDecember 23, 2026\nPerspective\nJapan's Push for a Data-Driven Border Comes With Few Safeguards\nDecember 23, 2026\nPerspective\nSeven Lessons From 2026 on AI Deception and Detection\nDecember 23, 2026\nPerspective\nFour Priorities for a People-First AI Agenda\nDecember 22, 2026\nPerspective\nWhat You Tell a Chatbot in a Crisis Should Not Be for Sale\nDecember 22, 2026\nPodcast\nView more\nRecent\nView more\nPerspective\nWhat You Tell a Chatbot in a Crisis Should Not Be for Sale\nDecember 22, 2026\nPerspective\nClaiming to be a Publisher, Polymarket Bets on the First Amendment\nDecember 21, 2026\nPerspective\nFive Ways the New Congress Should Rein in Immigration Surveillance\nDecember 21, 2026\nPerspective\nThe Manchester Compact on AI Should Give Communities Power, Not Just Protection\nDecember 21, 2026\nNewsletter\nFour States Sue to Halt 'High-Risk AI'\nDecember 20, 2026\nPodcast\nStates Churned Out Tech Laws in 2026. Will New Majorities Make 2027 Busier?\nDecember 20, 2026\nPerspective\nFrontier AI Needs Independent Scrutiny from Both Inside and Out\nDecember 18, 2026\nPerspective\nDigital Systems Can See Our Every Move. They Can Also Make Us Disappear.\nDecember 18, 2026\nOur content delivered to your inbox\nJoin our newsletter on issues and ideas at the intersection of tech and democracy.\nThank you!\nYou have successfully joined our mailing list.\nMore to come in January 2021 !\nWant to get in touch now?\nEmail us\nAround the globe"
+   "text": "Analysis\nThe People Who Contributed to Tech Policy Press in 2026\nLook back at 2026 through a selection of the year's biggest stories and most-read pieces, and meet the 863 contributors who wrote for Tech Policy Press.\nDecember 23, 2026\nFeatured\nPodcast\nTop 20 Most Listened Tech Policy Press Podcasts in 2026\nDecember 23, 2026\nPodcast\nWhat to Expect From AI and Cybersecurity in 2027\nDecember 27, 2026\nAnalysis\nTech Policy Press: The Year in Books 2026\nDecember 18, 2026\nFeatured\nPodcast\nTop 20 Most Listened Tech Policy Press Podcasts in 2026\nDecember 23, 2026\nPodcast\nWhat to Expect From AI and Cybersecurity in 2027\nDecember 27, 2026\nAnalysis\nTech Policy Press: The Year in Books 2026\nDecember 18, 2026\nLatest\nView more\nNewsletter\nLooking Back on 2026, Looking Ahead to 2027 in Tech Policy\nDecember 27, 2026\nPerspective\nIndia’s Data Center Boom Must Make Room for Community Sovereignty\nDecember 23, 2026\nPerspective\nJapan's Push for a Data-Driven Border Comes With Few Safeguards\nDecember 23, 2026\nPerspective\nSeven Lessons From 2026 on AI Deception and Detection\nDecember 23, 2026\nPerspective\nFour Priorities for a People-First AI Agenda\nDecember 22, 2026\nPerspective\nWhat You Tell a Chatbot in a Crisis Should Not Be for Sale\nDecember 22, 2026\nPodcast\nView more\nRecent\nView more\nPerspective\nWhat You Tell a Chatbot in a Crisis Should Not Be for Sale\nDecember 22, 2026\nPerspective\nClaiming to be a Publisher, Polymarket Bets on the First Amendment\nDecember 21, 2026\nPerspective\nFive Ways the New Congress Should Rein in Immigration Surveillance\nDecember 21, 2026\nPerspective\nThe Manchester Compact on AI Should Give Communities Power, Not Just Protection\nDecember 21, 2026\nNewsletter\nFour States Sue to Halt 'High-Risk AI'\nDecember 20, 2026\nPodcast\nStates Churned Out Tech Laws in 2026. Will New Majorities Make 2027 Busier?\nDecember 20, 2026\nPerspective\nFrontier AI Needs Independent Scrutiny from Both Inside and Out\nDecember 18, 2026\nPerspective\nDigital Systems Can See Our Every Move. They Can Also Make Us Disappear.\nDecember 18, 2026\nOur content delivered to your inbox\nJoin our newsletter on issues and ideas at the intersection of tech and democracy.\nThank you!\nYou have successfully joined our mailing list.\nMore to come in January 2021 !\nWant to get in touch now?\nEmail us\nAround the globe"
   },
   "https://www.un.org/digital-emerging-technologies/events": {
    "links": [
