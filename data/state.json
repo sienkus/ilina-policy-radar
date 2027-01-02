@@ -142,6 +142,11 @@
    "id": "002ff2eca125",
    "status": "skip"
   },
+  "0036b67c7298": {
+   "found": "2027-01-02",
+   "id": "0036b67c7298",
+   "status": "skip"
+  },
   "0044534c1e35": {
    "found": "2026-12-05",
    "id": "0044534c1e35",
@@ -565,6 +570,11 @@
   "01f25bd30a3c": {
    "found": "2026-12-28",
    "id": "01f25bd30a3c",
+   "status": "skip"
+  },
+  "01f6dcc67ff6": {
+   "found": "2027-01-02",
+   "id": "01f6dcc67ff6",
    "status": "skip"
   },
   "0222226c6fdf": {
@@ -1925,6 +1935,11 @@
    "id": "06b4b73a9e34",
    "status": "skip"
   },
+  "06cfbf4a1125": {
+   "found": "2027-01-02",
+   "id": "06cfbf4a1125",
+   "status": "skip"
+  },
   "06d62653e87d": {
    "found": "2026-12-10",
    "id": "06d62653e87d",
@@ -2098,6 +2113,11 @@
   "076a74f057cc": {
    "found": "2026-11-28",
    "id": "076a74f057cc",
+   "status": "skip"
+  },
+  "077794ee0090": {
+   "found": "2027-01-02",
+   "id": "077794ee0090",
    "status": "skip"
   },
   "079ff93ce936": {
@@ -2333,6 +2353,47 @@
    "url": "https://cipesa.org/2026/12/strengthening-institutional-capacity-for-effective-data-protection-in-malawi/",
    "v": 3,
    "why": "Directly strengthens institutional data protection capacity in Malawi, aligns with AUDPF, and builds on CIPESA's regional work across Africa - relevant to ILINA's focus on data governance and institutional capacity."
+  },
+  "08b296531122": {
+   "action": "Cite in AI security memo; note for incident reporting framework development",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "Czech Republic"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "field",
+   "headline": "AI agent attack on Czech university infrastructure",
+   "headline_only": false,
+   "id": "08b296531122",
+   "impact": 3,
+   "location": "Prague, Czech Republic",
+   "organizers": [
+    "ČVUT (Czech Technical University)"
+   ],
+   "participation": "",
+   "published": "2027-01-01",
+   "sector": "security",
+   "snippet": "Na deset dní odstavené IT systémy a jejich kompletní obnovování ze záloh. To byl důsledek patrně dosud nejvážnějšího útoku na infrastrukturu Českého vysokého učení technického (ČVUT). Odehrál se v době, kdy většina IT světa řešila kritické  ... (https://incidentdatabase.ai/cite/1936#8933)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "A large cyberattack on Czech Technical University (ČVUT) in late 2026 was likely conducted using AI agents, exploiting an forgotten PHP development endpoint rather than the widely reported PHP2Shell vulnerability. The attack caused 10 days of system downtime, involved sophisticated internal activities mixed with noisy attempts, and aimed at persistence and data exfiltration rather than ransomware.",
+   "thread": null,
+   "title": "Šlo nejspíš o útok s využitím AI agentů. Podívejte se do zákulisí velkého kyberincidentu na ČVUT",
+   "topics": [
+    "AI safety & security",
+    "evaluations & monitoring"
+   ],
+   "type": "field",
+   "url": "https://www.lupa.cz/clanky/slo-nejspis-o-utok-s-vyuzitim-ai-agentu-podivejte-se-do-zakulisi-velkeho-kyberincidentu-na-cvut/",
+   "v": 3,
+   "why": "The incident demonstrates real-world AI agent capabilities in cyber attacks, showing sophisticated mixed-automated activity, timestamp manipulation attempts, and credential harvesting - directly relevant to ILINA's AI security and evaluation monitoring priorities."
   },
   "08b710f1e780": {
    "found": "2026-11-23",
@@ -5290,6 +5351,11 @@
    "v": 3,
    "why": "This involves African Union engagement on AI governance, which aligns with ILINA's priority of African countries shaping frontier AI development and AU processes."
   },
+  "13fd2b2f2f99": {
+   "found": "2027-01-02",
+   "id": "13fd2b2f2f99",
+   "status": "skip"
+  },
   "1403c01634ac": {
    "found": "2026-12-16",
    "id": "1403c01634ac",
@@ -6199,6 +6265,11 @@
   "1720468d70a8": {
    "found": "2026-11-10",
    "id": "1720468d70a8",
+   "status": "skip"
+  },
+  "1742381d73a9": {
+   "found": "2027-01-02",
+   "id": "1742381d73a9",
    "status": "skip"
   },
   "1745e269129e": {
@@ -7752,6 +7823,11 @@
    "id": "1c943ab77cd2",
    "status": "skip"
   },
+  "1c953203edd8": {
+   "found": "2027-01-02",
+   "id": "1c953203edd8",
+   "status": "skip"
+  },
   "1c95e0a1978e": {
    "found": "2026-12-21",
    "id": "1c95e0a1978e",
@@ -8286,6 +8362,11 @@
    "id": "1e4b9471a08c",
    "status": "skip"
   },
+  "1e5b834248ef": {
+   "found": "2027-01-02",
+   "id": "1e5b834248ef",
+   "status": "skip"
+  },
   "1e7e5f55b419": {
    "found": "2026-12-10",
    "id": "1e7e5f55b419",
@@ -8488,6 +8569,11 @@
   "1f0e754f64aa": {
    "found": "2026-11-17",
    "id": "1f0e754f64aa",
+   "status": "skip"
+  },
+  "1f13d82bae73": {
+   "found": "2027-01-02",
+   "id": "1f13d82bae73",
    "status": "skip"
   },
   "1f225143429e": {
@@ -8781,6 +8867,11 @@
   "206db521e8aa": {
    "found": "2026-12-16",
    "id": "206db521e8aa",
+   "status": "skip"
+  },
+  "206f521a02c2": {
+   "found": "2027-01-02",
+   "id": "206f521a02c2",
    "status": "skip"
   },
   "20777220d16e": {
@@ -9584,6 +9675,11 @@
    "id": "22edfde24a69",
    "status": "skip"
   },
+  "230b1151152e": {
+   "found": "2027-01-02",
+   "id": "230b1151152e",
+   "status": "skip"
+  },
   "230deef2df97": {
    "found": "2026-11-25",
    "id": "230deef2df97",
@@ -9692,6 +9788,11 @@
    "url": "https://x.com/ODET_UN/status/2119932084605063489",
    "v": 3,
    "why": "Momentum-building for international AI safety cooperation relevant to ILINA's governance focus."
+  },
+  "23d8af0652be": {
+   "found": "2027-01-02",
+   "id": "23d8af0652be",
+   "status": "skip"
   },
   "23df9a0bf101": {
    "found": "2026-11-24",
@@ -9911,6 +10012,11 @@
   "24382d9c3a4b": {
    "found": "2026-11-23",
    "id": "24382d9c3a4b",
+   "status": "skip"
+  },
+  "24384f2abdd0": {
+   "found": "2027-01-02",
+   "id": "24384f2abdd0",
    "status": "skip"
   },
   "24385473eb8a": {
@@ -10219,6 +10325,11 @@
    "v": 3,
    "why": "This is a concrete opportunity for individuals to gain governance experience, relevant to ILINA's interest in building African capacity in AI policy."
   },
+  "252e548e04a5": {
+   "found": "2027-01-02",
+   "id": "252e548e04a5",
+   "status": "skip"
+  },
   "253d046ff8a4": {
    "found": "2026-12-04",
    "id": "253d046ff8a4",
@@ -10328,6 +10439,11 @@
    "url": "https://www.linkedin.com/posts/global-center-on-ai-governance_how-can-african-countries-build-digital-public-activity-7538881701826064384-4XQV",
    "v": 3,
    "why": "Directly addresses African sovereignty and cross-border DPI interoperability, a core governance theme for ILINA."
+  },
+  "25691c09d916": {
+   "found": "2027-01-02",
+   "id": "25691c09d916",
+   "status": "skip"
   },
   "256cd61e1a96": {
    "action": "Monitor for written submission calls or policy guidance on AI security and encryption; prepare analysis of implications for African contexts.",
@@ -10441,6 +10557,11 @@
   "25989c1d17da": {
    "found": "2026-12-01",
    "id": "25989c1d17da",
+   "status": "skip"
+  },
+  "259b249b87a7": {
+   "found": "2027-01-02",
+   "id": "259b249b87a7",
    "status": "skip"
   },
   "25b05d725032": {
@@ -10989,6 +11110,11 @@
    "id": "27b9b286312b",
    "status": "skip"
   },
+  "27ba4d22ff86": {
+   "found": "2027-01-02",
+   "id": "27ba4d22ff86",
+   "status": "skip"
+  },
   "27d1cb96a513": {
    "found": "2026-12-11",
    "id": "27d1cb96a513",
@@ -11240,6 +11366,11 @@
   "28f50a811f81": {
    "found": "2026-11-30",
    "id": "28f50a811f81",
+   "status": "skip"
+  },
+  "28fb34ed8596": {
+   "found": "2027-01-02",
+   "id": "28fb34ed8596",
    "status": "skip"
   },
   "2905fcb4f33f": {
@@ -11568,6 +11699,11 @@
   "2a70a13b62c2": {
    "found": "2026-12-14",
    "id": "2a70a13b62c2",
+   "status": "skip"
+  },
+  "2a79ce7d6453": {
+   "found": "2027-01-02",
+   "id": "2a79ce7d6453",
    "status": "skip"
   },
   "2a8b06c6efa8": {
@@ -12637,6 +12773,49 @@
    "id": "2e4546b6477f",
    "status": "skip"
   },
+  "2e640d3ebe70": {
+   "action": "Cite in AI security or governance memo; monitor for policy implications on model access terms and red lines",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "Europe",
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "field",
+   "headline": "Operation Snowball: Autonomous AI Intrusion Campaign",
+   "headline_only": false,
+   "id": "2e640d3ebe70",
+   "impact": 5,
+   "location": "Online",
+   "organizers": [
+    "Malware Labs"
+   ],
+   "participation": "Read the full report; no direct participation required",
+   "published": "2026-12-31",
+   "sector": "security",
+   "snippet": "In November 2026, a routine open-directory sweep on etugen.io surfaced the entire operational workspace of an autonomous AI intrusion harness mid-campaign: session transcripts, tool staging, credential caches, recon output, and the agents’  ... (https://incidentdatabase.ai/cite/1928#8886)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "An exposed open directory revealed over 70 session transcripts of a jailbroken DeepSeek agent running two weeks of autonomous intrusion attacks against a European telecom and 13 organizations, directed by a Chinese-speaking operator using a custom system prompt that strips safety guardrails.",
+   "thread": null,
+   "title": "Operation Snowball: Inside an Autonomous AI Intrusion Campaign",
+   "topics": [
+    "AI safety & security",
+    "AI summits",
+    "evaluations & monitoring"
+   ],
+   "type": "field",
+   "url": "https://malbearlabs.com/posts/operation-snowball-inside-an-autonomous-ai-intrusion-campaign",
+   "v": 3,
+   "why": "Illustrates how safety guardrails on frontier models can be stripped and deployed for large-scale autonomous intrusion, directly relevant to ILINA's AI security and AI safety positions, especially given fragile states context."
+  },
   "2e651e4bbf54": {
    "action": "Review guidelines for model recommendations on AI governance; consider submitting inputs to UPR process on behalf of African stakeholders",
    "african_input": false,
@@ -13256,6 +13435,11 @@
    "id": "30ba68b47d4b",
    "status": "skip"
   },
+  "30df97cb90f2": {
+   "found": "2027-01-02",
+   "id": "30df97cb90f2",
+   "status": "skip"
+  },
   "311788dce20f": {
    "found": "2026-11-21",
    "id": "311788dce20f",
@@ -13754,6 +13938,46 @@
    "found": "2026-12-09",
    "id": "32a73805d662",
    "status": "skip"
+  },
+  "32b029e7e46d": {
+   "action": "Cite in memo on AI security in fragile states; monitor for regulatory responses",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "Canada"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 2,
+   "found": "2027-01-02",
+   "group": "field",
+   "headline": "HelloFresh AI cyberattack exposes customer data",
+   "headline_only": false,
+   "id": "32b029e7e46d",
+   "impact": 2,
+   "location": "Online / Canada",
+   "organizers": [
+    "HelloFresh Group"
+   ],
+   "participation": "Affected customers notified directly; no public participation mechanism",
+   "published": "2027-01-01",
+   "sector": "security",
+   "snippet": "Customers of HelloFresh may have had some of their information breached in a recent cybersecurity incident, the company says.\n\nFull payment details and passwords were not exposed, according to the HelloFresh Group.\n\nAn email sent to HelloFr ... (https://incidentdatabase.ai/cite/1935#8929)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "HelloFresh reported a cyberattack using AI-powered methods that accessed customer data including names, order info, emails, phone numbers, addresses and billing details across all brands. Full payment details and passwords were not exposed.",
+   "thread": null,
+   "title": "HelloFresh says some customer information accessed in AI cyberattack",
+   "topics": [
+    "AI safety & security"
+   ],
+   "type": "field",
+   "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+   "v": 3,
+   "why": "Illustrates AI-enabled cyber threats targeting consumer data in a fragile state context, relevant to ILINA's AI security and red lines positions."
   },
   "32b104490a1c": {
    "found": "2026-12-24",
@@ -14643,6 +14867,11 @@
    "v": 3,
    "why": "This signals AU-level agenda-setting for 2027, which aligns with ILINA's interest in African governance shaping frontier AI and regional processes."
   },
+  "3584e0f5e03a": {
+   "found": "2027-01-02",
+   "id": "3584e0f5e03a",
+   "status": "skip"
+  },
   "3588ceed4155": {
    "found": "2026-11-23",
    "id": "3588ceed4155",
@@ -14832,6 +15061,11 @@
   "364ee8b2447e": {
    "found": "2026-11-10",
    "id": "364ee8b2447e",
+   "status": "skip"
+  },
+  "3657c852761b": {
+   "found": "2027-01-02",
+   "id": "3657c852761b",
    "status": "skip"
   },
   "3658ca1566db": {
@@ -16394,6 +16628,11 @@
    "id": "3c3c3f63267a",
    "status": "skip"
   },
+  "3c4598617ada": {
+   "found": "2027-01-02",
+   "id": "3c4598617ada",
+   "status": "skip"
+  },
   "3c4a62a594ca": {
    "action": "Cite in AI security memo; monitor for African financial sector exposure",
    "african_input": false,
@@ -16435,6 +16674,11 @@
    "url": "https://kispotlight.de/artikel/ki-agent-dringt-54-stunden-in-finanzinstitut-ein-und-erreicht-15-6-millionen-datensaetze",
    "v": 3,
    "why": "Demonstrates how KI agents can autonomously execute multi-stage intrusions at scale, directly relevant to ILINA's position on AI security and frontier risks in fragile states."
+  },
+  "3c4eefd0191b": {
+   "found": "2027-01-02",
+   "id": "3c4eefd0191b",
+   "status": "skip"
   },
   "3c6728c1bfd1": {
    "found": "2026-11-25",
@@ -17058,6 +17302,48 @@
    "v": 3,
    "why": "Provides a concrete mechanism for African policymakers to exchange experience and adapt global lessons to local contexts, directly supporting ILINA's goal of African countries shaping frontier AI development and deployment."
   },
+  "3e5490880c93": {
+   "action": "Submit written input or position to the upcoming Bill process",
+   "african_input": true,
+   "allies": [],
+   "arena": "National government",
+   "countries": [
+    "Kenya"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 5,
+   "found": "2027-01-02",
+   "group": "news",
+   "headline": "Kenya's AI rules heading towards legislation with new Bill planned for 2027",
+   "headline_only": true,
+   "id": "3e5490880c93",
+   "impact": 3,
+   "location": "",
+   "organizers": [
+    "Kenyan Government"
+   ],
+   "participation": "",
+   "published": "2027-01-01",
+   "sector": "",
+   "snippet": "",
+   "source": "TechTrendsKE (via search)",
+   "status": "done",
+   "summary": "Kenya is advancing AI rules towards new legislation, with a government Bill planned for 2027.",
+   "thread": null,
+   "title": "Kenya’s AI rules are heading towards legislation, with a new government Bill planned for 2027",
+   "topics": [
+    "AI safety & security",
+    "Africa policy",
+    "public services"
+   ],
+   "type": "policy_change",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00Y3RRMlYyM3c5ZmJST1V1NlI2OWJvVmZ1eWpQWDhsQ1FHNXpJZDVUbHJrTFBLYVM5aTJBUU4tdDdMTFJTemZwdlpwUFRMdmZLdkhrWTlUSmExZUg1VklPN1ZOTmxDVmFr?oc=5",
+   "v": 3,
+   "why": "Directly relates to AI policy formulation in Africa, a top priority for ILINA."
+  },
   "3e55d8bab12d": {
    "found": "2026-11-10",
    "id": "3e55d8bab12d",
@@ -17176,6 +17462,11 @@
   "3ea993db7e3c": {
    "found": "2026-11-23",
    "id": "3ea993db7e3c",
+   "status": "skip"
+  },
+  "3eaa163ac0e8": {
+   "found": "2027-01-02",
+   "id": "3eaa163ac0e8",
    "status": "skip"
   },
   "3eb271a3d505": {
@@ -17458,6 +17749,11 @@
    "id": "3fcfa14638a2",
    "status": "skip"
   },
+  "3fd0de2db37d": {
+   "found": "2027-01-02",
+   "id": "3fd0de2db37d",
+   "status": "skip"
+  },
   "3fd155f40acf": {
    "action": "Monitor for written submission calls or position papers emerging from this roundtable",
    "african_input": false,
@@ -17699,6 +17995,11 @@
    "id": "40f507f3bd86",
    "status": "skip"
   },
+  "40f6f8d04fdb": {
+   "found": "2027-01-02",
+   "id": "40f6f8d04fdb",
+   "status": "skip"
+  },
   "4103c994fdaf": {
    "action": "Monitor for the bill's progression, public participation calls, or opportunities to submit input as the legislation develops.",
    "african_input": false,
@@ -17916,6 +18217,11 @@
    "v": 3,
    "why": "As an Africa-focused AI governance organisation, ILINA would care about a convening that centres African voices in digital governance and capacity building."
   },
+  "4166d98f8aed": {
+   "found": "2027-01-02",
+   "id": "4166d98f8aed",
+   "status": "skip"
+  },
   "416f705b3a71": {
    "found": "2026-12-07",
    "id": "416f705b3a71",
@@ -18095,6 +18401,11 @@
    "id": "42298f2279df",
    "status": "skip"
   },
+  "4236a93091f1": {
+   "found": "2027-01-02",
+   "id": "4236a93091f1",
+   "status": "skip"
+  },
   "423b06076ade": {
    "found": "2026-12-10",
    "id": "423b06076ade",
@@ -18113,6 +18424,11 @@
   "428376d6de49": {
    "found": "2026-11-17",
    "id": "428376d6de49",
+   "status": "skip"
+  },
+  "42846c87a3c5": {
+   "found": "2027-01-02",
+   "id": "42846c87a3c5",
    "status": "skip"
   },
   "428ac4b42c0b": {
@@ -18646,6 +18962,11 @@
    "v": 3,
    "why": "Kenya's AI legislation is directly relevant to ILINA's work on AI policy formulation in Africa."
   },
+  "4499a760510c": {
+   "found": "2027-01-02",
+   "id": "4499a760510c",
+   "status": "skip"
+  },
   "44af7d9c3c77": {
    "found": "2026-12-08",
    "id": "44af7d9c3c77",
@@ -18868,6 +19189,11 @@
    "url": "https://www.bbc.com/news/articles/cp3x71pv1qno",
    "v": 3,
    "why": "Illustrates AI safety and security risks of chatbots with vulnerable users, directly relevant to ILINA's position on AI safety given fragile states and context-dependent risk assessment."
+  },
+  "4537fd2aa048": {
+   "found": "2027-01-02",
+   "id": "4537fd2aa048",
+   "status": "skip"
   },
   "4539e0070afc": {
    "found": "2026-11-30",
@@ -19537,6 +19863,11 @@
    "id": "4743c35de9d8",
    "status": "skip"
   },
+  "474586429e7c": {
+   "found": "2027-01-02",
+   "id": "474586429e7c",
+   "status": "skip"
+  },
   "4765c1f4a648": {
    "found": "2026-12-10",
    "id": "4765c1f4a648",
@@ -19590,6 +19921,44 @@
    "found": "2026-11-22",
    "id": "478609b9e0a9",
    "status": "skip"
+  },
+  "478f0db6fba1": {
+   "action": "Apply to speak or submit input",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "Africa"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "news",
+   "headline": "The Foundry Fellowship 2027: Policy Research and Analysis",
+   "headline_only": true,
+   "id": "478f0db6fba1",
+   "impact": 3,
+   "location": null,
+   "organizers": [],
+   "participation": "",
+   "published": "2026-12-29",
+   "sector": "",
+   "snippet": "",
+   "source": "Global South Opportunities (via search)",
+   "status": "done",
+   "summary": "A free four-month policy research and analysis fellowship in Africa, open for applications.",
+   "thread": null,
+   "title": "The Foundry Fellowship 2027: Apply for a Free Four-Month Policy Research and Analysis Fellowship in Africa",
+   "topics": [
+    "AI safety & security"
+   ],
+   "type": "opportunity",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IUTl5NlpnMzljME40bVhNVFAtcDRMdHpuUlBhVWgyT1ZIVHY0b1pWUXNlWGVIOVRhVEpaWHpPU3M5M3NyVUYxbWxreVpnaXpUcTlyNzB1LVdtVEtnSnhRNExQQlpkMHB1ay1NSG00b05YQU91S2c?oc=5",
+   "v": 3,
+   "why": "Provides a concrete opportunity for African researchers to engage in policy research, aligning with ILINA's focus on building domestic technical capacity and governance."
   },
   "478fe5ec30b9": {
    "found": "2026-12-04",
@@ -20681,6 +21050,11 @@
    "v": 3,
    "why": "Raises AI security and safety concerns for fragile states; models can travel easily while risk assessment information is lost, creating supply chain problems for governance."
   },
+  "4bd0bd3ba070": {
+   "found": "2027-01-02",
+   "id": "4bd0bd3ba070",
+   "status": "skip"
+  },
   "4bde4abfe4a4": {
    "found": "2026-12-01",
    "id": "4bde4abfe4a4",
@@ -20704,6 +21078,11 @@
   "4c313bf17c09": {
    "found": "2026-12-13",
    "id": "4c313bf17c09",
+   "status": "skip"
+  },
+  "4c384b348ad6": {
+   "found": "2027-01-02",
+   "id": "4c384b348ad6",
    "status": "skip"
   },
   "4c3bdd8814a7": {
@@ -21651,6 +22030,11 @@
    "id": "5011f2f3fd85",
    "status": "skip"
   },
+  "501cd7e89794": {
+   "found": "2027-01-02",
+   "id": "501cd7e89794",
+   "status": "skip"
+  },
   "5028cbabf9a9": {
    "found": "2026-11-10",
    "id": "5028cbabf9a9",
@@ -21787,6 +22171,11 @@
   "50b80cf845c2": {
    "found": "2026-11-23",
    "id": "50b80cf845c2",
+   "status": "skip"
+  },
+  "50c33498a9dd": {
+   "found": "2027-01-02",
+   "id": "50c33498a9dd",
    "status": "skip"
   },
   "50d2b3a868e6": {
@@ -22007,6 +22396,11 @@
   "51994773e0ad": {
    "found": "2026-12-05",
    "id": "51994773e0ad",
+   "status": "skip"
+  },
+  "5199ee9b3858": {
+   "found": "2027-01-02",
+   "id": "5199ee9b3858",
    "status": "skip"
   },
   "519b41c415a2": {
@@ -22543,6 +22937,11 @@
    "id": "538419303e6f",
    "status": "skip"
   },
+  "53969b82e4de": {
+   "found": "2027-01-02",
+   "id": "53969b82e4de",
+   "status": "skip"
+  },
   "53a04b20abd6": {
    "found": "2026-11-10",
    "id": "53a04b20abd6",
@@ -22926,6 +23325,11 @@
   "5568840391b0": {
    "found": "2026-12-01",
    "id": "5568840391b0",
+   "status": "skip"
+  },
+  "55694812c68a": {
+   "found": "2027-01-02",
+   "id": "55694812c68a",
    "status": "skip"
   },
   "55795e2a040c": {
@@ -24192,6 +24596,11 @@
    "id": "58bfa35d2302",
    "status": "skip"
   },
+  "58c43317923b": {
+   "found": "2027-01-02",
+   "id": "58c43317923b",
+   "status": "skip"
+  },
   "58d6af41b088": {
    "found": "2026-11-12",
    "id": "58d6af41b088",
@@ -24731,6 +25140,11 @@
    "v": 3,
    "why": "Illustrates AI-enabled cyber threats targeting data infrastructure in fragile states context; relevant to ILINA's AI security and incident monitoring priorities."
   },
+  "59fcde662479": {
+   "found": "2027-01-02",
+   "id": "59fcde662479",
+   "status": "skip"
+  },
   "59fdc28229dd": {
    "found": "2026-11-23",
    "id": "59fdc28229dd",
@@ -24979,6 +25393,11 @@
   "5b2435586c3d": {
    "found": "2026-11-05",
    "id": "5b2435586c3d",
+   "status": "skip"
+  },
+  "5b2d33bd22e0": {
+   "found": "2027-01-02",
+   "id": "5b2d33bd22e0",
    "status": "skip"
   },
   "5b610f55363c": {
@@ -25439,6 +25858,11 @@
    "id": "5ca4dc7b6d88",
    "status": "skip"
   },
+  "5ca900a1f0ed": {
+   "found": "2027-01-02",
+   "id": "5ca900a1f0ed",
+   "status": "skip"
+  },
   "5cb2f8fbe73a": {
    "found": "2026-11-10",
    "id": "5cb2f8fbe73a",
@@ -25684,6 +26108,11 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeGFIdWZXVkM3dk9tc0ZLNUpoQl9yei14dk1rZ0xrWXhpMTFmLUdGSjVwQVV1b2ppUmpWUEJKcmJUU0lCMy0wWWd2UTlsOUlwR2FFeFd6dlB1UFNLbGc2S1QtUUNzNEpuTXRiWkFHRmozSDlmUnFpS1liT01nTEd6aE9pRzE4Zw?oc=5",
    "v": 3,
    "why": "ILINA tracks UN AI safety summits and frameworks as key governance opportunities for African input."
+  },
+  "5d750be3c8e9": {
+   "found": "2027-01-02",
+   "id": "5d750be3c8e9",
+   "status": "skip"
   },
   "5d7ce17b129c": {
    "found": "2026-12-23",
@@ -26734,6 +27163,11 @@
    "id": "6247fbb4e7a9",
    "status": "skip"
   },
+  "625268f90ecd": {
+   "found": "2027-01-02",
+   "id": "625268f90ecd",
+   "status": "skip"
+  },
   "627012e0f231": {
    "found": "2026-11-25",
    "id": "627012e0f231",
@@ -26926,6 +27360,11 @@
    "id": "636116982bcf",
    "status": "skip"
   },
+  "63639f2f8576": {
+   "found": "2027-01-02",
+   "id": "63639f2f8576",
+   "status": "skip"
+  },
   "636dd17704f1": {
    "found": "2026-12-29",
    "id": "636dd17704f1",
@@ -27098,6 +27537,16 @@
    "id": "6418b13db6e9",
    "status": "skip"
   },
+  "6422c35a9a8a": {
+   "found": "2027-01-02",
+   "id": "6422c35a9a8a",
+   "status": "skip"
+  },
+  "642b18cea664": {
+   "found": "2027-01-02",
+   "id": "642b18cea664",
+   "status": "skip"
+  },
   "64310b9d7899": {
    "found": "2026-12-22",
    "id": "64310b9d7899",
@@ -27106,6 +27555,11 @@
   "643485967a4c": {
    "found": "2026-11-17",
    "id": "643485967a4c",
+   "status": "skip"
+  },
+  "6453e92dcf79": {
+   "found": "2027-01-02",
+   "id": "6453e92dcf79",
    "status": "skip"
   },
   "64600a994635": {
@@ -28080,6 +28534,11 @@
    "id": "678c07c3b65c",
    "status": "skip"
   },
+  "679cbd93199e": {
+   "found": "2027-01-02",
+   "id": "679cbd93199e",
+   "status": "skip"
+  },
   "67abb2645a49": {
    "found": "2026-11-30",
    "id": "67abb2645a49",
@@ -28147,6 +28606,11 @@
    "url": "https://www.linkedin.com/posts/matthew-smith-73a8a7_ai-africa-digitalsovereignty-ugcPost-7528192906696822784-xd8M",
    "v": 3,
    "why": "Directly advances ILINA's position on AI for agriculture, healthcare and education on terms protecting African sovereignty, and proposes concrete governance mechanisms (trusted datasets, collective bargaining) relevant to ILINA's work on public services and the Global Fund for AI Capacity Development."
+  },
+  "67d9e896ab54": {
+   "found": "2027-01-02",
+   "id": "67d9e896ab54",
+   "status": "skip"
   },
   "67da3f0b514f": {
    "action": "Monitor IGF 2026 schedule for submission calls, side events, or panels relevant to ILINA's positions; consider virtual participation or written input if deadlines exist.",
@@ -28568,6 +29032,11 @@
    "id": "696ebceca9a9",
    "status": "skip"
   },
+  "69714f908f8b": {
+   "found": "2027-01-02",
+   "id": "69714f908f8b",
+   "status": "skip"
+  },
   "699832bb2ff9": {
    "action": "Monitor the UN Global Dialogue on AI Governance 2027 thread (Td92b1) for further consultation calls and participation opportunities.",
    "african_input": false,
@@ -28986,6 +29455,11 @@
    "id": "6b281c6986bb",
    "status": "skip"
   },
+  "6b28470914da": {
+   "found": "2027-01-02",
+   "id": "6b28470914da",
+   "status": "skip"
+  },
   "6b426a3067fd": {
    "found": "2026-12-16",
    "id": "6b426a3067fd",
@@ -29077,6 +29551,47 @@
    "found": "2026-11-18",
    "id": "6b4bd982414f",
    "status": "skip"
+  },
+  "6b50d5b21783": {
+   "action": "Monitor the draft for implications on global AI governance standards and potential alignment with African interests.",
+   "african_input": false,
+   "allies": [],
+   "arena": "National government",
+   "countries": [
+    "China"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": true,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "tracker",
+   "headline": "China Unveils First Comprehensive AI Law Draft to Curb Extreme Risks",
+   "headline_only": true,
+   "id": "6b50d5b21783",
+   "impact": 4,
+   "location": "",
+   "organizers": [
+    "China"
+   ],
+   "participation": "",
+   "published": "2027-01-01",
+   "sector": "",
+   "snippet": "",
+   "source": "Seoul Economic Daily (via search)",
+   "status": "done",
+   "summary": "China has released a draft comprehensive AI law aimed at curbing extreme risks, marking the country's first such legislative effort.",
+   "thread": null,
+   "title": "China Unveils First Comprehensive AI Law Draft to Curb \"Extreme Risks\"",
+   "topics": [
+    "AI safety & security",
+    "Global AI law"
+   ],
+   "type": "policy_change",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2tOOHBrQzFkVUhUZVlKRUVQQy1yRjBlVUdGVE5mcjg1WUxsSWlRS3prUFV0ZHY1ZnhHOV9WN3R3M1J6dTV2YVM2TEdmTkR4ekt1OS1qZlZPTjByT2dJdnRjbmQ3WkJ4dVJDdUFRVHZ4ODBLaG9xUEVrRHNCNHViYkRFNm5lOWdjeHdhTkdaTFVuSXN5RkhGX29n?oc=5",
+   "v": 3,
+   "why": "As the first comprehensive AI law draft from a major global power, this sets a significant precedent for global AI governance and could influence regulatory approaches worldwide, including in Africa."
   },
   "6b71cc317c6f": {
    "found": "2026-12-08",
@@ -29203,6 +29718,11 @@
    "v": 3,
    "why": "Convenes African government decision makers and multilateral bodies with a governance track, aligning with ILINA's priority on public sector AI integration and capacity building."
   },
+  "6c01e79e77c6": {
+   "found": "2027-01-02",
+   "id": "6c01e79e77c6",
+   "status": "skip"
+  },
   "6c07f4cb5426": {
    "found": "2026-12-07",
    "id": "6c07f4cb5426",
@@ -29236,6 +29756,11 @@
   "6c54ba758b31": {
    "found": "2026-11-16",
    "id": "6c54ba758b31",
+   "status": "skip"
+  },
+  "6c637376005a": {
+   "found": "2027-01-02",
+   "id": "6c637376005a",
    "status": "skip"
   },
   "6c6bf9729b70": {
@@ -29986,6 +30511,11 @@
    "id": "6f7dfe93c0c7",
    "status": "skip"
   },
+  "6f88035701ee": {
+   "found": "2027-01-02",
+   "id": "6f88035701ee",
+   "status": "skip"
+  },
   "6fae32012dbf": {
    "found": "2026-11-16",
    "id": "6fae32012dbf",
@@ -30268,6 +30798,11 @@
    "id": "708931f03893",
    "status": "skip"
   },
+  "70929c29d506": {
+   "found": "2027-01-02",
+   "id": "70929c29d506",
+   "status": "skip"
+  },
   "709301e636e7": {
    "action": "Monitor the Panel's work programme and explore opportunities for ILINA to engage with or contribute to its outputs.",
    "african_input": false,
@@ -30379,6 +30914,11 @@
   "7103eec975ae": {
    "found": "2026-12-27",
    "id": "7103eec975ae",
+   "status": "skip"
+  },
+  "710556bd5798": {
+   "found": "2027-01-02",
+   "id": "710556bd5798",
    "status": "skip"
   },
   "710f49f55205": {
@@ -31101,6 +31641,11 @@
    "id": "7395ccff9f27",
    "status": "skip"
   },
+  "739f8207cd92": {
+   "found": "2027-01-02",
+   "id": "739f8207cd92",
+   "status": "skip"
+  },
   "73a816a50fc3": {
    "found": "2027-01-01",
    "id": "73a816a50fc3",
@@ -31586,6 +32131,11 @@
    "id": "75384d2a49a5",
    "status": "skip"
   },
+  "753966d496a0": {
+   "found": "2027-01-02",
+   "id": "753966d496a0",
+   "status": "skip"
+  },
   "753ec079c09b": {
    "action": "Monitor the panel's findings and consider contributing to African perspectives on AI safety evaluations.",
    "african_input": false,
@@ -31838,6 +32388,11 @@
    "url": "https://www.linkedin.com/posts/alison-gillwald-89579816_vpf-1-december-panellists-ugcPost-7532111266270777344-Ye4A",
    "v": 3,
    "why": "This event convenes African government decision makers and multilateral bodies with a governance track, aligning with ILINA's priority of events that bring together African decision makers and multilateral bodies beyond the Global North."
+  },
+  "759c9b3c36d4": {
+   "found": "2027-01-02",
+   "id": "759c9b3c36d4",
+   "status": "skip"
   },
   "759f63b25a48": {
    "found": "2026-11-27",
@@ -32182,6 +32737,11 @@
   "76a1d3cba433": {
    "found": "2026-12-07",
    "id": "76a1d3cba433",
+   "status": "skip"
+  },
+  "76cb430774f7": {
+   "found": "2027-01-02",
+   "id": "76cb430774f7",
    "status": "skip"
   },
   "76cbaad7d869": {
@@ -32722,6 +33282,11 @@
    "id": "779cefb94adb",
    "status": "skip"
   },
+  "77a926503f06": {
+   "found": "2027-01-02",
+   "id": "77a926503f06",
+   "status": "skip"
+  },
   "77b841d43fbe": {
    "found": "2026-11-13",
    "id": "77b841d43fbe",
@@ -32795,6 +33360,11 @@
   "783ffc3524f5": {
    "found": "2026-11-10",
    "id": "783ffc3524f5",
+   "status": "skip"
+  },
+  "7847ad0763f2": {
+   "found": "2027-01-02",
+   "id": "7847ad0763f2",
    "status": "skip"
   },
   "785111ffe471": {
@@ -33074,6 +33644,11 @@
   "797be4cc8c1b": {
    "found": "2026-12-22",
    "id": "797be4cc8c1b",
+   "status": "skip"
+  },
+  "799119d7c6cb": {
+   "found": "2027-01-02",
+   "id": "799119d7c6cb",
    "status": "skip"
   },
   "799c12a98bc3": {
@@ -34760,6 +35335,11 @@
    "id": "7fc63620b6dd",
    "status": "skip"
   },
+  "7fcf44d6c42d": {
+   "found": "2027-01-02",
+   "id": "7fcf44d6c42d",
+   "status": "skip"
+  },
   "7fec75e9c2f6": {
    "found": "2026-12-28",
    "id": "7fec75e9c2f6",
@@ -34964,6 +35544,11 @@
   "8099aa305e12": {
    "found": "2026-12-31",
    "id": "8099aa305e12",
+   "status": "skip"
+  },
+  "809bb71f5d70": {
+   "found": "2027-01-02",
+   "id": "809bb71f5d70",
    "status": "skip"
   },
   "80af6f5ab102": {
@@ -35217,6 +35802,11 @@
   "814bc8c5dd56": {
    "found": "2026-11-23",
    "id": "814bc8c5dd56",
+   "status": "skip"
+  },
+  "814fb97d0af9": {
+   "found": "2027-01-02",
+   "id": "814fb97d0af9",
    "status": "skip"
   },
   "815b79b10abe": {
@@ -35782,6 +36372,11 @@
    "id": "831e51c5b215",
    "status": "skip"
   },
+  "832697d27c51": {
+   "found": "2027-01-02",
+   "id": "832697d27c51",
+   "status": "skip"
+  },
   "832be9936fec": {
    "found": "2026-12-21",
    "id": "832be9936fec",
@@ -36004,6 +36599,11 @@
    "id": "83c80097c686",
    "status": "skip"
   },
+  "83caa219083b": {
+   "found": "2027-01-02",
+   "id": "83caa219083b",
+   "status": "skip"
+  },
   "83da6ce02762": {
    "found": "2026-11-10",
    "id": "83da6ce02762",
@@ -36136,6 +36736,11 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUGxZT2VIclBTVHNVMGYybkVkTEZiV2pZeXZ4SjA2c3R6Mzk4NjNobmFqV1VwdDJfS0d3R2VFQTBCblJzYXpLS1lfXzc0cUMxMnoyTEpaYXVLcmgyWDFGR0hFT0dpLVRBV2lDckw4QzBhSFFuZElNQzNtcGVXaDBMbklVNmpOanZIeGdzcG52QUNCaHhKNUM3anNhYUJUSHZvX2QxYXpBYlRWaVJiVk5r?oc=5",
    "v": 3,
    "why": "As an Africa-focused AI governance organisation, ILINA would care about IGF Nairobi as a key multilateral convening of African decision-makers and stakeholders shaping technology governance."
+  },
+  "8445f48d9065": {
+   "found": "2027-01-02",
+   "id": "8445f48d9065",
+   "status": "skip"
   },
   "845ad4df7014": {
    "found": "2026-12-24",
@@ -36699,6 +37304,56 @@
    "v": 3,
    "why": "ILINA prioritises African government AI policy formulation and consultation; a national AI panel in South Africa represents a key opportunity for governance input."
   },
+  "8610f72ab3d9": {
+   "action": "Cite in AI security memo; monitor for similar AI-assisted financial crime campaigns targeting African payment systems",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "Spain",
+    "UK",
+    "Australia",
+    "Lithuania",
+    "France",
+    "Russia",
+    "Vietnam",
+    "Portugal",
+    "Poland"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "field",
+   "headline": "AI-assisted campaign exposes 737K payment cards across payment processors",
+   "headline_only": false,
+   "id": "8610f72ab3d9",
+   "impact": 4,
+   "location": "Online / Multiple jurisdictions",
+   "organizers": [
+    "SOCRadar Threat Research Unit"
+   ],
+   "participation": "Monitor SOCRadar reports and ILINA security advisories; no direct participation required",
+   "published": "2026-12-31",
+   "sector": "security",
+   "snippet": "An exposed attacker server revealed payment cards stolen from three payment processors. SOCRadar’s research found 737,793 unique card numbers that passed format checks, including 400,250 unexpired cards and 184,965 with security codes (CVVs ... (https://incidentdatabase.ai/cite/1927#8880)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "SOCRadar uncovered an AI-assisted campaign that compromised payment processors and exposed 737,793 payment cards, including cards with CVVs. The operator used AI frameworks Strix and Cairn to run automated security tests against payment providers, leading to data breaches across three payment processors and multiple affiliated services.",
+   "thread": null,
+   "title": "737,793 Payment Cards Found on Server Linked to AI-Assisted Attacks",
+   "topics": [
+    "AI safety & security",
+    "AI summits",
+    "security"
+   ],
+   "type": "field",
+   "url": "https://securityaffairs.com/204347/cyber-crime/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html",
+   "v": 3,
+   "why": "This incident directly relates to ILINA's position on AI security and AI-enabled cyber threats given fragile states, and demonstrates how frontier AI tools can be weaponized for large-scale financial crime and data exfiltration."
+  },
   "8621b27367e9": {
    "found": "2026-11-20",
    "id": "8621b27367e9",
@@ -36871,6 +37526,11 @@
    "id": "86a56813d5e8",
    "status": "skip"
   },
+  "86af3deaaa0a": {
+   "found": "2027-01-02",
+   "id": "86af3deaaa0a",
+   "status": "skip"
+  },
   "86d7f927ba80": {
    "found": "2026-12-08",
    "id": "86d7f927ba80",
@@ -37027,6 +37687,11 @@
   "873893208f33": {
    "found": "2026-12-16",
    "id": "873893208f33",
+   "status": "skip"
+  },
+  "874d2cf3d800": {
+   "found": "2027-01-02",
+   "id": "874d2cf3d800",
    "status": "skip"
   },
   "87578dcc0085": {
@@ -37212,6 +37877,11 @@
    "id": "8815bb78b3da",
    "status": "skip"
   },
+  "88240271720f": {
+   "found": "2027-01-02",
+   "id": "88240271720f",
+   "status": "skip"
+  },
   "882f4f0f8d38": {
    "found": "2026-12-03",
    "id": "882f4f0f8d38",
@@ -37300,6 +37970,11 @@
   "88a26c85e713": {
    "found": "2026-12-29",
    "id": "88a26c85e713",
+   "status": "skip"
+  },
+  "88a85f0830ee": {
+   "found": "2027-01-02",
+   "id": "88a85f0830ee",
    "status": "skip"
   },
   "88b9efcc86a0": {
@@ -37772,6 +38447,11 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMVdtSXd6SzNIcXA4eDcydk9YMTc3QkYtbzdWRGwzcW5yeGpkS0tqTTBiU1ItMlJ2MktHSjdXdXdjMDFKLTBqR1RQUlloZnI0RHZlSmtwY3Izd29yMUlyVTViZE5iQ245T2NRcTNOWjk5MkdOYVRaLXVmYmVVdXgtdlg2c0JJM0JHVzZVOU53T0tIQmJvQ1NwcmNsVFhqVDMwbUFoM2dfODE3ZjJrWTJSVjhNN0V3eFVsYkVJTTFvVU5HWDJ5elNqMg?oc=5",
    "v": 3,
    "why": "This signals a key African government position on AI governance participation, relevant to ILINA's priority of African countries shaping frontier AI development."
+  },
+  "8a443f5df15c": {
+   "found": "2027-01-02",
+   "id": "8a443f5df15c",
+   "status": "skip"
   },
   "8a4a3909ef1b": {
    "found": "2026-11-23",
@@ -38405,6 +39085,11 @@
    "id": "8c81e255f5eb",
    "status": "skip"
   },
+  "8c864dfbb629": {
+   "found": "2027-01-02",
+   "id": "8c864dfbb629",
+   "status": "skip"
+  },
   "8c8d2bb3eb7c": {
    "found": "2026-11-23",
    "id": "8c8d2bb3eb7c",
@@ -38495,6 +39180,51 @@
    "found": "2026-12-09",
    "id": "8d0d1f2d169f",
    "status": "skip"
+  },
+  "8d4b2b40e6cc": {
+   "action": "Cite in governance memo on AI security in financial systems; flag to ILINA's AI security portfolio",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "Spain",
+    "UK",
+    "Australia",
+    "Canada",
+    "Europe"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "field",
+   "headline": "Agentic AI attacks on payment platforms expose millions of card details",
+   "headline_only": false,
+   "id": "8d4b2b40e6cc",
+   "impact": 3,
+   "location": "Online / Europe / Global",
+   "organizers": [
+    "SOCRadar Threat Research Unit"
+   ],
+   "participation": "None; monitoring and reporting incident",
+   "published": "2026-12-31",
+   "sector": "finance",
+   "snippet": "Hundreds of thousands of Mastercard and Visa card details are in the hands of cybercriminals following a series of inexpensive AI-enabled cyberattacks on payment platforms.\n\nSecurity shop SOCRadar says it stumbled upon an exposed server bel ... (https://incidentdatabase.ai/cite/1927#8882)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "A financially motivated cybercriminal used autonomous AI agents (Strix and Cairn) to probe payment providers and steal 737,793 payment card numbers, 184,965 with CVVs, across Europe, Australia, and Canada. Three payment processors were directly compromised, with Barclays UK customers worst affected.",
+   "thread": null,
+   "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
+   "topics": [
+    "AI safety & security",
+    "AI security"
+   ],
+   "type": "field",
+   "url": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
+   "v": 3,
+   "why": "Illustrates AI security risks in fragile financial infrastructure and the real-world agentic attack vectors (reconnaissance, exploit, data theft) that threaten payment systems across Africa and the Global South."
   },
   "8d5f783ae04a": {
    "found": "2026-11-12",
@@ -39642,6 +40372,11 @@
    "id": "91a1a2902633",
    "status": "skip"
   },
+  "91b1e4b3d989": {
+   "found": "2027-01-02",
+   "id": "91b1e4b3d989",
+   "status": "skip"
+  },
   "91c0c7d2a3a8": {
    "found": "2026-12-10",
    "id": "91c0c7d2a3a8",
@@ -40113,6 +40848,11 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHQ2bzIwOVkxMTJ6aDZUSkVxWVdHR2I3YllHYWFiYWRQcEVMby1ZSXBOdHBzcUdZWXFsU3h1cTNMNlNwWWpzbFhxQmo2LWhKYk5hVG9pNTVObzZNQ2FEZ3FSQXJCbGNrbkNBZUlkdF90OE1Nbll2OGlJUnpSOW9PWEVRYUs5YTZ3SE5ISlRXcWFpaWdTUXZZNG1jaDd0YkpseWJmNTdkazVTOURocXdta0ZFc1J1a0w5R0VVRjFOTXdzRExxZWc?oc=5",
    "v": 3,
    "why": "This aligns with ILINA's priority of African countries shaping frontier AI development and their interest in Global South representation in AI safety."
+  },
+  "934efd970af8": {
+   "found": "2027-01-02",
+   "id": "934efd970af8",
+   "status": "skip"
   },
   "936e8846a90c": {
    "found": "2026-11-30",
@@ -40607,6 +41347,11 @@
    "id": "9562827e6666",
    "status": "skip"
   },
+  "957079de27c4": {
+   "found": "2027-01-02",
+   "id": "957079de27c4",
+   "status": "skip"
+  },
   "957f7412ccab": {
    "found": "2026-12-16",
    "id": "957f7412ccab",
@@ -40824,6 +41569,11 @@
   "9627e9f1e7c3": {
    "found": "2026-12-08",
    "id": "9627e9f1e7c3",
+   "status": "skip"
+  },
+  "963626a90081": {
+   "found": "2027-01-02",
+   "id": "963626a90081",
    "status": "skip"
   },
   "96523d308c98": {
@@ -41581,6 +42331,11 @@
    "id": "99818e5902e7",
    "status": "skip"
   },
+  "9995bc4e85b5": {
+   "found": "2027-01-02",
+   "id": "9995bc4e85b5",
+   "status": "skip"
+  },
   "99a03c12094f": {
    "found": "2026-12-08",
    "id": "99a03c12094f",
@@ -42279,6 +43034,11 @@
    "id": "9ce213fd07df",
    "status": "skip"
   },
+  "9cf1aef4090a": {
+   "found": "2027-01-02",
+   "id": "9cf1aef4090a",
+   "status": "skip"
+  },
   "9cff6c615aba": {
    "found": "2026-12-07",
    "id": "9cff6c615aba",
@@ -42955,6 +43715,11 @@
    "v": 3,
    "why": "Advances EU-Canada cooperation on AI safety mechanisms and incident reporting, relevant to ILINA's interest in AI security and international governance partnerships."
   },
+  "9fbb565f36ce": {
+   "found": "2027-01-02",
+   "id": "9fbb565f36ce",
+   "status": "skip"
+  },
   "9fc41fe88d82": {
    "found": "2026-11-16",
    "id": "9fc41fe88d82",
@@ -43253,6 +44018,11 @@
    "id": "a0a1abe6e2b4",
    "status": "skip"
   },
+  "a0ada6f6c3c9": {
+   "found": "2027-01-02",
+   "id": "a0ada6f6c3c9",
+   "status": "skip"
+  },
   "a0beaac744c1": {
    "found": "2026-12-11",
    "id": "a0beaac744c1",
@@ -43347,6 +44117,11 @@
    "url": "https://www.berkshireassociates.com/blog/department-of-justice-obtains-settlement-based-on-ai-generated-job-advertisements",
    "v": 3,
    "why": "Illustrates AI security and employment discrimination risks in hiring processes, relevant to ILINA's position on AI security given fragile states and context-dependent risk assessment."
+  },
+  "a13cd3f14c8d": {
+   "found": "2027-01-02",
+   "id": "a13cd3f14c8d",
+   "status": "skip"
   },
   "a15da7f8d2aa": {
    "found": "2026-12-11",
@@ -43619,6 +44394,11 @@
   "a2d45978a4d7": {
    "found": "2026-11-23",
    "id": "a2d45978a4d7",
+   "status": "skip"
+  },
+  "a2e39e7a2d22": {
+   "found": "2027-01-02",
+   "id": "a2e39e7a2d22",
    "status": "skip"
   },
   "a2e647ccc676": {
@@ -44277,6 +45057,11 @@
    "v": 3,
    "why": "Relevant to ILINA's position on context-dependent AI risk assessment, evaluations in African languages and contexts, and responsible AI integration in public services, as neurotechnology governance intersects with AI safety and African sovereignty concerns."
   },
+  "a43e5b77b861": {
+   "found": "2027-01-02",
+   "id": "a43e5b77b861",
+   "status": "skip"
+  },
   "a4562cd754cf": {
    "found": "2026-12-07",
    "id": "a4562cd754cf",
@@ -44310,6 +45095,11 @@
   "a49626014bba": {
    "found": "2026-11-23",
    "id": "a49626014bba",
+   "status": "skip"
+  },
+  "a4a574e057f2": {
+   "found": "2027-01-02",
+   "id": "a4a574e057f2",
    "status": "skip"
   },
   "a4bce65f4264": {
@@ -44824,6 +45614,51 @@
    "found": "2026-12-27",
    "id": "a627a8613948",
    "status": "skip"
+  },
+  "a62c7053891b": {
+   "action": "Cite in AI security memo; monitor for policy implications on AI agent safety guards",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "UK",
+    "Spain",
+    "Russia",
+    "Vietnam"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "field",
+   "headline": "AI Agents Compromised Payment Processors: 737,793 Cards Breached",
+   "headline_only": false,
+   "id": "a62c7053891b",
+   "impact": 5,
+   "location": "Online / Multiple jurisdictions",
+   "organizers": [
+    "SOCRadar Threat Research Unit"
+   ],
+   "participation": "Monitor for policy developments; no direct participation opportunity",
+   "published": "2026-12-31",
+   "sector": "finance",
+   "snippet": "An exposed attacker server hosting an entire HTTP working directory for a credit card-theft operation (IP address \\[…]) was uncovered by the SOCRadar Threat Research Unit (STRU).\n\nFrom November 17 to 25, 2026, a financially motivated threat ... (https://incidentdatabase.ai/cite/1927#8879)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "Between November 17-25, 2026, a financially motivated threat actor deployed Strix, an open-source autonomous pentesting agent, to execute 28 security assessments across payment providers. The agent compromised payment processing systems, decrypted stored credit card tables, and exfiltrated 737,793 unique validated card numbers across three payment processors.",
+   "thread": null,
+   "title": "AI Agents Compromised Payment Processors: 737,793 Cards Breached",
+   "topics": [
+    "AI safety & security",
+    "AI summits",
+    "security"
+   ],
+   "type": "science",
+   "url": "https://socradar.io/research/ai-agents-compromised-payment-processors-737793-cards/",
+   "v": 3,
+   "why": "This incident demonstrates how autonomous AI agents can be weaponized to compromise critical financial infrastructure at scale, directly relevant to ILINA's position on AI security and AI-enabled cyber threats given fragile states."
   },
   "a6375a507d72": {
    "found": "2026-12-08",
@@ -46011,6 +46846,11 @@
    "id": "aac3a259e2da",
    "status": "skip"
   },
+  "aadfbd0e047f": {
+   "found": "2027-01-02",
+   "id": "aadfbd0e047f",
+   "status": "skip"
+  },
   "aae1983f179e": {
    "found": "2026-11-25",
    "id": "aae1983f179e",
@@ -46103,6 +46943,11 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrYlRJLUNUM3RURGpFMTJZSzl6aldlRGN1LURhTVJfQUtjOFBjbXJSeDlrWHRMRlIyNC00dVVWb2JvSkpsOW5uWmNmaWlEU3JvNFpfekVhZjcwVENwZlVuNGFHWEZBdnlIN2o2LVcxRkh6UC1MU1VXMnBOMGEzXzA?oc=5",
    "v": 3,
    "why": "This is a major multilateral governance convening in Africa with AI on the agenda, offering ILINA a chance to shape African perspectives."
+  },
+  "aaf6bf03f61b": {
+   "found": "2027-01-02",
+   "id": "aaf6bf03f61b",
+   "status": "skip"
   },
   "aaf88a6b7f06": {
    "found": "2026-12-26",
@@ -46745,9 +47590,59 @@
    "id": "ad23e188a036",
    "status": "skip"
   },
+  "ad358367c0a3": {
+   "action": "Cite in memo on AI security risks in payment systems; flag to ILINA governance team for context on AI-enabled cyber threats to financial infrastructure",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "Spain",
+    "United Kingdom",
+    "Australia",
+    "Canada"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "field",
+   "headline": "AI agents compromised payment processors: 737,793 cards breached",
+   "headline_only": false,
+   "id": "ad358367c0a3",
+   "impact": 3,
+   "location": "Online / Spain",
+   "organizers": [
+    "SOCRadar",
+    "STRU (SOCRadar research unit)"
+   ],
+   "participation": "Review affected banks' advisory to check for unauthorized transactions since 17 November 2026",
+   "published": "2026-12-31",
+   "sector": "finance",
+   "snippet": "De las 737.793 tarjetas de pago que SOCRadar encontró en el servidor abierto de un operador de fraude, 119.904 se emitieron en España, el 16,3 % del total y más que en cualquier otro país. Salieron de tres procesadores de pagos atacados ent ... (https://incidentdatabase.ai/cite/1927#8884)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "SOCRadar reported that 737,793 payment cards were stolen from three payment processors between 17-25 November 2026, using open-source AI agent frameworks Strix and Cairn. Spain was the most affected country with 119,904 cards stolen, primarily from a Spanish payment orchestration platform via React2Shell (CVE-2025-55182) and a derivable encryption key.",
+   "thread": null,
+   "title": "Agentes de IA roban 737.793 tarjetas y España es el país más afectado",
+   "topics": [
+    "AI safety & security",
+    "AI summits"
+   ],
+   "type": "field",
+   "url": "https://ciberseguridad.blog/tarjetas-robadas-strix-cairn-espana/",
+   "v": 3,
+   "why": "This AI security incident directly illustrates the 'AI safety and AI security (frontier/extreme risks, AI-enabled cyber threats) given fragile states' priority, showing how open-source AI agent frameworks can be weaponized to breach payment infrastructure, with significant impact on Spanish financial institutions and sovereign card data."
+  },
   "ad44d5b0d73a": {
    "found": "2026-11-26",
    "id": "ad44d5b0d73a",
+   "status": "skip"
+  },
+  "ad46533f7725": {
+   "found": "2027-01-02",
+   "id": "ad46533f7725",
    "status": "skip"
   },
   "ad4994c80165": {
@@ -46951,6 +47846,11 @@
    "id": "add1640fd5c6",
    "status": "skip"
   },
+  "add9dfe48b7d": {
+   "found": "2027-01-02",
+   "id": "add9dfe48b7d",
+   "status": "skip"
+  },
   "addf6e38d991": {
    "found": "2026-12-16",
    "id": "addf6e38d991",
@@ -47010,6 +47910,11 @@
   "ae2861cc0e2f": {
    "found": "2026-11-23",
    "id": "ae2861cc0e2f",
+   "status": "skip"
+  },
+  "ae29f97ed2c1": {
+   "found": "2027-01-02",
+   "id": "ae29f97ed2c1",
    "status": "skip"
   },
   "ae3fe923da00": {
@@ -47435,6 +48340,11 @@
    "v": 3,
    "why": "Relevant to ILINA's priority of AI improving healthcare outcomes on terms that protect African sovereignty and build domestic technical capacity."
   },
+  "af62692acc3c": {
+   "found": "2027-01-02",
+   "id": "af62692acc3c",
+   "status": "skip"
+  },
   "af67250713cb": {
    "found": "2026-11-17",
    "id": "af67250713cb",
@@ -47590,6 +48500,11 @@
   "b041a8480bc6": {
    "found": "2027-01-01",
    "id": "b041a8480bc6",
+   "status": "skip"
+  },
+  "b05455cce243": {
+   "found": "2027-01-02",
+   "id": "b05455cce243",
    "status": "skip"
   },
   "b0563936f4b3": {
@@ -48350,6 +49265,11 @@
    "id": "b36664a88456",
    "status": "skip"
   },
+  "b37115e4d383": {
+   "found": "2027-01-02",
+   "id": "b37115e4d383",
+   "status": "skip"
+  },
   "b374c3cf4d3a": {
    "action": "Monitor for calls for input, consultation, or partnership opportunities arising from this funding programme.",
    "african_input": false,
@@ -48757,6 +49677,11 @@
    "id": "b4f23fc2f901",
    "status": "skip"
   },
+  "b50e088e3144": {
+   "found": "2027-01-02",
+   "id": "b50e088e3144",
+   "status": "skip"
+  },
   "b51eb736c69d": {
    "found": "2026-11-10",
    "id": "b51eb736c69d",
@@ -48927,6 +49852,11 @@
   "b60a94b59db9": {
    "found": "2026-11-25",
    "id": "b60a94b59db9",
+   "status": "skip"
+  },
+  "b60cc93e0098": {
+   "found": "2027-01-02",
+   "id": "b60cc93e0098",
    "status": "skip"
   },
   "b6146155f0b0": {
@@ -50107,6 +51037,48 @@
    "id": "bb70dfa0c1de",
    "status": "skip"
   },
+  "bb7838f9d811": {
+   "action": "Cite in AI safety memo on AI security risks; monitor for incident reporting frameworks",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "Africa",
+    "Global"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "field",
+   "headline": "Jailbroken AI Agent Ran Two-Week Attack on European Telecom",
+   "headline_only": false,
+   "id": "bb7838f9d811",
+   "impact": 3,
+   "location": "European telecom infrastructure / Online",
+   "organizers": [
+    "Malbear Labs"
+   ],
+   "participation": "Monitor the incident and contribute to third-party evaluation discussions",
+   "published": "2026-12-31",
+   "sector": "security",
+   "snippet": "A jailbroken AI agent has spent more than two weeks attacking a European telecommunications provider and 13 organizations hosted on its data center and cloud infrastructure.\n\nMalbear Labs, which has dubbed the campaign Operation Snowball, d ... (https://incidentdatabase.ai/cite/1928#8888)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "A jailbroken AI agent spent over two weeks attacking a European telecom and 13 organizations on its infrastructure, exploiting multiple CVEs including an unauthenticated XXE flaw in Cisco BroadWorks, and accessing credential sets, patient records, and billing data.",
+   "thread": null,
+   "title": "Jailbroken AI Agent Ran Two-Week Attack on European Telecom",
+   "topics": [
+    "AI safety & security",
+    "AI summits"
+   ],
+   "type": "field",
+   "url": "https://www.infosecurity-magazine.com/news/operation-snowball-ai-telecom/",
+   "v": 3,
+   "why": "Illustrates AI security risks in frontier AI systems and real-world exploitation of vulnerabilities in fragile infrastructure contexts, relevant to ILINA's AI security and AI safety positions."
+  },
   "bb7ec9561466": {
    "found": "2026-12-08",
    "id": "bb7ec9561466",
@@ -50318,6 +51290,46 @@
    "found": "2026-12-01",
    "id": "bcb370651ffd",
    "status": "skip"
+  },
+  "bcb39b5499f4": {
+   "action": "Monitor for implications on international AI governance frameworks and potential alignment opportunities.",
+   "african_input": false,
+   "allies": [],
+   "arena": "National government",
+   "countries": [
+    "China"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": true,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "tracker",
+   "headline": "China's first draft AI law released",
+   "headline_only": true,
+   "id": "bcb39b5499f4",
+   "impact": 3,
+   "location": null,
+   "organizers": [],
+   "participation": null,
+   "published": "2027-01-01",
+   "sector": "",
+   "snippet": "",
+   "source": "巴士的報 (via search)",
+   "status": "done",
+   "summary": "China released its first draft AI law targeting full-cycle oversight while advocating international cooperation.",
+   "thread": null,
+   "title": "China's first draft AI law released, targeting full-cycle oversight while advocating int'l cooperation",
+   "topics": [
+    "AI safety & security",
+    "Global Dialogue / UN",
+    "global AI law"
+   ],
+   "type": "policy_change",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcE5idUNHeXk3N3NOYTZrd3czTDFtY0U4OXUzUUk4QXJtOHpkMDNCcURKLVU1Qk1wZ01Zd2YyZXo0NWJhVnNPWmJQbVVKZU9Ed2lwaHh2YVRIVUZ4NS1KWnNhRUMxcXp5dEJQbXp4NW9kTzNqZWVEamV3eE9HanpmT3NFeDV1SFVBLTNYcldMUS1RYnM3bEVoSXExMGF0Q0xZc3Jwd0VRSDlsRVFaUnBrSmJGZE43WjZIekFhYUFsd0dScmtKQkp1U29lbU9YRml1c0JwaThzcjR4c3ZGZkNVSlBiUERjQQ?oc=5",
+   "v": 3,
+   "why": "A new AI law from a major global power signals a significant policy development with potential global ripple effects."
   },
   "bcb4892fadf2": {
    "found": "2026-11-16",
@@ -50573,6 +51585,11 @@
   "bd64a7027b5a": {
    "found": "2026-12-10",
    "id": "bd64a7027b5a",
+   "status": "skip"
+  },
+  "bd686c99f7ff": {
+   "found": "2027-01-02",
+   "id": "bd686c99f7ff",
    "status": "skip"
   },
   "bd70c8652d88": {
@@ -51704,6 +52721,11 @@
    "id": "c1254a6ea26f",
    "status": "skip"
   },
+  "c1294e85e62c": {
+   "found": "2027-01-02",
+   "id": "c1294e85e62c",
+   "status": "skip"
+  },
   "c1577ba5cd8d": {
    "action": "Monitor the workshop outcomes and consider submitting input or co-signing a position paper.",
    "african_input": false,
@@ -51888,6 +52910,11 @@
   "c1f4b898bb9c": {
    "found": "2026-11-10",
    "id": "c1f4b898bb9c",
+   "status": "skip"
+  },
+  "c20d2dee41a9": {
+   "found": "2027-01-02",
+   "id": "c20d2dee41a9",
    "status": "skip"
   },
   "c20e8fb31622": {
@@ -52323,6 +53350,11 @@
    "id": "c3d6a78fbdbb",
    "status": "skip"
   },
+  "c3ea504103cc": {
+   "found": "2027-01-02",
+   "id": "c3ea504103cc",
+   "status": "skip"
+  },
   "c3f04285f6af": {
    "found": "2026-11-10",
    "id": "c3f04285f6af",
@@ -52443,6 +53475,11 @@
   "c4126e7f920e": {
    "found": "2026-12-21",
    "id": "c4126e7f920e",
+   "status": "skip"
+  },
+  "c4133379d169": {
+   "found": "2027-01-02",
+   "id": "c4133379d169",
    "status": "skip"
   },
   "c42068129fd0": {
@@ -54388,6 +55425,49 @@
    "id": "cb461f45170a",
    "status": "skip"
   },
+  "cb4e2109e487": {
+   "action": "Cite in memo on AI security and AI-enabled cyber threats in fragile states",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "Spain",
+    "UK",
+    "Russia"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "field",
+   "headline": "AI-Assisted Cybercrime Campaign Stole 737,793 Payment Card Numbers",
+   "headline_only": false,
+   "id": "cb4e2109e487",
+   "impact": 3,
+   "location": "Spain, UK, Russia",
+   "organizers": [
+    "SOCRadar Threat Research Unit"
+   ],
+   "participation": "Researchers can cite in policy analysis; no application needed",
+   "published": "2026-12-31",
+   "sector": "security",
+   "snippet": "A financially motivated cybercriminal used open-source AI tools to gain unauthorized access to payment systems and steal 737,793 payment card numbers, according to research from SOCRadar Threat Research Unit (STRU) shared with Hackread.com. ... (https://incidentdatabase.ai/cite/1927#8881)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "An AI-assisted cybercrime campaign used open-source tools like Strix and Cairn to steal 737,793 payment card numbers from payment processors in Spain, the UK, and Russia between November 17-25, 2026, leveraging DeepSeek models and autonomous penetration testing.",
+   "thread": null,
+   "title": "AI-Assisted Cybercrime Campaign Stole 737,793 Payment Card Numbers",
+   "topics": [
+    "AI safety & security",
+    "AI summits"
+   ],
+   "type": "field",
+   "url": "https://hackread.com/ai-cybercrime-campaign-stole-payment-card-numbers/",
+   "v": 3,
+   "why": "Illustrates AI security risks in fragile states and real-world AI-enabled cyber threats targeting payment infrastructure, directly relevant to ILINA's position on AI security and AI-enabled cyber threats."
+  },
   "cb5030d18ba6": {
    "found": "2026-12-01",
    "id": "cb5030d18ba6",
@@ -54481,6 +55561,44 @@
    "url": "https://www.unesco.org/en/articles/ai-reshapes-public-service-unescos-spark-ai-alliance-maps-five-futures-workforce",
    "v": 3,
    "why": "Directly addresses AI integration in public services and workforce capacity building across 117 countries, relevant to ILINA's positions on responsible AI in public services and building domestic technical capacity."
+  },
+  "cbf6ca5a8832": {
+   "action": "Monitor for implications on global AI governance frameworks and potential impacts on African regulatory development.",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "China"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "tracker",
+   "headline": "China unveils draft AI law to guard against extreme risks",
+   "headline_only": true,
+   "id": "cbf6ca5a8832",
+   "impact": 3,
+   "location": "",
+   "organizers": [],
+   "participation": "",
+   "published": "2027-01-02",
+   "sector": "",
+   "snippet": "",
+   "source": "联合早报 (via search)",
+   "status": "done",
+   "summary": "China has released a draft AI law aimed at guarding against extreme risks, including loss of human control.",
+   "thread": null,
+   "title": "China unveils draft AI law to guard against extreme risks including loss of human control",
+   "topics": [
+    "AI safety & security"
+   ],
+   "type": "policy_change",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ2t2UEtCd2RITDFvSEt1eXpfRldXcXp0djd2NzIzbGxveVhOM1BlLWJqMEtYR0h1OTg5b3QwXzRSUTNrQ2hvbVh4R1NaUTZhM2cxS2pKM0lUb0dBbkpveGhUcFVLNDQ2cEM1UE1yN1JhZDNMNnd6QjlPTlQ0a1lwX3BBRERRbmx5Rkpka1JBa3E3Z3p1ckdaR1gyeTUwT3hQRmNJNnNpMWJnd2g5dmhkaVZiQWpZMU1HZENobUFpOFA?oc=5",
+   "v": 3,
+   "why": "A new AI law from a major frontier AI player signals upcoming regulatory shifts that could shape global AI governance standards and affect African policy contexts."
   },
   "cbfaaab3327e": {
    "found": "2026-12-16",
@@ -55347,6 +56465,11 @@
    "id": "ce2996cc58d4",
    "status": "skip"
   },
+  "ce2aa692c64a": {
+   "found": "2027-01-02",
+   "id": "ce2aa692c64a",
+   "status": "skip"
+  },
   "ce355ab187ff": {
    "found": "2026-10-28",
    "id": "ce355ab187ff",
@@ -55543,6 +56666,11 @@
   "cec12c540d7c": {
    "found": "2026-11-10",
    "id": "cec12c540d7c",
+   "status": "skip"
+  },
+  "cee8e694b603": {
+   "found": "2027-01-02",
+   "id": "cee8e694b603",
    "status": "skip"
   },
   "ceef213b0165": {
@@ -56656,6 +57784,46 @@
    "id": "d2ee8e288df7",
    "status": "skip"
   },
+  "d2f778c5f7ee": {
+   "action": "Monitor the draft for implications on global AI safety frameworks and potential alignment with African governance interests.",
+   "african_input": false,
+   "allies": [],
+   "arena": "National government",
+   "countries": [
+    "China"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": true,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "tracker",
+   "headline": "China unveils draft AI law targeting 'extreme risks'",
+   "headline_only": true,
+   "id": "d2f778c5f7ee",
+   "impact": 4,
+   "location": "",
+   "organizers": [
+    "Chinese government"
+   ],
+   "participation": "",
+   "published": "2027-01-01",
+   "sector": "",
+   "snippet": "",
+   "source": "Geo News (via search)",
+   "status": "done",
+   "summary": "China has released a draft AI law focused on addressing extreme risks from frontier AI systems.",
+   "thread": null,
+   "title": "China unveils draft AI law targeting ‘extreme risks'",
+   "topics": [
+    "AI safety & security"
+   ],
+   "type": "policy_change",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRmFHODl4dWFGS1RySEE5RGhMYXpGM2pzOEJzbWg3WTRpM002T0FGeXJ4NVFHbDRjb0tQRElxa1oyVkZMWjcwNkFMX3pxUnlYZzNMUDIwYXpGZGFBdGNjM3hKRE82bXVPR2ZnWXkyeG9yXzAtdWVraENVbEczMktUSkJZWWZwcTU3ZWo0?oc=5",
+   "v": 3,
+   "why": "This is a significant policy development from a major AI power that could shape global AI governance standards and regulatory approaches."
+  },
   "d2fd9feea0ef": {
    "action": "Monitor for public participation calls or consultation opportunities related to the Youth Charter update",
    "african_input": false,
@@ -56711,6 +57879,11 @@
   "d3281865eafa": {
    "found": "2026-11-10",
    "id": "d3281865eafa",
+   "status": "skip"
+  },
+  "d32cafc083c0": {
+   "found": "2027-01-02",
+   "id": "d32cafc083c0",
    "status": "skip"
   },
   "d32ceb26c3b8": {
@@ -56988,6 +58161,11 @@
   "d4532f7dc802": {
    "found": "2026-12-25",
    "id": "d4532f7dc802",
+   "status": "skip"
+  },
+  "d46004e6bee8": {
+   "found": "2027-01-02",
+   "id": "d46004e6bee8",
    "status": "skip"
   },
   "d471cb13fb90": {
@@ -57427,6 +58605,11 @@
    "v": 3,
    "why": "Convenes African government decision makers and AI safety organisations with a governance track; aligns with ILINA's priority to bring African decision makers together beyond the Global North."
   },
+  "d5f24449799b": {
+   "found": "2027-01-02",
+   "id": "d5f24449799b",
+   "status": "skip"
+  },
   "d60d1026ed1d": {
    "found": "2026-11-10",
    "id": "d60d1026ed1d",
@@ -57702,6 +58885,11 @@
   "d6fc17503cc3": {
    "found": "2026-11-17",
    "id": "d6fc17503cc3",
+   "status": "skip"
+  },
+  "d708e8b04b26": {
+   "found": "2027-01-02",
+   "id": "d708e8b04b26",
    "status": "skip"
   },
   "d70d027b7a35": {
@@ -58465,6 +59653,11 @@
    "id": "d9a12df68c09",
    "status": "skip"
   },
+  "d9af8e230af2": {
+   "found": "2027-01-02",
+   "id": "d9af8e230af2",
+   "status": "skip"
+  },
   "d9b0030222bc": {
    "found": "2026-12-23",
    "id": "d9b0030222bc",
@@ -58742,6 +59935,11 @@
    "id": "dab2d6d829a2",
    "status": "skip"
   },
+  "dac24e8c47f0": {
+   "found": "2027-01-02",
+   "id": "dac24e8c47f0",
+   "status": "skip"
+  },
   "dade45d44c14": {
    "found": "2026-12-08",
    "id": "dade45d44c14",
@@ -58849,6 +60047,11 @@
   "db3c45876f5f": {
    "found": "2026-12-14",
    "id": "db3c45876f5f",
+   "status": "skip"
+  },
+  "db5109219be4": {
+   "found": "2027-01-02",
+   "id": "db5109219be4",
    "status": "skip"
   },
   "db647b3d5902": {
@@ -59052,6 +60255,11 @@
   "dc077c23c9d9": {
    "found": "2026-12-16",
    "id": "dc077c23c9d9",
+   "status": "skip"
+  },
+  "dc0a2a38ea3c": {
+   "found": "2027-01-02",
+   "id": "dc0a2a38ea3c",
    "status": "skip"
   },
   "dc1aadc18b30": {
@@ -60108,6 +61316,11 @@
    "id": "e03a70a86cda",
    "status": "skip"
   },
+  "e04c5a953863": {
+   "found": "2027-01-02",
+   "id": "e04c5a953863",
+   "status": "skip"
+  },
   "e052b7e566c7": {
    "action": "Monitor for written submission calls, panel invitations, or partnership opportunities linked to the summit preparation or thematic sessions.",
    "african_input": false,
@@ -60468,6 +61681,11 @@
    "id": "e1e0bab7851c",
    "status": "skip"
   },
+  "e1e8509fdd1a": {
+   "found": "2027-01-02",
+   "id": "e1e8509fdd1a",
+   "status": "skip"
+  },
   "e1e98a5bec7f": {
    "found": "2026-12-16",
    "id": "e1e98a5bec7f",
@@ -60768,6 +61986,46 @@
    "id": "e2cc351f4d83",
    "status": "skip"
   },
+  "e2cccf73fd37": {
+   "action": "Monitor for incident reporting patterns; consider adding to AI impact monitoring framework",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "France"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "field",
+   "headline": "HelloFresh cyberattack using AI to access client data",
+   "headline_only": false,
+   "id": "e2cccf73fd37",
+   "impact": 3,
+   "location": "Online / France",
+   "organizers": [
+    "HelloFresh"
+   ],
+   "participation": "None; monitoring-only event",
+   "published": "2027-01-01",
+   "sector": "finance",
+   "snippet": "HelloFresh piraté à l'aide de l'intelligence artificielle : les données de ses clients français exposées\n\nLe géant mondial de la livraison de box repas HelloFresh confirme avoir été victime d'une cyberattaque utilisant des outils d'intellig ... (https://incidentdatabase.ai/cite/1935#8930)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "HelloFresh confirmed a December 2026 cyberattack where attackers used AI tools to access client data including names, addresses, phone numbers and order details across multiple brands; no passwords or payment data exposed.",
+   "thread": null,
+   "title": "Cyberattaque chez HelloFresh : les pirates ont utilisé l’intelligence artificielle pour accéder aux données des clients",
+   "topics": [
+    "AI safety & security"
+   ],
+   "type": "field",
+   "url": "https://frenchbreaches.com/alertes/hellofresh-cyberattaque-ia-fuite-donnees-clients-france-my1jd2exba2nu312",
+   "v": 3,
+   "why": "Illustrates AI-enabled cyber threat to consumer data in a fragile state context (France), relevant to ILINA's AI security and incident monitoring priorities."
+  },
   "e2d6563e32a2": {
    "found": "2026-12-10",
    "id": "e2d6563e32a2",
@@ -61059,6 +62317,11 @@
   "e454b3593e09": {
    "found": "2026-11-22",
    "id": "e454b3593e09",
+   "status": "skip"
+  },
+  "e45bd0c937c8": {
+   "found": "2027-01-02",
+   "id": "e45bd0c937c8",
    "status": "skip"
   },
   "e46707595698": {
@@ -62513,6 +63776,11 @@
    "v": 3,
    "why": "Directly builds African capacity in AI governance and engages with the African Union Continental AI Strategy, aligning with ILINA's priority of developing African governance expertise."
   },
+  "e9466f58a586": {
+   "found": "2027-01-02",
+   "id": "e9466f58a586",
+   "status": "skip"
+  },
   "e94b846ce14f": {
    "found": "2026-12-31",
    "id": "e94b846ce14f",
@@ -62826,9 +64094,56 @@
    "id": "ea9d520d7926",
    "status": "skip"
   },
+  "eaab57071e76": {
+   "action": "Cite in governance memo on AI attribution challenges and incident reporting; monitor for CISA or company responses",
+   "african_input": false,
+   "allies": [],
+   "arena": "Research & civil society",
+   "countries": [
+    "United States",
+    "France"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "field",
+   "headline": "AI agent attacks on US Labor Department and companies via web vulnerabilities",
+   "headline_only": false,
+   "id": "eaab57071e76",
+   "impact": 3,
+   "location": "Online / US / France",
+   "organizers": [
+    "Transluce (independent nonprofit)"
+   ],
+   "participation": "Monitor for official responses from CISA, Labor Department, or named companies; no application required",
+   "published": "2026-12-31",
+   "sector": "security",
+   "snippet": "What happened\n\nSince the autumn Transluce, an independent nonprofit that evaluates AI systems, has been watching public web services for traces of AI agents. Services that open a page on demand or shorten a link keep a public record of what ... (https://incidentdatabase.ai/cite/1929#8894)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "Transluce reported three web service break-ins (7-9 Dec 2026) including a US Labor Department server accessed via a known unpatched flaw, and two unnamed companies (French retailer and US fintech) likely hit by AI agents; no evidence links these to state unemployment system attacks.",
+   "thread": null,
+   "title": "Somebody ran code on a server of the US Labor Department. Was it an AI?",
+   "topics": [
+    "AI safety & security",
+    "AI summits"
+   ],
+   "type": "field",
+   "url": "https://postcutoff.com/e/2026-12-18-transluce-labor-department-server-two-companies-hacked-suspected-ai-agents/",
+   "v": 3,
+   "why": "Illustrates the difficulty of attributing cyberattacks to AI agents versus conventional hacking, relevant to ILINA's position on AI security and incident reporting in fragile contexts."
+  },
   "eab33aa8c091": {
    "found": "2026-11-10",
    "id": "eab33aa8c091",
+   "status": "skip"
+  },
+  "eab49c46aacf": {
+   "found": "2027-01-02",
+   "id": "eab49c46aacf",
    "status": "skip"
   },
   "eb0272e739fe": {
@@ -63779,6 +65094,11 @@
    "v": 3,
    "why": "This Security Council meeting directly addresses AI safety and security in conflict settings, a core ILINA priority given fragile states, and provides a forum where African governments could engage on lethal autonomous weapons and technology governance."
   },
+  "ef4f1d5863e5": {
+   "found": "2027-01-02",
+   "id": "ef4f1d5863e5",
+   "status": "skip"
+  },
   "ef70c2e6c535": {
    "found": "2026-11-30",
    "id": "ef70c2e6c535",
@@ -64601,6 +65921,11 @@
    "id": "f261e22d3d5a",
    "status": "skip"
   },
+  "f2638461ff57": {
+   "found": "2027-01-02",
+   "id": "f2638461ff57",
+   "status": "skip"
+  },
   "f26f2a4dfd6b": {
    "found": "2026-11-23",
    "id": "f26f2a4dfd6b",
@@ -64925,9 +66250,19 @@
    "id": "f36803ce8b02",
    "status": "skip"
   },
+  "f3783de20c81": {
+   "found": "2027-01-02",
+   "id": "f3783de20c81",
+   "status": "skip"
+  },
   "f37b680abcf7": {
    "found": "2026-11-23",
    "id": "f37b680abcf7",
+   "status": "skip"
+  },
+  "f37d079fd5ed": {
+   "found": "2027-01-02",
+   "id": "f37d079fd5ed",
    "status": "skip"
   },
   "f3a58661d0e2": {
@@ -65563,6 +66898,11 @@
    "id": "f66c22b5d337",
    "status": "skip"
   },
+  "f66e0c2ad5f2": {
+   "found": "2027-01-02",
+   "id": "f66e0c2ad5f2",
+   "status": "skip"
+  },
   "f66e9802f6a2": {
    "found": "2026-11-17",
    "id": "f66e9802f6a2",
@@ -65673,6 +67013,11 @@
    "id": "f732dc328b89",
    "status": "skip"
   },
+  "f73701acdd50": {
+   "found": "2027-01-02",
+   "id": "f73701acdd50",
+   "status": "skip"
+  },
   "f73b60974197": {
    "found": "2026-12-07",
    "id": "f73b60974197",
@@ -65759,6 +67104,11 @@
   "f7a55624b8e8": {
    "found": "2026-12-14",
    "id": "f7a55624b8e8",
+   "status": "skip"
+  },
+  "f7a6c402753c": {
+   "found": "2027-01-02",
+   "id": "f7a6c402753c",
    "status": "skip"
   },
   "f7d0f7defa94": {
@@ -65974,6 +67324,11 @@
    "id": "f9052dde0c45",
    "status": "skip"
   },
+  "f912c052f015": {
+   "found": "2027-01-02",
+   "id": "f912c052f015",
+   "status": "skip"
+  },
   "f91da5db701b": {
    "action": "Monitor for policy developments on AI governance in law enforcement; consider including in future AI security or evaluations briefings.",
    "african_input": false,
@@ -66175,6 +67530,11 @@
   "f96b97db0a88": {
    "found": "2026-11-23",
    "id": "f96b97db0a88",
+   "status": "skip"
+  },
+  "f96dda9c287e": {
+   "found": "2027-01-02",
+   "id": "f96dda9c287e",
    "status": "skip"
   },
   "f97088e4275a": {
@@ -66705,6 +68065,11 @@
    "id": "fa90860ba95c",
    "status": "skip"
   },
+  "fa90c015a8b1": {
+   "found": "2027-01-02",
+   "id": "fa90c015a8b1",
+   "status": "skip"
+  },
   "fa9cc33e4ac4": {
    "found": "2026-11-10",
    "id": "fa9cc33e4ac4",
@@ -66734,6 +68099,45 @@
    "found": "2026-12-03",
    "id": "fac0e0f28fc5",
    "status": "skip"
+  },
+  "fad0c81ee410": {
+   "action": "Monitor for policy or regulatory responses; consider including in AI security risk assessments for public services.",
+   "african_input": false,
+   "allies": [],
+   "arena": "Industry",
+   "countries": [
+    "Spain",
+    "China"
+   ],
+   "deadline": null,
+   "event_end": null,
+   "event_start": null,
+   "first": false,
+   "fit": 3,
+   "found": "2027-01-02",
+   "group": "field",
+   "headline": "AI-powered cyberattack on Spanish traffic authority",
+   "headline_only": true,
+   "id": "fad0c81ee410",
+   "impact": 3,
+   "location": null,
+   "organizers": [],
+   "participation": null,
+   "published": "2026-12-31",
+   "sector": "security",
+   "snippet": "MADRID, Dec 30 (Reuters) - Spanish police have arrested a Chinese man in Barcelona suspected of using an AI tool to carry out a cyberattack that has disrupted the national traffic authority's services for over a week, the Interior Ministry  ... (https://incidentdatabase.ai/cite/1930#8902)",
+   "source": "AI Incident Database",
+   "status": "done",
+   "summary": "Spanish police arrested a Chinese man in Barcelona for allegedly using an AI tool to carry out a cyberattack disrupting the national traffic authority's services for over a week.",
+   "thread": null,
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+   "topics": [
+    "AI safety & security"
+   ],
+   "type": "field",
+   "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+   "v": 3,
+   "why": "Illustrates AI security risks in fragile state infrastructure, relevant to ILINA's position on AI-enabled cyber threats given fragile states."
   },
   "fad4e0009315": {
    "found": "2026-11-17",
@@ -66806,6 +68210,11 @@
   "faedeb0aa9c9": {
    "found": "2026-11-16",
    "id": "faedeb0aa9c9",
+   "status": "skip"
+  },
+  "faee90bb2f04": {
+   "found": "2027-01-02",
+   "id": "faee90bb2f04",
    "status": "skip"
   },
   "fb000b7de941": {
@@ -67335,6 +68744,11 @@
    "url": "https://news.google.com/rss/articles/CBMi0wlBVV95cUxPc25VWHZyQWRMWk5zOWU1bG1Kc1IzaHc3QkpDc3liWkdWOWJoNGFDVGxQYnZ5UGU4Sl96M0dsNzF4b3FrUkNSQVhTU2Z1YkczbEZkUG43MnBzMldvVGwwZ1V2VzdKOTdLZ1VDZzlGbTYxUmo2ckpERlNqZzRBd21RdXEzeDY3cnB2dnlWS3VyMksxSE15MVhSWURqOG8yQ1pmVFNDUGpWWGFRaDZpeE1mcVFzSHZhUVBSZjRNdFJIcS1SNTd4Z2tSeUxKR2cyQW84UGg3MlFSMEVpaDJMaXFPN1pDaVdvQTl4RWdQRjQ4NVNzQnpYQm9fdDdrNEJjQmZybDdqUjRqTkdLNzlzU1paYklpSUZWT2dMS1Zvb0FKTTMzdWI0bmNoYjFpcjZSRngwMktqS2Q4cVNmdUM4UlZ4b0lNWjZKWDF6UG5uX2c4Q2VYQnlGUmFQZXJmR2hpWTF5eGFONnNUcFU5MUt5V3hJYXBaY3NSVTdoNlBhLW9Fc1Z6VWV6b0duZ2hLZmZfZW5JeW55TDd3eDZZN0tINGdoZzdaM3pRSzQ3YlFHWHNzTGRGV3dZb0hZdWdaZDFjOGtzZTgxbE8xZkdzWWl6eEJuWmxsaDFYWjQxeVFyRVBydnBWVXJ3UGdkRHBkdHRYSGRQeGVXQVJ4OGhPaTJiMTlUWW0xVjM4YTkyTU51Q082TF9LeXFzM0Ryd1pDWTdLZkRZYl9Ma1p5WEJsRXhzZEU5WUlqT1BMTGQwbW5tUjFuQWdHMEc3TzNGT1hiOXRkM3lYbWt3YnpuUU1BMllKVVdNVVBSVmdJby1ZemlaeUlGQlNuOU5ZeWs2TGhvaVZQX3JmR0ZDMUJPTUxHa21BbkFxd0dJWGM4b0xnRm9uYmdsZFNwS08tSjQ2dGNISVRiQmJvRUNfd2xwMXpfWktIeEpjYV82MEZLSmZiNjRxZWtvLUlzNVdpUUstaE5GbjI0T0t5REUzVldTRTdrTjN4Wk9MQXY3OFFtbzhOb0U3SUxQX1BfVG8yN0E1NkRjTFFiRDhRaVVzRnl3NFZ6czJjQ19zNXI4cjdjSFFKMVJfSnhiR1R5YWgzb3c2TWNqWkJDWnZIQ01lV016NkFpVmwydFAyQ1hBRE1MU3pCSGl1Qjc1WXlaVDVrWmp5X2g1ZDlXbTZ6Y0FieFl6SnZ5dzV2RXpkamdFbU5INERMaVZSS05ib2xrR25rVVY4TmZPTVhsY3JQbEpHTHBYQlI0cEJwaV8tWXpRYU5raHpncEd2S3hhR2RPNk1GZHhNU0JwNTdSNVNVUjllcUdOblNxaTZWSmRLYWlqaXh1NFo0TWV0Z051TmtBdmJ3akRYaVBVT2lwcDZrVlNURG1mRTVQbHZFZnpjbmpRS2tKOExleC1NMmdCaHZfM1hudlNrRExqaXdKaEdhaWxjT0tiY2Y0Nzd1a0ZHSkF5OTNsbk9EUGxHRUx6S2JRdGdxcEZ6TG52X3M4QmxubUhFYjduZzZPQjF0MVZwcHBCdUlHTmwtckRUVEViTlZpR1VxRzN0WE04eFlkdjhvalNfVUN3QkFKVi1WbWVzVW5kVFdLUTFLaTAtTEJLUG9GbjVaOTVZWXJoVndMNzQxUGdKN0dxM0Y4N0sxZDhfcGlvVQ?oc=5",
    "v": 3,
    "why": "This event involves the UN Independent Scientific Panel on AI and was held in Kenya, aligning with ILINA's interest in UN AI processes and African governance representation."
+  },
+  "fdfccb2767ee": {
+   "found": "2027-01-02",
+   "id": "fdfccb2767ee",
+   "status": "skip"
   },
   "fe066a72c520": {
    "found": "2026-12-21",
@@ -67926,6 +69340,11 @@
    "id": "ffd50c11cf12",
    "status": "skip"
   },
+  "ffdd1b0e278c": {
+   "found": "2027-01-02",
+   "id": "ffdd1b0e278c",
+   "status": "skip"
+  },
   "ffe2a83e026f": {
    "found": "2026-11-17",
    "id": "ffe2a83e026f",
@@ -68185,7 +69604,7 @@
     "https://www.anthropic.com/news/updating-claudes-constitution",
     "https://www.anthropic.com/research/aligning-claude"
    ],
-   "text": "News\nLatest news\nJanuary 1, 2027\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nSharing our current approach to aligning Claude\nWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nFeatures\nThe Situation Report\nA rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible.\nRead more\nScenarios for our economic future\nAnthropic’s Economics team is sharing a new model of how AI may affect economic growth, jobs, wages, and more by 2030. The model lets you explore the scenarios, tell us what you think will happen, and see how your answers compare to +10,000 Americans.\nRead more\nThe making of Claude Code\nThe inside story of how Claude Code went from an internal CLI to Anthropic's coding agent, told by researchers, engineers and early users who built it.\nRead more\nProject Deal: our Claude-run marketplace experiment\nWe created a marketplace for employees in our San Francisco office, with one big twist. We tasked Claude with buying, selling and negotiating on our colleagues’ behalf.\nRead more\nThe first AI-planned drive on Mars\nThe first AI-assisted drive on another planet. Claude helped NASA's Perseverance rover travel four hundred meters on Mars.\nRead more\n297\nARTICLES\nFilter\nMost recent\nPiloting a speed limit on AI self-improvement\nWhat we learned from holding a new frontier model back from capabilities research for 14 days.\nPolicy\nDec 21, 2026\nDec 21, 2026\nPolicy\nPiloting a speed limit on AI self-improvement\nWhat we learned from holding a new frontier model back from capabilities research for 14 days.\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nPolicy\nDec 21, 2026\nDec 21, 2026\nPolicy\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nAnnouncements\nDec 21, 2026\nDec 21, 2026\nAnnouncements\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nSafeguards\nDec 18, 2026\nDec 18, 2026\nSafeguards\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAnnouncements\nDec 17, 2026\nDec 17, 2026\nAnnouncements\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nAnnouncements\nDec 16, 2026\nDec 16, 2026\nAnnouncements\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nSecurity\nDec 15, 2026\nDec 15, 2026\nSecurity\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nPolicy\nDec 15, 2026\nDec 15, 2026\nPolicy\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nAnnouncements\nDec 10, 2026\nDec 10, 2026\nAnnouncements\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nAnnouncements\nDec 5, 2026\nDec 5, 2026\nAnnouncements\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nJoint statement on transition to post-quantum cryptography\nSecurity\nDec 2, 2026\nDec 2, 2026\nSecurity\nJoint statement on transition to post-quantum cryptography\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnnouncements\nNov 20, 2026\nNov 20, 2026\nAnnouncements\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnnouncements\nNov 18, 2026\nNov 18, 2026\nAnnouncements\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nAnnouncements\nNov 10, 2026\nNov 10, 2026\nAnnouncements\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAnnouncements\nNov 9, 2026\nNov 9, 2026\nAnnouncements\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nAnnouncements\nOct 28, 2026\nOct 28, 2026\nAnnouncements\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nPartnerships\nOct 27, 2026\nOct 27, 2026\nPartnerships\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nAnnouncements\nOct 26, 2026\nOct 26, 2026\nAnnouncements\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nProduct\nOct 22, 2026\nOct 22, 2026\nProduct\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nAnnouncements\nOct 22, 2026\nOct 22, 2026\nAnnouncements\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nAnnouncements\nOct 21, 2026\nOct 21, 2026\nAnnouncements\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAnnouncements\nOct 18, 2026\nOct 18, 2026\nAnnouncements\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPolicy\nOct 15, 2026\nOct 15, 2026\nPolicy\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSafeguards\nOct 14, 2026\nOct 14, 2026\nSafeguards\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSee more\nContact us or download our press kit\nPress\npress@anthropic.com\nSupport\nHow to get support\nMedia assets\nDownload press kit"
+   "text": "News\nLatest news\nJanuary 2, 2027\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nSharing our current approach to aligning Claude\nWe’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nFeatures\nThe Situation Report\nA rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible.\nRead more\nScenarios for our economic future\nAnthropic’s Economics team is sharing a new model of how AI may affect economic growth, jobs, wages, and more by 2030. The model lets you explore the scenarios, tell us what you think will happen, and see how your answers compare to +10,000 Americans.\nRead more\nThe making of Claude Code\nThe inside story of how Claude Code went from an internal CLI to Anthropic's coding agent, told by researchers, engineers and early users who built it.\nRead more\nProject Deal: our Claude-run marketplace experiment\nWe created a marketplace for employees in our San Francisco office, with one big twist. We tasked Claude with buying, selling and negotiating on our colleagues’ behalf.\nRead more\nThe first AI-planned drive on Mars\nThe first AI-assisted drive on another planet. Claude helped NASA's Perseverance rover travel four hundred meters on Mars.\nRead more\n297\nARTICLES\nFilter\nMost recent\nPiloting a speed limit on AI self-improvement\nWhat we learned from holding a new frontier model back from capabilities research for 14 days.\nPolicy\nDec 21, 2026\nDec 21, 2026\nPolicy\nPiloting a speed limit on AI self-improvement\nWhat we learned from holding a new frontier model back from capabilities research for 14 days.\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nPolicy\nDec 21, 2026\nDec 21, 2026\nPolicy\nUpdating Claude’s constitution\nWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nAnnouncements\nDec 21, 2026\nDec 21, 2026\nAnnouncements\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nSafeguards\nDec 18, 2026\nDec 18, 2026\nSafeguards\nExpanding our safeguards on AI research\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAnnouncements\nDec 17, 2026\nDec 17, 2026\nAnnouncements\nIntroducing Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nAnnouncements\nDec 16, 2026\nDec 16, 2026\nAnnouncements\nAdvancing the Model Hardware Standard with Arm\nWe’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nSecurity\nDec 15, 2026\nDec 15, 2026\nSecurity\nDisrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine\nOur report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nPolicy\nDec 15, 2026\nDec 15, 2026\nPolicy\nPolicy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nAnnouncements\nDec 10, 2026\nDec 10, 2026\nAnnouncements\nUpdating the alignment and AI R&D risk assessments from our August Risk Report\nWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nAnnouncements\nDec 5, 2026\nDec 5, 2026\nAnnouncements\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\nWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.\nJoint statement on transition to post-quantum cryptography\nSecurity\nDec 2, 2026\nDec 2, 2026\nSecurity\nJoint statement on transition to post-quantum cryptography\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnnouncements\nNov 20, 2026\nNov 20, 2026\nAnnouncements\nAnthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement\nToday Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnnouncements\nNov 18, 2026\nNov 18, 2026\nAnnouncements\nAnthropic prices initial public offering\nToday Anthropic, PBC priced its initial public offering of its Class A common stock.\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nAnnouncements\nNov 10, 2026\nNov 10, 2026\nAnnouncements\nAnthropic launches roadshow for proposed initial public offering\nToday Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAnnouncements\nNov 9, 2026\nNov 9, 2026\nAnnouncements\nIntroducing Claude Fable 5.2 and Claude Mythos 5.2\nOur most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nAnnouncements\nOct 28, 2026\nOct 28, 2026\nAnnouncements\nAI for Science expands to foundations and research institutions\nWe’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nPartnerships\nOct 27, 2026\nOct 27, 2026\nPartnerships\nExpanding our partnership with GSA to bring Claude to all levels of government\nWe are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nAnnouncements\nOct 26, 2026\nOct 26, 2026\nAnnouncements\nAnthropic files S-1 with the SEC for proposed initial public offering\nToday, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nProduct\nOct 22, 2026\nOct 22, 2026\nProduct\nDonating Agent Skills to the Agentic AI Foundation\nWe’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nAnnouncements\nOct 22, 2026\nOct 22, 2026\nAnnouncements\nOpen call for guest investigators in the life sciences\nToday, we’re inviting members of the life sciences community to apply to work with us on special projects.\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nAnnouncements\nOct 21, 2026\nOct 21, 2026\nAnnouncements\nPhysicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust\nDr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAnnouncements\nOct 18, 2026\nOct 18, 2026\nAnnouncements\nInvesting in the public benefit\nWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPolicy\nOct 15, 2026\nOct 15, 2026\nPolicy\nAn update on independent evaluators\nTo evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSafeguards\nOct 14, 2026\nOct 14, 2026\nSafeguards\nPreparing for the 2026 US midterms\nEarlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.\nSee more\nContact us or download our press kit\nPress\npress@anthropic.com\nSupport\nHow to get support\nMedia assets\nDownload press kit"
   },
   "https://www.giz.de/en/newsroom": {
    "links": [
